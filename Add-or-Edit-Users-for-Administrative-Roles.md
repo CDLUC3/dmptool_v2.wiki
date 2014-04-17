@@ -1,7 +1,7 @@
 Choose **Institutional Profile** from My Dashboard.  
 Select **Assign Roles** tab.
 
-To learn more on the specific roles see the page [DMPTool administrator roles](https://github.com/shlake/dmptool2/wiki/DMPTool-administrator-roles).
+To learn more on the specific roles see the page [DMPTool administrator roles](https://github.com/CDLUC3/dmptool/wiki/DMPTool-Administrator-Roles).
 
 ### Add new users
 _Note_: Before assigning roles, the user must have a DMPTool account.
