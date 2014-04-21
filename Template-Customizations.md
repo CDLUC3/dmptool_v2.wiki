@@ -1,5 +1,5 @@
 _Sherry notes:_
-_Need sub-pages for <things in brackets>_
+_Need sub-pages for ????things in question marks???_
 
 Administrators can add institutional resources to help researchers complete their DMPs. Institutional resources are:
 
@@ -24,11 +24,11 @@ First time customization:
 1. Select a review type. "No review required" is the default.
 1. First time creating a customization, you must include a Contact Email.
 1. Click Save.
-1. Add a Template resource, if needed. See the <Resource Chart> for the view of resources.
+1. Add a Template resource, if needed. See the ????Resource Chart???? for the view of resources.
 1. Click **Customization Details** button.
 
 Modifying an existing customization:
-<Adding a Template resource:>
+????Adding a Template resource:????
 This resource (a URL) will appear on every requirement for this DMP Template.
 
 For an existing resource, if you did not change any field or option on the Customization Overview Screen, you can click "Customization Details" button on either the top "bread crumb" link, or the green button at the bottom of the page.
