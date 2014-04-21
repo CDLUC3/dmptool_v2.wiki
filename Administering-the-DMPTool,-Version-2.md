@@ -2,7 +2,7 @@ DMPTool2 provides institutional administrators the ability to customize the DMPT
 
 * [Institution Customizations](https://github.com/CDLUC3/dmptool/wiki/Institution-Customizations)
 * Review Functionality
-* Customize resources for DMP Templates
+* [Customize resources for DMP Templates](https://github.com/CDLUC3/dmptool/wiki/Template-Customizations)
 * [Create Institutional Data Management Plan Templates](https://github.com/CDLUC3/dmptool/wiki/Create-New-DMP-Templates)
 * [Add or Edit Users for Administrative Roles](https://github.com/CDLUC3/dmptool/wiki/Add-or-Edit-Users-for-Administrative-Roles)
 
