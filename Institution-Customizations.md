@@ -8,7 +8,12 @@ From the “My Dashboard” ribbon, select **Institutional Profile**. The follow
 * Institution Full Name 
 * Institution short name 
 * Institution URL and the Link text (use a URL for a local web site with DMP help) 
+    
+    The institutional URL will appear in the right-side of the institutional branding ribbon (along with the logo and Institution name)
 * Administrator Contact (name and e-mail address, can be an e-mail address for a group for DMP help) 
+    
+    The admin contact will appear in the right-side of the institutional branding ribbon (along with the logo and Institution name) AND will be the e-mail address that e-mail sent through the "Contact Us" top link (when users are logged in to your institutions) will be delivered.
+ 
 * Descriptive text
 
 Administrators can also upload an institutional logo. The logo will appear for all institutional-logged in users, on all DMPTool pages just above the “My Dashboard” ribbon.
