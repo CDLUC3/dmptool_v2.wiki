@@ -4,5 +4,9 @@ Customizations for Public DMP Templates and Private (institutional) DMP Template
 | ------------------------------- |-------------|-------------|-------------|
 | DMP Template Resources          | Links         |  Customization Overview |  Every Requirement for specific template  |
 | Requirement Specific Resources  | Links         |  Customization Details  |  Specified Requirement  |
+| Requirement Specific Resources  | Guidance      |  Customization Details  |  Specified Requirement  |
+| Requirement Specific Resources  | Suggested Answer |  Customization Details  |  Specified Requirement  |
+| Requirement Specific Resources  | Example Answer|  Customization Details  |  Specified Requirement  |
+
 
 
