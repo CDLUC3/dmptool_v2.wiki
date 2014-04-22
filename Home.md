@@ -1,4 +1,4 @@
-![dmptool logo](https://github.com/CDLUC3/dmptool/raw/master/docs/logos/DMPTlogo_forBanner.jpg)
+![dmptool logo](https://github.com/CDLUC3/dmptool/raw/master/docs/logos/DMPTool_logo.png)
 
 ## Help for administrators ##
 
