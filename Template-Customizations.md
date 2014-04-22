@@ -1,5 +1,3 @@
-_Sherry notes:_
-_Need sub-pages for ????things in question marks???_
 
 Administrators can add institutional resources to help researchers complete their DMPs. Institutional resources are:
 
