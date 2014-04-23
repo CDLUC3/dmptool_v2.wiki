@@ -1,4 +1,3 @@
-
 Administrators can add institutional resources to help researchers complete their DMPs. Institutional resources are:
 
 * **Links:** URLs that point to web pages and documents.
@@ -21,7 +20,6 @@ Hover your cursor over the DMP Template name, and click **Customize**.
 
 First time customization:
 
-1. A default name is provided, change if necessary.
 1. Select a review type. "No review required" is the default.
 1. First time creating a customization, you must include a Contact Email.
 1. Click **Save**.
