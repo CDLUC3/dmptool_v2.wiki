@@ -36,15 +36,15 @@ The left column displays the template outline, listing the DMP requirements. The
 
 Add Requirement specific resources:
 
-Click on a requirement on the left. 
-Select the tab for the resource type you want to customize. 
-Click on the **Add** button at the bottom of the resource box.
-If the resource exists (has been used on another DMP template):
-  Search for it in the search box. Choose it by clicking the radio button.
-  Click **submit**
-If the resource does not exist:
-  Select **Add another resource**
-  The
+1. Click on a requirement on the left. 
+1. Select the tab for the resource type you want to customize. 
+1. Click on the **Add** button at the bottom of the resource box.
+1. If the resource exists (has been used on another DMP template):
+1.1   Search for it in the search box. Choose it by clicking the radio button.
+1.1   Click **submit**
+1. If the resource does not exist:
+1.1   Select **Add another resource**
+1.1   The
 
 Repeat for each requirement...
 
