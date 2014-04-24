@@ -30,4 +30,21 @@ Modifying an existing customization:
 
 To modify resources to existing customizations, from the "Customization Overview Screen", click **Customization Details** button on either the top "bread crumb" link, or the green button at the bottom of the page.
 
+**Customization Details Screen**
+
+The left column displays the template outline, listing the DMP requirements. The right is a tabbed display of resources (Guidance, Links, Suggested Answer and Example Answer). These tabs display the Global resources (that every DMPTool user sees regardless of institution) set by the DMPTool team as well as institutional resources you configure in this section.
+
+Add Requirement specific resources:
+
+Click on a requirement on the left. 
+Select the tab for the resource type you want to customize. 
+Click on the **Add** button at the bottom of the resource box.
+If the resource exists (has been used on another DMP template):
+  Search for it in the search box. Choose it by clicking the radio button.
+  Click **submit**
+If the resource does not exist:
+  Select **Add another resource**
+  The
+
+Repeat for each requirement...
 
