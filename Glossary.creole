@@ -1,5 +1,4 @@
 | **Term** | **Definition** |
-|	Term	|	Definition	|
 |	active template	|	An active template will appear as an optional funder template when a researcher creates a DMP. It can be visible either publicly (to anyone logged into the tool) or for institutional researchers only.	|
 |	administrator	|	Institutional role that can assign additional DMPTool institutional administrators, plus perform all administrative roles (review, edit, etc.)	|
 |	approved	|	Possible status for a DMP. It means that a DMP has been approved by the institutional administrator (only applies if institution has enabled the “Review” functionality.)	|
