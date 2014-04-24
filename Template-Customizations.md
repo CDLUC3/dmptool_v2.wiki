@@ -40,10 +40,10 @@ Add Requirement specific resources:
 1. Select the tab for the resource type you want to customize. 
 1. Click on the **Add** button at the bottom of the resource box.
 1. If the resource exists (has been used on another DMP template):
-1.1   Search for it in the search box. Choose it by clicking the radio button.
-1.1   Click **submit**
+  1.1   Search for it in the search box. Choose it by clicking the radio button.
+  1.1   Click **submit**
 1. If the resource does not exist:
-1.1   Select **Add another resource**
+  1.1   Select **Add another resource**
 1.1   The
 
 Repeat for each requirement...
