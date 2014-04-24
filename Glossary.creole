@@ -1,0 +1,4 @@
+| **Term** | **Definition** |
+| Template | outline for a data management plan based on funder requirements (i.e., their questions). |
+| Requirement | A brief label and the question directly from the funder guidance. Appears as an "Instruction" in the DMP Details pages |
+| Instructions | Text directly from guidance provided by the funder. |
