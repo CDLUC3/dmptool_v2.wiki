@@ -4,6 +4,7 @@
 |	approved	|	Possible status for a DMP. It means that a DMP has been approved by the institutional administrator (only applies if institution has enabled the “Review” functionality.)	|
 |	co-owner	|	Owners of a given DMP can designate "co-owners" on a plan-by-plan basis. These individuals have the same rights (editing, printing, submitting) as owners. They can be designated in "DMP Details". Co-owners must have already logged into the DMPTool to be added to a plan.	|
 |	completed	|	Possible status for a DMP. After clicking Done on the DMP Preview screen, a plan will marked Completed.	|
+| customize | add institution-specific items to the DMPTool to make it more friendly for institution members to use. The following can be customized: institutional logo, contact e-mail address, DMP Template resources, DMP Template guidance, suggested answers, and example answers. | 
 |	entity_id	|	Setting in the "Institutional Profile", visible to administrators only. Shibboleth endpoint registered with the Incommon Federation. This can only be edited by the DMPTool Administrator. Contact uc3@ucop.edu with any questions.	|
 |	example response	|	An example of an answer to a given funder question, not necessarily intended to be used as a response. Example responses are provided as institutional customizations by administrators.	|
 |	funder	|	Organization that requires some type of data management plan. This is often a funder (NSF, NIH) but can also be an institution (Smithsonian, University of Virginia)	|
