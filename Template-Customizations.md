@@ -48,8 +48,6 @@ Add Requirement specific resources:
   1.   Give the resource a short descriptive label.
   1.   Fully describe the resource in the text box (or a URL for "Link" resources).
   1.   Click **Save Changes**
-
-
-
-Repeat for each requirement...
+1. To add another resource type, go back to step 2 above.
+1. Repeat for each requirement, start with step 1 above.
 
