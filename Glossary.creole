@@ -1,5 +1,29 @@
 | **Term** | **Definition** |
-| Template | outline for a data management plan based on funder requirements (i.e., their questions). |
-| Requirement | A brief label and the question directly from the funder guidance. Appears as an "Instruction" in the DMP Details pages |
-| Instructions | Text directly from guidance provided by the funder. |
-| Guidance | Text provided by the DMPTool (or a local administrator) to help answer the funder requirement (question). One of the customizable resources. |
+|	Term	|	Definition	|
+|	active template	|	An active template will appear as an optional funder template when a researcher creates a DMP. It can be visible either publicly (to anyone logged into the tool) or for institutional researchers only.	|
+|	administrator	|	Institutional role that can assign additional DMPTool institutional administrators, plus perform all administrative roles (review, edit, etc.)	|
+|	approved	|	Possible status for a DMP. It means that a DMP has been approved by the institutional administrator (only applies if institution has enabled the “Review” functionality.)	|
+|	co-owner	|	Owners of a given DMP can designate "co-owners" on a plan-by-plan basis. These individuals have the same rights (editing, printing, submitting) as owners. They can be designated in "DMP Details". Co-owners must have already logged into the DMPTool to be added to a plan.	|
+|	completed	|	Possible status for a DMP. After clicking Done on the DMP Preview screen, a plan will marked Completed.	|
+|	entity_id	|	Setting in the "Institutional Profile", visible to administrators only. Shibboleth endpoint registered with the Incommon Federation. This can only be edited by the DMPTool Administrator. Contact uc3@ucop.edu with any questions.	|
+|	example response	|	An example of an answer to a given funder question, not necessarily intended to be used as a response. Example responses are provided as institutional customizations by administrators.	|
+|	funder	|	Organization that requires some type of data management plan. This is often a funder (NSF, NIH) but can also be an institution (Smithsonian, University of Virginia)	|
+|	guidance	|	Text provided by the DMPTool (or a local administrator) to help answer the funder question. This can be customized by an institution.	|
+|	help text	|	Information intended to help answer a given question or requirement. This may include links to resources.  Help text is provided as institutional customizations by administrators.	|
+|	inactive template	|	An inactive template will not appear as an optional funder template when a researcher creates a DMP. This may be because the template that is no longer in use, or that has not been completed (finalized) by an administrator. 	|
+|	institutional administrator	|	Institutional role that can assign additional DMPTool institutional administrators, plus perform all administrative roles (review, edit, etc.)	|
+|	institutional reviewer	|	Institutional role that has permission to review, informally or formally, data management plans.	|
+|	instruction	|	Text taken directly from guidance provided by the funder.	|
+|	links	|	URLs to resources or materials that may help answer a question. Links are provided as institutional customizations by an administrator.	|
+|	Orcid ID	|	Personal digital identifier that helps researchers distinguish and identify themselves. Available from http://orcid.org/	|
+|	public DMP	|	a plan created using the DMPTool that has been made publicly visible by its owner. Note that public DMPs are not checked for quality or content.	|
+|	rejected	|	Possible status for a DMP. It means that a DMP has been rejected by the institutional administrator (only applies if institution has enabled the “Review” functionality.)	|
+|	requirement	|	A brief label and the question directly from the funder guidance. Appears as an "Instruction" in the DMP Details pages	|
+|	resource	|	Help for answering a question (requirement) from a funder. This can be added by the institutional administrator or resource editor to provide local information for researchers filling out a DMP. There are four resource types: guidance, actionable link, suggested response, and example respronse. 	|
+|	resource editor	|	Institutional role that can add/modify template customizations, which include links to resources, local help text, suggested answers, and example responses.	|
+|	shibboleth domain	|	Setting in the "Institutional Profile", visible to administrators only. This can only be edited by the DMPTool Administrator. Contact uc3@ucop.edu with any questions.	|
+|	submit	|	Possible status for a DMP. It means that a DMP has been submitted for review to the institutional administrator (only applies if institution has enabled the “Review” functionality.)	|
+|	suggested response	|	A suggested answer for a given question. Suggested responses are provided as customizations for an institution by administrators.	|
+|	template	|	outline for a data management plan based on funder requirements (i.e., their questions).	|
+|	template editor	|	Institutional role that has permission to create templates for data management plans specific to that institution.	|
+|	visibility	|	Each plan created has three visibility options. (1) Public: anyone can view the plan. (2) Institutional: anyone logged in from your institution can view the plan. (3) Private: only owners and co-owners can view the plan. 	|
