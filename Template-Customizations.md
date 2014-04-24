@@ -51,3 +51,11 @@ Add Requirement specific resources:
 1. To add another resource type, go back to step 2 above.
 1. Repeat for each requirement, start with step 1 above.
 
+Remove Requirement specific resources:
+
+1. Click on a requirement on the left. 
+1. Select the tab for the resource type you want to remove (unlink) from the requirement.
+1. Click on "Edit Customization" icon.
+1. Click on the "broken link" icon for the DMP Template you are customizing, to remove the resource from that template. Unlinking only removes the resource from displaying on the "unlinked" template, it does not remove it from other DMP Templates. 
+
+
