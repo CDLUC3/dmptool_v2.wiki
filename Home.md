@@ -1,7 +1,6 @@
 ![dmptool logo](https://github.com/CDLUC3/dmpdocs/raw/master/logos/DMPTool_logo.png)
 
-## Help for administrators ##
-
+## Help for administrators: Administering DMPTool 2](https://github.com/CDLUC3/dmptool/wiki/Administering-the-DMPTool,-Version-2) ##
 
 
 
