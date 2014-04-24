@@ -44,7 +44,12 @@ Add Requirement specific resources:
   1.   Click **submit**
 1. If the resource does not exist:
   1.   Select **Add another resource**
-1.1   The
+  1.   The Resource type should display the correct type, if not select the correct one from the dropdown menu.
+  1.   Give the resource a short descriptive label.
+  1.   Fully describe the resource in the text box (or a URL for "Link" resources).
+  1.   Click **Save Changes**
+
+
 
 Repeat for each requirement...
 
