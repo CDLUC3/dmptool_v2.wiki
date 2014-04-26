@@ -8,10 +8,10 @@ Users assigned administrative roles will see the above links on the Navigation b
 
 To learn more on the specific roles see [DMPTool administrator roles](https://github.com/CDLUC3/dmptool/wiki/DMPTool-administrator-roles).
 
-The "My Dashboard" is a quick way to see DMP and DMP Templates that a logged-in user has access to.
+The "My Dashboard" link is a quick way to see DMP and DMP Templates that a logged-in user has access to.
 My Dashboard page shows:
 
-* **Overview: **Displays list of DMPs owned and co-owned. Seen by all users.
+* **Overview:** Displays list of DMPs owned and co-owned. Seen by all users.
 * **DMPs for My Review:** Review status of DMPs. Displays list of DMPs that need reviewing (seen by Institutional Administrators & Institutional Reviewers) or those that have been reviewed. 
 * **DMP Templates:** Lists institutional DMP Templates. Seen by Institutional Administrators & Requirements Editors.
 
