@@ -3,7 +3,7 @@
 
 Users assigned administrative roles will see the above links on the Navigation bar depending on their roles: 
 * **Review DMPs** (Institutional Administrators & Institutional Reviewers), 
-* **DMP Templates** (Institutional Administrators & Requirements Editors)
+* **DMP Templates** (Institutional Administrators, Template Editors and Resources Editors)
 * **Institutional Profile** (Institutional Administrators).
 
 To learn more on the specific roles see [DMPTool administrator roles](https://github.com/CDLUC3/dmptool/wiki/DMPTool-administrator-roles).
@@ -13,5 +13,5 @@ My Dashboard page shows:
 
 * **Overview:** Displays list of DMPs owned and co-owned. Seen by all users.
 * **DMPs for My Review:** Review status of DMPs. Displays list of DMPs that need reviewing (seen by Institutional Administrators & Institutional Reviewers) or those that have been reviewed. 
-* **DMP Templates:** Lists institutional DMP Templates. Seen by Institutional Administrators & Requirements Editors.
+* **DMP Templates:** Lists institutional DMP Templates. Seen by Institutional Administrators, Resources Editors & Template Editors.
 
