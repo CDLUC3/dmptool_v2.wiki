@@ -1,7 +1,8 @@
 **Create a Institutional Data Management Plan Template**
 
-Select **DMP Templates** in the Navigation bar.
-At the bottom of the page, Click **Create New Template**.
+1. Select **DMP Templates** in the Navigation bar.
+1. At the bottom of the page, Click **Create New Template**.
+
 Creating a DMP Template is a two step process,
 <dl><dt></dt>
 <DD>
