@@ -3,7 +3,7 @@
 Users with Institutional Administrative role can edit the Institutional Profile. 
 
 
-From the “My Dashboard” ribbon, select **Institutional Profile**. The following fields can be changed on the Institutional Information tab: 
+From the “My Dashboard” ribbon, select **Institutional Profile**. The following fields can be changed on the **Institutional Information** tab: 
 
 * Institution Full Name 
 * Institution short name 
@@ -12,8 +12,12 @@ From the “My Dashboard” ribbon, select **Institutional Profile**. The follow
     The institutional URL will appear in the right-side of the institutional branding ribbon (along with the logo and Institution name)
 * Administrator Contact (name and e-mail address, can be an e-mail address for a group for DMP help) 
     
-    The admin contact will appear in the right-side of the institutional branding ribbon (along with the logo and Institution name) AND will be the e-mail address that e-mail sent through the "Contact Us" top link (when users are logged in to your institutions) will be delivered.
+    The admin contact will appear in upper the right-side of the institutional branding ribbon (along with the logo and Institution name) AND will be the e-mail address that e-mail sent through the "Contact Us" top link (when users are logged in to your institutions) will be delivered.
  
 * Descriptive text
 
-Administrators can also upload an institutional logo. The logo will appear for all institutional-logged in users, on all DMPTool pages just above the “My Dashboard” ribbon.
+Administrators can also upload an institutional logo. 
+* Select a file by clicking "Choose File".
+* Click **Upload**.
+
+The logo will appear for all institutional-logged in users, on all DMPTool pages just above the “My Dashboard” ribbon.
