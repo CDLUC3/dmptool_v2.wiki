@@ -12,8 +12,5 @@ Configure the template details, add specific requirements, on the DMPT Details p
 </DD>
 [DMP Template Overview](https://github.com/CDLUC3/dmptool/wiki/DMP-Template-Overview)
 
-
-
-
-**DMP Template Details**
+[DMP Template Details](https://github.com/CDLUC3/dmptool/wiki/DMP-Template-Details)
 
