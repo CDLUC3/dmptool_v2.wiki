@@ -1,4 +1,3 @@
-
 <dl><DT></dt>
 <dd>  **Template name (required field):**
 The name should help you identify the data management template and will be listed on the DMP Templates page for editors as well in the menu for researchers to select when creating a new DMP.
@@ -28,4 +27,4 @@ Provide Links (URL and text for the link) to sample DMPs, if desired.
 
 Once the above information is entered, click **Save Changes**.
 
-Now move to customize the template. Click **Template Details** button on either the top "bread crumb" link, or the green button at the bottom of the page.
+Now move to customize the template. Click **Template Details** button on either the top "bread crumb" link, or the green button at the bottom of the page. Further details are on the [DMP Template Details](https://github.com/CDLUC3/dmptool/wiki/DMP-Template-Details) page.
