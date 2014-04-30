@@ -6,9 +6,10 @@
 Creating a DMP Template is a two step process,
 <dl><dt></dt>
 <DD>
-Configure basic template information on the DMP Overview page.
+Configure basic template information on the DMP Overview page.</DD>
+<DD>
 Configure the template details, add specific requirements, on the DMPT Details page.
-
+</DD>
 [DMP Template Overview](https://github.com/CDLUC3/dmptool/wiki/DMP-Template-Overview)
 
 
