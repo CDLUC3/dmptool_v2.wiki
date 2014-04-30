@@ -1,4 +1,4 @@
-Choose **Institutional Profile** from My Dashboard.  
+Choose **Institutional Profile**.  
 Select **Assign Roles** tab.
 
 To learn more on the specific roles see the page [DMPTool administrator roles](https://github.com/CDLUC3/dmptool/wiki/DMPTool-Administrator-Roles).
