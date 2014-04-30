@@ -6,7 +6,7 @@ To learn more on the specific roles see the page [DMPTool administrator roles](h
 ### Add new users
 _Note_: Before assigning roles, the user must have a DMPTool account.
 
-1. Type the user's name or e-mail.
+1. In the "Name:" box, Type the user's name or e-mail.
 1. Choose the user in the drop-down list.
 1. Check the role(s) to assign.
 1. Click **Grant Role**.
