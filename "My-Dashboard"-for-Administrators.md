@@ -1,4 +1,4 @@
-![DMPTool MyDashboad](https://github.com/shlake/dmptool2/raw/master/Admin-MyDashboard.png)
+![DMPTool MyDashboad](https://github.com/CDLUC3/dmptool/blob/master/images/Admin-MyDashboard.png)
 
 
 Users assigned administrative roles will see the above links on the Navigation bar depending on their roles: 
