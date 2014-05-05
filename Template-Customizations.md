@@ -1,4 +1,4 @@
-Administrators can add institutional resources to help researchers complete their DMPs. Institutional resources are:
+Administrators can add institutional resources to help researchers complete their DMPs. _Resources_ are:
 
 * **Links:** URLs that point to web pages and documents.
 
@@ -7,6 +7,8 @@ Administrators can add institutional resources to help researchers complete thei
 * **Suggested Answer:** Institutional suggested text that a researcher can cut-N-paste into their DMP for a particular requirement (question).
 
 * **Example Answer:** An example of how the particular requirement (question) _could _be answered.
+
+
 
 Institutional Administrators, Resource Editors and Template Editors can customize public and institutional-only DMP templates for their institution.
 
