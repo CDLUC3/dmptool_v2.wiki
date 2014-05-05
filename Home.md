@@ -6,9 +6,6 @@
 * [About administrator roles] (DMPTool-Administrator-Roles)
 * [Add or edit user roles](Add-or-Edit-Users-for-Administrative-Roles)
 
-### Advanced Topics
-* [Review functionality](Review-Functionality)
-
 ### Creating templates
 * [Create a new template](Create-New-DMP-Templates)
 * [Template overview](DMP-Template-Overview)
@@ -23,6 +20,13 @@
 * [Chart of resource types](Template-Resources-Customization-Chart)
 * [Institutional customizations](Institution-Customizations)
 * [Template-level resources](Template-Level-Resources)
+
+
+### Advanced Topics
+* [Review functionality](Review-Functionality)
+
+
+***
 
 ### [Glossary of Terms](glossary)
 
