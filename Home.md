@@ -3,6 +3,7 @@
 ## Help for administrators ##
 
 ### Basics: setting up the DMPTool
+* [My Dashboard for administrators: an overview](%22My-Dashboard%22-for-Administrators)
 * [About administrator roles] (DMPTool-Administrator-Roles)
 * [Add or edit user roles](Add-or-Edit-Users-for-Administrative-Roles)
 
