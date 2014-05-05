@@ -8,16 +8,19 @@
 * [Add or edit user roles](Add-or-Edit-Users-for-Administrative-Roles)
 
 ### Creating templates
+A template is bla bla bla.
 * [Create a new template](Create-New-DMP-Templates)
 * [Template overview](DMP-Template-Overview)
 * [Enter template details](DMP-Template-Details)
 
 ### Customizing templates
+When you customize a template, bla bla bla.
 * [Basics: Template Customizations](Template-Customizations)
 * [Template customization overview](Template-Customization-Overview)
 * [Template customization detail](Template-Customization-Detail)
 
 ### Adding resources
+Resources are bla bla bla.
 * [Chart of resource types](Template-Resources-Customization-Chart)
 * [Institutional customizations](Institution-Customizations)
 * [Template-level resources](Template-Level-Resources)
