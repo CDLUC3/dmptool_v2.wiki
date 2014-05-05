@@ -2,19 +2,27 @@
 
 ## Help for administrators ##
 
-## Topics ##
-* [Review functionality](Review-Functionality)
-* [Administrator roles] (DMPTool-Administrator-Roles)
+## Basics: setting up the DMPTool
+* [About administrator roles] (DMPTool-Administrator-Roles)
 * [Add or edit user roles](Add-or-Edit-Users-for-Administrative-Roles)
-* [Enter template details](DMP-Template-Details)
+
+## Advanced Topics ##
+* [Review functionality](Review-Functionality)
+
+## Creating templates
 * [Create a new template](Create-New-DMP-Templates)
 * [Template overview](DMP-Template-Overview)
-* [Institutional customizations](Institution-Customizations)
+* [Enter template details](DMP-Template-Details)
+
+## Customizing templates
 * [Basics: Template Customizations](Template-Customizations)
-* [Template customization detail](Template-Customization-Detail)
 * [Template customization overview](Template-Customization-Overview)
-* [Template-level](Template-Level-Resources)
+* [Template customization detail](Template-Customization-Detail)
+
+## Adding resources
 * [Chart of resource types](Template-Resources-Customization-Chart)
+* [Institutional customizations](Institution-Customizations)
+* [Template-level resources](Template-Level-Resources)
 
 ### [Glossary of Terms](glossary)
 
