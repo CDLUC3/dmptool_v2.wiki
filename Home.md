@@ -6,6 +6,10 @@
 * [Review functionality](Review-Functionality)
 * [Administrator roles] (DMPTool-Administrator-Roles)
 * [Add or edit user roles](Add-or-Edit-Users-for-Administrative-Roles)
-* [Entering template details](DMP-Template-Details)
+* [Enter template details](DMP-Template-Details)
+* [Create a new template](Create-New-DMP-Templates)
+* [Template overview](DMP-Template-Overview)
+
+### [Glossary of Terms](glossary)
 
 
