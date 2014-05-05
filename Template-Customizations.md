@@ -20,7 +20,10 @@ Hover your cursor over the DMP Template name, and click **Customize**.
 
 Modifying an existing customization:
 
-To modify resources to existing customizations, from the "Customization Overview Screen", click **Customization Details** button on either the top "bread crumb" link, or the green button at the bottom of the page.
+* Change review status ([Customization Overview])
+* Add or unlink template resources ([Customization Overview])
+* Add or unlink requirement (question) resources ([Customization Details])
+
 
 
 
