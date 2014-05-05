@@ -11,9 +11,10 @@ A template resource, is a link (Link text + URL), added here on the Customizatio
 1. Click **Link Selected Resource**
 1. Repeat these steps to add another Template Resource.
 
-
 Continue to [Customization Details](https://github.com/CDLUC3/dmptool/wiki/Template-Customization-Detail) to finish customizations.
 
 
 
 ### Edit an existing template resource
+Removing the resource from the template
+Editing the label, URL or text of the resource
