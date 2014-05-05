@@ -4,7 +4,7 @@
 
 ## Topics ##
 * [Review functionality](https://github.com/CDLUC3/dmptool/wiki/Review-Functionality)
-* [DMPTool administrator Roles] 
+* [DMPTool administrator roles] (https://github.com/CDLUC3/dmptool/wiki/DMPTool-Administrator-Roles)
 
 
 
