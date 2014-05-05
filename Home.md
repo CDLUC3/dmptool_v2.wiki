@@ -3,9 +3,9 @@
 ## Help for administrators ##
 
 ## Topics ##
-* [Review functionality](https://github.com/CDLUC3/dmptool/wiki/Review-Functionality)
-* [Administrator roles] (https://github.com/CDLUC3/dmptool/wiki/DMPTool-Administrator-Roles)
-* [Add or edit](Add-or-Edit-Users-for-Administrative-Roles)
-
+* [Review functionality](Review-Functionality)
+* [Administrator roles] (DMPTool-Administrator-Roles)
+* [Add or edit user roles](Add-or-Edit-Users-for-Administrative-Roles)
+* [Entering template details](DMP-Template-Details)
 
 
