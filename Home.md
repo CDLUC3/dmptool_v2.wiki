@@ -2,7 +2,7 @@
 
 ## Help for administrators ##
 
-## Basics: setting up the DMPTool
+### Basics: setting up the DMPTool
 * [About administrator roles] (DMPTool-Administrator-Roles)
 * [Add or edit user roles](Add-or-Edit-Users-for-Administrative-Roles)
 
