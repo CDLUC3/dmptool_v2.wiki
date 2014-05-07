@@ -1,7 +1,9 @@
 To get started see [Create New DMP Templates](https://github.com/CDLUC3/dmptool/wiki/Create-New-DMP-Templates)
+
+### The DMP Template Overview Page
+
 ![DMP Template Overview Screen](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin_DMPTemplateOverview.png?raw=true)
 
-**The DMP Template Overview Page**
 
 <dl><DT></dt>
 <dd>  **Template name (required field):**
@@ -30,6 +32,6 @@ Provide Links (URL and text for the link) to specific institutional instructions
 Provide Links (URL and text for the link) to sample DMPs, if desired.
 </dd>
 
-Once the above information is entered, click **Save Changes**.
+Once the above information is entered, click **Save and Next**.
 
-Now move to customize the template. Click **Template Details** button on either the top "bread crumb" link, or the green button at the bottom of the page. Further details are on the [DMP Template Details](https://github.com/CDLUC3/dmptool/wiki/DMP-Template-Details) page.
+This moves you to the Customize Template Details screen. For this next step, go to the [DMP Template Details](https://github.com/CDLUC3/dmptool/wiki/DMP-Template-Details) wiki page.
