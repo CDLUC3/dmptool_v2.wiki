@@ -21,5 +21,5 @@ Continue to [Customization Details](https://github.com/CDLUC3/dmptool/wiki/Templ
 
 
 ### Edit an existing template resource
-Removing the resource from the template
-Editing the label, URL or text of the resource
+* Removing the resource from the template
+* Editing the label, URL or text of the resource
