@@ -14,7 +14,7 @@ Add Requirement-level resources:
   1.   Search for it in the search box. Choose it by clicking the radio button in the Select column.
   1.   Click **Link Selected Resource**
 1. If the resource does not exist:
-  1.   Select **Add another resource**
+  1.   Select **Add a new resource**
   1.   The Resource type should display the correct type, if not select the correct one from the dropdown menu.
   1.   Give the resource a short descriptive label.
   1.   Fully describe the resource in the text box (or a URL for "Link" resources).
