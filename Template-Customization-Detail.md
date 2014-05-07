@@ -30,11 +30,11 @@ The box below each tab displays existing customized resources: the DMP Resources
 1.  Click on the "broken link" icon for the DMP Template you are customizing. Unlinking only removes the resource from displaying on the current DMP template, it does not remove it from other DMP Templates. 
 
 
-** Editing the label, URL or text of the resource**
-1.  Click on a requirement on the left. 
-1.  Select the tab for the resource type you want to edit.
-1.  Click on "Edit Customization" (notepad icon).
-1.  Edit the text or URL as needed
-1.  Click **Save Changes**
+**Editing the label, URL or text of the resource**
+1. Click on a requirement on the left. 
+1. Select the tab for the resource type you want to edit.
+1. Click on "Edit Customization" (notepad icon).
+1. Edit the text or URL as needed
+1. Click **Save Changes**
 
 You can also change the resource type by selecting a different type in the "Resource Type" pull-down.
