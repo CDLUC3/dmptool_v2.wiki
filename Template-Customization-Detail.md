@@ -31,6 +31,7 @@ The box below each tab displays existing customized resources: the DMP Resources
 
 
 **Editing the label, URL or text of the resource**
+
 1. Click on a requirement on the left. 
 1. Select the tab for the resource type you want to edit.
 1. Click on "Edit Customization" (notepad icon).
