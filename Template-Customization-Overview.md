@@ -1,6 +1,5 @@
 **Customization Overview Screen**
 
-First time customization:
 
 1. Select a review type. "No review required" is the default.
 1. **First time creating a customization, you must include a Contact Email.**
