@@ -1,4 +1,5 @@
 To get started see [Create New DMP Templates](https://github.com/CDLUC3/dmptool/wiki/Create-New-DMP-Templates)
+![DMP Template Overview Screen](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin_DMPTemplateOverview.png?raw=true)
 
 **The DMP Template Overview Page**
 
