@@ -8,6 +8,7 @@ A template-level resource is added or edited from the Template Customization Ove
 
 1. Click **Add a resource**
 1. Scan the list of resource types (Guidance or Links), click in the "Select" column to select the resource.
+  1. If you selected the resource, go to Step 3.
   1. If the resource does not appear in the list, click **Add a new resource**
   1. Select the resource type (Guidance or Links)
   1. Enter a Label for the resource
