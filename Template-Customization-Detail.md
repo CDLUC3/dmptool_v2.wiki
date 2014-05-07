@@ -39,3 +39,5 @@ The box below each tab displays existing customized resources: the DMP Resources
 1. Click **Save Changes**
 
 You can also change the resource type by selecting a different type in the "Resource Type" pull-down.
+
+NOTE: The edits you made are to the resource and the change will be reflected in every template (or requirement) that resource is linked to.
