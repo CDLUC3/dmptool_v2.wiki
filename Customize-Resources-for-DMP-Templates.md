@@ -10,4 +10,4 @@ Modifying an existing customization:
 
 * Change review status ([Customization Overview](https://github.com/CDLUC3/dmptool/wiki/Template-Customization-Overview))
 * Add or unlink template-level resources ([Edit an existing template-level resource](https://github.com/CDLUC3/dmptool/wiki/Template-Level-Resources))
-* Add or unlink requirement (question) resources ([Customization Details])
+* Add or unlink requirement (question) resources ([Customization Details](Template-Customization-Detail))
