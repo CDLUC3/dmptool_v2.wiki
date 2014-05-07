@@ -10,8 +10,8 @@ To get started see [Create New DMP Templates](https://github.com/CDLUC3/dmptool/
 The name should help you identify the data management template and will be listed on the DMP Templates page for editors as well in the menu for researchers to select when creating a new DMP.
  
   **Visibility (required option):**
-Public - this template will show in the list of DMP Templates for all institutions.
-Institutional - only those researchers at your institution will see the template.
+* Public - this template will show in the list of DMP Templates for all institutions.
+* Institutional - only those researchers at your institution will see the template.
 
   **Institution:** If you administer more than one institution, or an institutional hierarchy, choose which institution this DMP template is for. Most administrators will only manage one institution.
 </dd>
