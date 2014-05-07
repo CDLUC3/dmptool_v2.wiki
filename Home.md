@@ -14,7 +14,7 @@ A template is bla bla bla.
 * [Template overview](DMP-Template-Overview)
 * [Enter template details](DMP-Template-Details)
 
-### Customizing templates
+### Customizing resources for templates
 When you customize a template, bla bla bla.
 * [Basics: Template Customizations](Template-Customizations)
 * [Template customization overview](Template-Customization-Overview)
