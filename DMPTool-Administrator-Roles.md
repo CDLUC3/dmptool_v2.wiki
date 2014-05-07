@@ -11,4 +11,5 @@ Institutional administrators can add users to the following administrative roles
 
 * **Institutional administrator**
    * assign additional DMPTool institutional administrators
-   * performs all above administrative roles
+   * create local, institutional, DMP templates
+   * add/modify DMP template customizations, which include links to resources, local help text, suggested text or example response
