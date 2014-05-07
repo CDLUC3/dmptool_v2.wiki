@@ -23,7 +23,7 @@ Hover your cursor over the DMP Template name, and click **Customize**.
 Modifying an existing customization:
 
 * Change review status ([Customization Overview](https://github.com/CDLUC3/dmptool/wiki/Template-Customization-Overview))
-* Add or unlink template resources ([Edit an existing template resource](https://github.com/CDLUC3/dmptool/wiki/Template-Level-Resources#edit-an-existing-template-resource))
+* Add or unlink template resources ([Edit an existing template resource](https://github.com/CDLUC3/dmptool/wiki/Template-Level-Resources))
 * Add or unlink requirement (question) resources ([Customization Details])
 
 
