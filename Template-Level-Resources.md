@@ -20,6 +20,7 @@ Continue to [Customization Details](https://github.com/CDLUC3/dmptool/wiki/Templ
 
 
 
-### Edit an existing template resource
-* Removing the resource from the template
+### Edit an existing template-level resource
+* Unlinking (removing) the resource from the template
+  1. In the "Action" column of the list of Template Resources, click the broken chain icon. 
 * Editing the label, URL or text of the resource
