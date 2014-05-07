@@ -24,3 +24,8 @@ Continue to [Customization Details](https://github.com/CDLUC3/dmptool/wiki/Templ
 * Unlinking (removing) the resource from the template
   * In the "Action" column of the list of Template Resources, click the broken chain icon. 
 * Editing the label, URL or text of the resource
+  * In the "Action" column of the list of Template Resources, click the notepad icon.
+  * Edit the text or URL as needed
+  * Click **Save Changes**
+**NOTE:** The edits you made are to the resource and the change will be reflected in every template (or requirement) that resource is linked to.
+
