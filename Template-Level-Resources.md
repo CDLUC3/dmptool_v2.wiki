@@ -28,7 +28,7 @@ Continue to [Customization Details](https://github.com/CDLUC3/dmptool/wiki/Templ
   * Edit the text or URL as needed
   * Click **Save Changes**
 * Deleting a resource
-  * You can delete a resource, but that resource will be removed from EVERY template and requirement it was linked to. To delete click "Delete Resource" link (in red).
+  * You can delete a resource, but that resource will be removed from EVERY template and requirement it was linked to. To delete click "Delete Resource" link (in red). We suggest that you only delete a resource that does not have any template associated with it.
 
 **NOTE:** The edits you make are to the resource and the change will be reflected in every template (or requirement) that resource is linked to.
 
