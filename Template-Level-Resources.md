@@ -1,4 +1,4 @@
-A template-level resource, is a link (Link text + URL), added here on the Customization Overview, that will display on every requirement (question) for this specific DMP Template. See the [Resource Chart](https://github.com/CDLUC3/dmptool/wiki/Template-Resources-Customization-Chart) for the view of where resources are seen on DMP Templates.
+A template-level resource, is a resource link (Link text + URL) or resource guidance, added here on the Customization Overview, that will display on every requirement (question) for this specific DMP Template. See the [Resource Chart](https://github.com/CDLUC3/dmptool/wiki/Template-Resources-Customization-Chart) for the view of where resources are seen on DMP Templates.
 
 A template resource is added or edited from the Template Customization Overview page (bottom of the page, see image below). If you are not on the Template Customization Overview page, see to start a template customizationSee [Customize a DMP Template](https://github.com/CDLUC3/dmptool/wiki/Template-Customizations#customize-a-dmp-template-add-new-or-edit-existing).
 
