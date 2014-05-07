@@ -19,11 +19,8 @@ When you customize a template, bla bla bla.
 * [Basics: Template Customizations](Template-Customizations)
 * [Template customization overview](Template-Customization-Overview)
 * [Template customization detail](Template-Customization-Detail)
-
-### Adding resources
-Resources are bla bla bla.
 * [Chart of resource types](Template-Resources-Customization-Chart)
-* [Template-level resources](Template-Level-Resources)
+
 
 
 ### Advanced Topics
