@@ -1,3 +1,7 @@
+To get started see [Create New DMP Templates](https://github.com/CDLUC3/dmptool/wiki/Create-New-DMP-Templates)
+
+**The DMP Template Overview Page**
+
 <dl><DT></dt>
 <dd>  **Template name (required field):**
 The name should help you identify the data management template and will be listed on the DMP Templates page for editors as well in the menu for researchers to select when creating a new DMP.
