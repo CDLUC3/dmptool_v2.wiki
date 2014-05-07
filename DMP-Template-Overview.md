@@ -12,8 +12,8 @@ The name should help you identify the data management template and will be liste
   **Visibility (required option):**
 * Public - this template will show in the list of DMP Templates for all institutions.
 * Institutional - only those researchers at your institution will see the template.
-
-
+</dd>
+<dd>  **  **
   **Institution:** If you administer more than one institution, or an institutional hierarchy, choose which institution this DMP template is for. Most administrators will only manage one institution.
 </dd>
 
