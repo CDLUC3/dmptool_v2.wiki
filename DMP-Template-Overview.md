@@ -23,7 +23,7 @@ Optional Information:
 You may provide a start and end date for the template to be active. 
 
   **Review requirement:**
-If you require ????DMPs at your institution to be reviewed????, select the type of review, "Review Required" or "Informal Review Allowed". The default is "No Review Needed".
+If you require review of DMPs at your institution, select the type of review, "Review Required" or "Informal Review Allowed". The default is "No Review Needed".
 
   **Funder links:**
 Provide Links (URL and text for the link) to specific institutional instructions, if they exist, for the local DMP template you are creating.
