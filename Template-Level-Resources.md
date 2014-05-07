@@ -30,4 +30,4 @@ Continue to [Customization Details](https://github.com/CDLUC3/dmptool/wiki/Templ
 
 <font color="red">**NOTE:** The edits you made are to the resource and the change will be reflected in every template (or requirement) that resource is linked to.</font>
 
-If you need to add or edit requirement-level resources, click **Customization Details**. Information on how to do this is on the 
+If you need to add or edit requirement-level resources, click **Customization Details**. Information on how to do this is on the [Template Customization Details page](Template-Customization-Detail)
