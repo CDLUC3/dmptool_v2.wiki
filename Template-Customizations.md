@@ -8,7 +8,12 @@ Administrators can add institutional resources to help researchers complete thei
 
 * **Example Answer:** An example of how the particular requirement (question) _could _be answered.
 
+There are three levels of template customizations: 
+* **Institutional-level**: Resources (links or guidance) will display on EVERY requirement for EVERY template.
+* **Template-level**: Resources (links or guidance) will display on every requirement for the specific DMP template.
+* **Requirement-level**: Resources (links, guidance, suggested answers, example answers) will display on the specific requirement for the current DMP template.
 
+See the [Template Resources Customization Chart](Template-Resources-Customization-Chart) for a graphical view of customizations.
 
 Institutional Administrators, Resource Editors and Template Editors can customize public and institutional-only DMP templates for their institution.
 
