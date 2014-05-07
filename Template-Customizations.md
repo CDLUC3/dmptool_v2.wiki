@@ -13,7 +13,10 @@ There are three levels of template resources that Institutional Administrations 
 * **Template-level**: Resources (links or guidance) will display on every requirement for the specific DMP template.
 * **Requirement-level**: Resources (links, guidance, suggested answers, example answers) will display on the specific requirement for the current DMP template.
 
+In addition to Institutional resources, all DMP Templates have DMPTool resources (guidance and links) customized for all requirements.
+
 See the [Template Resources Customization Chart](Template-Resources-Customization-Chart) for a graphical view of customizations.
+
 
 Institutional Administrators, Resource Editors and Template Editors can customize public and institutional-only DMP templates for their institution.
 
