@@ -1,6 +1,6 @@
 Administrators can add institutional resources to help researchers complete their DMPs. _Resources_ are:
 
-* **Links:** URLs that point to web pages and documents.
+* **Links:** URLs (link text plus an URL) that point to web pages and documents.
 
 * **Guidance:** More detailed (textual) information to help researchers with a particular requirement (question).
 
