@@ -15,7 +15,7 @@ A template-level resource is added or edited from the Template Customization Ove
   1. Enter either a URL (for the link) or text to display (for the guidance)
   1. Click **Save Changes**
 1. Click **Link Selected Resource**
-1. Repeat these steps to add another Template Resource.
+1. Repeat these steps to add another Template-level Resource.
 
 Continue to [Customization Details](https://github.com/CDLUC3/dmptool/wiki/Template-Customization-Detail) to finish customizations.
 
