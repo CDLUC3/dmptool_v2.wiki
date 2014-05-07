@@ -12,19 +12,9 @@ Administrators can add institutional resources to help researchers complete thei
 
 Institutional Administrators, Resource Editors and Template Editors can customize public and institutional-only DMP templates for their institution.
 
-### Customize a DMP Template (Add new or edit existing)
+Start here to [Customize a DMP Template](https://github.com/CDLUC3/dmptool/wiki/Customize-Resources-for-DMP-Templates) (Add new or edit existing)
 
-Select "DMP Templates" in the Navigation bar.
-Locate the DMP Template, you may have to click through pages to see the one you want.
-Hover your cursor over the DMP Template name, and click **Customize**.
 
-[Creating a new customization](https://github.com/CDLUC3/dmptool/wiki/Template-Customization-Overview)
-
-Modifying an existing customization:
-
-* Change review status ([Customization Overview](https://github.com/CDLUC3/dmptool/wiki/Template-Customization-Overview))
-* Add or unlink template-level resources ([Edit an existing template resource](https://github.com/CDLUC3/dmptool/wiki/Template-Level-Resources))
-* Add or unlink requirement (question) resources ([Customization Details])
 
 
 
