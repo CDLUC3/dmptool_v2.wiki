@@ -17,8 +17,8 @@ A template is bla bla bla.
 
 ### Customizing resources for templates
 When you customize a template, bla bla bla.
-* [Basics: Template Customizations](Template-Customizations)
-* [Start Customizing DMP Templates](https://github.com/CDLUC3/dmptool/wiki/Customize-Resources-for-DMP-Templates)
+* [Basics: template customizations](Template-Customizations)
+* [Start customizing DMP templates](https://github.com/CDLUC3/dmptool/wiki/Customize-Resources-for-DMP-Templates)
 * [Chart of resource types](Template-Resources-Customization-Chart)
 
 
