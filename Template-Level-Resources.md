@@ -1,9 +1,10 @@
 A template resource, is a link (Link text + URL), added here on the Customization Overview, that will display on every requirement (question) for this specific DMP Template. See the [Resource Chart](https://github.com/CDLUC3/dmptool/wiki/Template-Resources-Customization-Chart) for the view of where resources are seen on DMP Templates.
 
-A template resource is added or edited from the Template Customization Overview page. See [Customize a DMP Template](https://github.com/CDLUC3/dmptool/wiki/Template-Customizations#customize-a-dmp-template-add-new-or-edit-existing) to start a template customization.
+A template resource is added or edited from the Template Customization Overview page (bottom of the page, see image below). If you are not on the Template Customization Overview page, see to start a template customizationSee [Customize a DMP Template](https://github.com/CDLUC3/dmptool/wiki/Template-Customizations#customize-a-dmp-template-add-new-or-edit-existing).
+
+![Add/Edit Template-Level Resources](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-TemplateResources.png?raw=true)
 
 ### Add a new template resource
-![Add/Edit Template-Level Resources](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-TemplateResources.png?raw=true)
 
 1. Click **Add a resource**
 1. Scan the list of resource types (Guidance or Links), click in the "Select" column to select the resource.
