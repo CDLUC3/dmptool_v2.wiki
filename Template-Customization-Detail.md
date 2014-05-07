@@ -41,3 +41,7 @@ The box below each tab displays existing customized resources: the DMP Resources
 You can also change the resource type by selecting a different type in the "Resource Type" pull-down.
 
 **NOTE:** The edits you make are to the resource and the change will be reflected in every template (or requirement) that resource is linked to.
+
+**Deleting a resource**
+* You can delete a resource, but that resource will be removed from EVERY template and requirement it was linked to. To delete click "Delete Resource" link (in red). We suggest that you only delete a resource that does not have any template associated with it.
+* Delete resources from the "Edit Resources" pages. Click on "Edit Customization" (notepad icon).
