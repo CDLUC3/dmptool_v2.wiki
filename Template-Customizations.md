@@ -12,7 +12,7 @@ Administrators can add institutional resources to help researchers complete thei
 
 Institutional Administrators, Resource Editors and Template Editors can customize public and institutional-only DMP templates for their institution.
 
-**Customize a DMP Template (Add new or edit existing)**
+### Customize a DMP Template (Add new or edit existing)
 
 Select "DMP Templates" in the Navigation bar.
 Locate the DMP Template, you may have to click through pages to see the one you want.
