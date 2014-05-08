@@ -12,6 +12,7 @@
 ### Creating templates
 A template is bla bla bla.
 * [Create a new template](Create-New-DMP-Templates)
+* [Edit an existing template](Edit-Existing-DMP-Templates)
 * [Template overview](DMP-Template-Overview)
 * [Enter template details](DMP-Template-Details)
 
