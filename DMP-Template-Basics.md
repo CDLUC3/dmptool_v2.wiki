@@ -10,7 +10,7 @@ There are three steps to creating DMP Templates:
 
 Once you have created a DMP Template, you can:
 * Edit the template basic information
-* Edit the template questions (details)
+* [Edit the template questions](Edit-Existing-DMP-Templates) (details)
 * Activate the template
 * Customize resources for the template
 
