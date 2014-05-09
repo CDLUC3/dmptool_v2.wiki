@@ -5,8 +5,10 @@ Institutional-Level resources are resources (links or guidance) that display on 
 From this page, you can:
 
 * Create New Institution-Level Resource
-![Add Institution-Level Resource](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-AddInstResources.png?raw=true)
   * Click **Create New Resource**
+
+![Add Institution-Level Resource](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-AddInstResources.png?raw=true)
+
   * Select the resource type (Guidance or Links)
   * Enter a Label for the resource
   * Enter either a URL (for the link) or text to display (for the guidance)
@@ -14,8 +16,11 @@ From this page, you can:
 
 
 * Edit the label, URL or text of the resource
-![Edit Institution-Level Resource](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-EditInstResources.png?raw=true)
+
   *  In the "Action" column of the list of Resources, click the notepad icon.
+
+![Edit Institution-Level Resource](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-EditInstResources.png?raw=true)
+
   *  Edit the Label or the text or URL as needed
   *  Click **Save Changes**
 
