@@ -7,7 +7,7 @@
 * [My Dashboard for administrators: an overview](%22My-Dashboard%22-for-Administrators)
 * [About administrator roles] (DMPTool-Administrator-Roles)
 * [Add or edit user roles](Add-or-Edit-Users-for-Administrative-Roles)
-* [Customizing your institutional profile](https://github.com/CDLUC3/dmptool/wiki/Institutional-Profile-Customizations)
+* [Customizing your institutional profile](Institutional-Profile-Customizations)
 
 ### Creating templates
 A template is bla bla bla.
@@ -20,7 +20,8 @@ A template is bla bla bla.
 ### Customizing resources for templates
 When you customize a template, bla bla bla.
 * [Basics: template customizations](Template-Customizations)
-* [Start customizing DMP templates](https://github.com/CDLUC3/dmptool/wiki/Customize-Resources-for-DMP-Templates)
+* [Start customizing DMP templates](Customize-Resources-for-DMP-Templates)
+* [Editing DMP template customizations](Customize-Resources-for-DMP-Templates]
 * [Chart of resource types](Template-Resources-Customization-Chart)
 
 
