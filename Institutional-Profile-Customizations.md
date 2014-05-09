@@ -2,8 +2,9 @@
 
 Users with Institutional Administrative role can edit the Institutional Profile. 
 
+**Institution Information**
 
-From the “My Dashboard” ribbon, select **Institutional Profile**. The following fields can be modified on the **Institutional Information** tab: 
+From the “My Dashboard” ribbon, select **Institutional Profile**. The following fields can be modified on the "Institutional Information" tab. After you have made any changes, click **Save Changes** (button at the bottom of the screen): 
 
 * Institution Full Name 
 * Institution short name 
