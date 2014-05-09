@@ -1,0 +1,23 @@
+### Basics for Setting up a DMP Template
+
+Institution administrators can create DMP templates for their institutional users, or public templates that anyone using DMPTool can use. 
+
+There are three steps to creating DMP Templates:
+
+1. Set up a DMP template w/ questions
+1. Customize resources for the template (if needed)
+1. Activate the template
+
+Once you have created a DMP Template, you can:
+* Edit the template basic information
+* Edit the template questions (details)
+* Activate the template
+* Customize resources for the template
+
+
+**Deactivating a Template**
+
+Once a DMP Template is created, it cannot be deleted from DMPTool. There is a chance that a DMP was created using the template. To remove a template from institutional or public view, that you created, "Deactivate" it. 
+* Click **DMP Templates** in the navigation bar.
+* Locate the template in the list.
+* Hover over the template name and click **Deactivate**.
