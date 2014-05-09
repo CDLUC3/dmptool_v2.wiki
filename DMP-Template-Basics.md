@@ -6,7 +6,7 @@ There are three steps to creating DMP Templates:
 
 1. [Set up a DMP template](DMP-Template-Overview) w/ questions
 1. [Customize resources[(Customize-Resources-for-DMP-Templates) for the template (if needed)
-1. Activate the template
+1. [Activate the template[(DMP-Template-Basics#activating-a-template)
 
 Once you have created a DMP Template, you can:
 * [Edit the template basic information](DMP-Template-Overview)
