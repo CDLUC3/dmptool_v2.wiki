@@ -1,4 +1,3 @@
-To get started 
 
 ### The DMP Template Overview Page
 
