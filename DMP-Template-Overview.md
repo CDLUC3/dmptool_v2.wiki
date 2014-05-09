@@ -35,4 +35,4 @@ Provide Links (URL and text for the link) to sample DMPs, if desired.
 
 Once the above information is entered, click **Save and Next**.
 
-This moves you to the Customize Template Details screen. For this next step, go to the [DMP Template Details](https://github.com/CDLUC3/dmptool/wiki/DMP-Template-Details) wiki page.
+This moves you to the [Customize Template Details](DMP-Template-Details) screen.
