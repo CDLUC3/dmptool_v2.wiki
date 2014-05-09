@@ -9,8 +9,13 @@ There are three steps to creating DMP Templates:
 1. [Activate the template](DMP-Template-Basics#activating-a-template)
 
 Edit Existing DMP Templates:
-* [Edit the template basic information](DMP-Template-Overview)
-* [Edit the template questions](Edit-Existing-DMP-Templates) (details)
+* Template basic information
+   * Click **DMP Templates** in the navigation bar.
+   * Locate the template in the list.
+   * Hover over the template name and click **Overview**.
+
+
+   * [Edit the template questions](Edit-Existing-DMP-Templates) (details)
 
 
 ### Activating a Template
