@@ -13,6 +13,7 @@ Edit Existing DMP Templates:
    * Click **DMP Templates** in the navigation bar.
    * Locate the template in the list.
    * Hover over the template name and click **Overview**.
+   * See [DMP Template Overview](DMP-Template-Overview)
 
 * [Edit the template questions](Edit-Existing-DMP-Templates) (details)
 
