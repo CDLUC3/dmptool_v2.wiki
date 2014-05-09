@@ -2,7 +2,7 @@
 
 Users with Institutional Administrative role can edit the Institutional Profile. From the Institution Profile you can modify:
 
-Institution Information
+[Institution Information](Institutional-Profile-Customizations#institution-information)
 Institutional Resources
 Institution Hierarchy
 Assign Roles
