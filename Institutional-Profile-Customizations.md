@@ -27,6 +27,7 @@ From the “My Dashboard” ribbon, select **Institutional Profile**. The follow
 
 Administrators can also upload an institutional logo. Logos can be in .jpeg, .png, .jpg, or .gif format and should be approximately 170 by 60, but will be resized on upload.
 * Select a file by clicking "Choose File".
+* Browse for the file on your local system.
 * Click **Upload**.
 
 The logo will appear for all institutional-logged in users, on all DMPTool pages just above the “My Dashboard” ribbon.
