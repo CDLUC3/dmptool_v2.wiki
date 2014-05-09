@@ -16,7 +16,7 @@ A template-level resource is added or edited on the bottom of Template Customiza
   1. Click **Save Changes**
 1. Repeat these steps to add another Template-level Resource.
 
-Continue to [Customization Details](https://github.com/CDLUC3/dmptool/wiki/Template-Customization-Detail) to finish customizations.
+Click **Customization Details** to continue with customizing questions:  [Customization Details](https://github.com/CDLUC3/dmptool/wiki/Template-Customization-Detail).
 
 
 
