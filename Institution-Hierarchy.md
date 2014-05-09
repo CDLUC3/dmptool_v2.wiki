@@ -1,0 +1,1 @@
+The DMPTool has the flexibility for institutions to define hierarchies within their institution. To add a sub-institution, select the Institution Hierarchy tab on the "Institution Profile" page. If you need to use Institution Hierarchy, contact the DMPTool team at UC3@ucop.edu for help.
