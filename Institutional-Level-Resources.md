@@ -8,8 +8,9 @@ From this page, you can:
   * Enter either a URL (for the link) or text to display (for the guidance)
   * Click Save Changes
 
-
 * Edit an existing Institutional Resource
+
+
 * Remove an Institutional Resource
 
 
