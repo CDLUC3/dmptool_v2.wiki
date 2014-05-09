@@ -16,10 +16,9 @@ From this page, you can:
 
 
 * Edit the label, URL or text of the resource
+![Edit Institution-Level Resource](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-EditInstResources.png?raw=true)  
+
   *  In the "Action" column of the list of Resources, click the notepad icon.
-
-![Edit Institution-Level Resource](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-EditInstResources.png?raw=true)
-
   *  Edit the Label or the text or URL as needed
   *  Click **Save Changes**
 
