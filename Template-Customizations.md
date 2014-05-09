@@ -20,7 +20,7 @@ See the [Template Resources Customization Chart](Template-Resources-Customizatio
 
 Institutional Administrators, Resource Editors and Template Editors can customize public and institutional-only DMP templates for their institution.
 
-Start here to [Customize a DMP Template](https://github.com/CDLUC3/dmptool/wiki/Customize-Resources-for-DMP-Templates) (Add new or edit existing)
+Start here to [Customize Resources for a DMP Template](https://github.com/CDLUC3/dmptool/wiki/Customize-Resources-for-DMP-Templates) (Add new or edit existing)
 
 
 
