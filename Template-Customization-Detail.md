@@ -1,13 +1,13 @@
 ### Customization Details Screen
 
-The left column displays the template outline, listing the DMP requirements. The right-side is a tabbed display of resources (Guidance, Links, Suggested Response and Example Response). 
+The left column displays the template outline, listing the DMP requirements. The right-side is a tabbed display of resources (Guidance, Links, Suggested Response and Example Response), referred to "resource box" in these instructions. 
 
-The box below each tab displays existing customized resources. You may see none, or one or more of the following: the DMP Resources (global-level resources defined in the DMPTool, that every DMPTool user sees regardless of institution), Institutional resources (resources that are configured on the "Institutional Profile" page), template-level resources (configured on the "Customization Overview" page) and requirement-level resources for the specific requirement.
+The resource box below each tab displays existing customized resources. You may see none, or one or more of the following: the DMP Resources (global-level resources defined in the DMPTool, that every DMPTool user sees regardless of institution), Institutional resources (resources that are configured on the "Institutional Profile" page), template-level resources (configured on the "Customization Overview" page) and requirement-level resources for the specific requirement.
 
 
 **Add Requirement-level resources:**
 
-1. Click on a requirement on the left. 
+1. Click on a requirement on the left, in the Template Outline box. 
 1. Select the tab for the resource type you want to customize (Guidance, Links, Suggested Response, or Example Response). 
 1. Click on the **Add** button at the bottom of the resource box.
 1. If the resource exists (has been used on another DMP template):
