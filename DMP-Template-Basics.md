@@ -15,8 +15,11 @@ Edit Existing DMP Templates:
    * Hover over the template name and click **Overview**.
    * See [DMP Template Overview](DMP-Template-Overview)
 
-* [Edit the template questions](Edit-Existing-DMP-Templates) (details)
-
+* Edit the template questions
+   * Click **DMP Templates** in the navigation bar.
+   * Locate the template in the list.
+   * Hover over the template name and click **Details**.
+   * See [DMP Template Details](DMP-Template-Details)
 
 ### Activating a Template
 In order for DMP templates to appear on user's list of templates, the template must be active: To activate a template:
