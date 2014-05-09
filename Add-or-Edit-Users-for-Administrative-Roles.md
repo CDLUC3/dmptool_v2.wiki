@@ -16,6 +16,7 @@ _Note_: Before assigning roles, the user must have a DMPTool account.
 ### Edit existing user roles
 1. For the desired user, click the notepad icon under "Edit User Role".
 1. Click to add a "check" to grant a role, or click to remove a "check" to remove a role.
+![EditUserRoles](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-EditUserRoles.png?raw=true)
 1. Click **Save Changes**.
 
 
