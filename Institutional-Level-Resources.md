@@ -12,11 +12,10 @@ From this page, you can:
   * Select the resource type (Guidance or Links)
   * Enter a Label for the resource
   * Enter either a URL (for the link) or text to display (for the guidance)
-  * Click Save Changes
+  * Click **Save Changes**
 
 
 * Edit the label, URL or text of the resource
-
   *  In the "Action" column of the list of Resources, click the notepad icon.
 
 ![Edit Institution-Level Resource](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-EditInstResources.png?raw=true)
