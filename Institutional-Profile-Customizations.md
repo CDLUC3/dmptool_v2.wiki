@@ -12,6 +12,8 @@ Users with Institutional Administrative role can edit the Institutional Profile.
 
 From the “My Dashboard” ribbon, select **Institutional Profile**. The following fields can be modified on the "Institutional Information" tab. After you have made any changes, click **Save Changes** (button at the bottom of the screen): 
 
+![Institution Information](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-InstitutionProfile.png?raw=true)
+
 * Institution Full Name 
 * Institution short name 
 * Institution URL and the Link text (use a URL for a local web site with DMP help) 
