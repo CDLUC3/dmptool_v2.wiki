@@ -21,7 +21,7 @@ A template is bla bla bla.
 When you customize a template, bla bla bla.
 * [Basics: template customizations](Template-Customizations)
 * [Start customizing DMP templates](Customize-Resources-for-DMP-Templates)
-* [Editing DMP template customizations](Customize-Resources-for-DMP-Templates]
+* [Editing DMP template customizations](Customize-Resources-for-DMP-Templates)
 * [Chart of resource types](Template-Resources-Customization-Chart)
 
 
