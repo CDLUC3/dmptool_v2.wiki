@@ -3,7 +3,7 @@
 Users with Institutional Administrative role can edit the Institutional Profile. 
 
 
-From the “My Dashboard” ribbon, select **Institutional Profile**. The following fields can be changed on the **Institutional Information** tab: 
+From the “My Dashboard” ribbon, select **Institutional Profile**. The following fields can be modified on the **Institutional Information** tab: 
 
 * Institution Full Name 
 * Institution short name 
@@ -16,7 +16,7 @@ From the “My Dashboard” ribbon, select **Institutional Profile**. The follow
  
 * Descriptive text
 
-Administrators can also upload an institutional logo. 
+Administrators can also upload an institutional logo. Logos can be in .jpeg, .png, .jpg, or .gif format and should be approximately 170 by 60, but will be resized on upload.
 * Select a file by clicking "Choose File".
 * Click **Upload**.
 
