@@ -1,8 +1,8 @@
 ### Customize a DMP Template (Add new or edit existing)
 
-Select "DMP Templates" in the Navigation bar.
-Locate the DMP Template, you may have to click through pages to see the one you want.
-Hover your cursor over the DMP Template name, and click **Customize**.
+* Select "DMP Templates" in the Navigation bar.
+* Locate the DMP Template, you may have to click through pages to see the one you want.
+* Hover your cursor over the DMP Template name, and click **Customize**.
 
 [Creating a new customization](https://github.com/CDLUC3/dmptool/wiki/Template-Customization-Overview)
 
