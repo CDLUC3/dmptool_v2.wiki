@@ -20,7 +20,7 @@ The resource box below each tab displays existing customized resources. You may 
   1.   Fully describe the resource in the text box (or a URL for "Link" resources).
   1.   Click **Save Changes**
 1. To add another resource for this requirement, go back to step 2 above.
-1. Repeat for each requirement, start with step 1 above.
+1. Repeat for each requirement, starting with step 1 above.
 
 **Unlink (Remove) Requirement specific resources:**
 
