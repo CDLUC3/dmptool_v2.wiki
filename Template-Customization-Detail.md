@@ -26,7 +26,7 @@ The resource box below each tab displays existing customized resources. You may 
 
 1.  Click on a requirement on the left. 
 1.  Select the tab for the resource type you want to remove (unlink) from the requirement.
-1.  Click on "Edit Customization" (notepad icon).
+1.  Click the resource's "Edit Customization" (notepad) icon.
 1.  Click on the "broken link" icon for the DMP Template you are customizing. Unlinking only removes the resource from displaying on the current DMP template, it does not remove it from other DMP Templates. 
 
 
@@ -34,7 +34,7 @@ The resource box below each tab displays existing customized resources. You may 
 
 1. Click on a requirement on the left. 
 1. Select the tab for the resource type you want to edit.
-1. Click on "Edit Customization" (notepad icon).
+1. Click the resource's "Edit Customization" (notepad) icon.
 1. Edit the text or URL as needed
 1. Click **Save Changes**
 
