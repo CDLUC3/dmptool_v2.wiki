@@ -10,7 +10,7 @@ Once the basic information for Template Customization has been saved, the follow
 
 ![New Customization template-level resources](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-NewTemplateResources.png?raw=true)
 
-1. _Optional:_  [Add a template-level resource](https://github.com/CDLUC3/dmptool/wiki/Template-Level-Resources), if needed. A template-level resource, is a link (Link text + URL) and/or guidance, added here on the Customization Overview, that will display on every requirement (question) for this specific DMP Template. See the [Resource Chart](https://github.com/CDLUC3/dmptool/wiki/Template-Resources-Customization-Chart) for the view of where resources are seen on DMP Templates.
+ _Optional:_  [Add a template-level resource](https://github.com/CDLUC3/dmptool/wiki/Template-Level-Resources), if needed. A template-level resource, is a link (Link text + URL) and/or guidance, added here on the Customization Overview, that will display on every requirement (question) for this specific DMP Template. See the [Resource Chart](https://github.com/CDLUC3/dmptool/wiki/Template-Resources-Customization-Chart) for the view of where resources are seen on DMP Templates.
 
 
 To set up detailed, question specific resources, continue by clicking **Customization Details** button.
