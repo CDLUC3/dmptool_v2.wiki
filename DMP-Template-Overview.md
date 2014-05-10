@@ -12,7 +12,7 @@ The name should help you identify the data management template and will be liste
 <LI>Institutional - only those researchers at your institution will see the template.</LI>
 
 
-  **Institution:** If you administer more than one institution, or an institutional hierarchy, choose which institution this DMP template is for. Most administrators will only manage one institution.
+**Institution:** If you administer more than one institution, or an institutional hierarchy, choose which institution this DMP template is for. Most administrators will only manage one institution.
 </dd>
 
 
