@@ -1,10 +1,23 @@
 The specific questions (requirement) that the researcher is to answer are define on the DMP Template Details screen. The left-side is the template outline (displaying the requirement label for each question). The right-side is the requirement box where the details of the question are specified.
 
-For each template question:
+Adding template questions:
 
 1. Click **Add Requirement**
 1. Complete the fields in the Requirements box (see below for explanations of the [Requirement box fields](DMP-Template-Details#requirement-box-fields).
 1. Click **save**.
+
+Deleting template questions:
+
+1. Click the question in the Template Outline to display the question in the requirement box (to make sure this is the question you want to delete).
+1. Click the red X next to the question i the Template Outline.
+1. Confirm the deletion.
+
+Editing template questions:
+
+1. Click the question in the Template Outline to display the question in the requirement box.
+1. Make the desired changes to the fields (see below for explanations of the [Requirement box fields](DMP-Template-Details#requirement-box-fields).
+1. Click **Save**.
+
 
 As you work on a DMP Template, you can quit and go back and finish at any time. Go back to [Editing existing DMP Templates](DMP-Template-Basics#edit-existing-dmp-templates)
 
@@ -14,7 +27,7 @@ As you work on a DMP Template, you can quit and go back and finish at any time. 
  
 <dl><DT></dt>
 <dd>  **Requirement Label (required field):**
-A short abbreviated version of the question. The requirement label displays on the left-side in the Template outline (on DMP Template Details screen as well as the DMP Details page (when creating a DMP).
+A short abbreviated version of the question. The requirement label displays on the left-side in the Template outline (on DMP Template Details screen as well as the DMP Details page when creating a DMP).
  
   **Detailed Question (required option):**
 The complete question that a researcher is required to answer.
