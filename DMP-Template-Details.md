@@ -3,10 +3,10 @@ The specific questions (requirement) that the researcher is to answer are define
 For each template question:
 
 1. Click **Add Requirement**
-1. Complete the fields in the Requirements box (see below for explanations of the Requirement box fields).
+1. Complete the fields in the Requirements box (see below for explanations of the [Requirement box fields](DMP-Template-Details#requirement-box-fields).
 1. Click **save**.
 
-As you work on a DMP Template, you can quit and go back and finish at any time. Go back to [Editing existing DMP Templates](https://github.com/CDLUC3/dmptool/wiki/DMP-Template-Basics#edit-existing-dmp-templates)
+As you work on a DMP Template, you can quit and go back and finish at any time. Go back to [Editing existing DMP Templates](DMP-Template-Basics#edit-existing-dmp-templates)
 
 
 
