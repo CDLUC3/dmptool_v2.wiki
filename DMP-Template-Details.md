@@ -11,7 +11,7 @@ As you work on a DMP Template, you can quit and go back and finish at any time. 
 Deleting template questions:
 
 1. Click the question in the Template Outline to display the question in the requirement box (to make sure this is the question you want to delete).
-1. Click the red X next to the question i the Template Outline.
+1. Click the red X next to the question in the Template Outline.
 1. Confirm the deletion.
 
 Editing template questions:
@@ -20,9 +20,11 @@ Editing template questions:
 1. Make the desired changes to the fields (see below for explanations of the [Requirement box fields](DMP-Template-Details#requirement-box-fields)).
 1. Click **Save**.
 
+Re-arranging the order of questions:
 
+If you decide that you need to re-arrange the display of the DMP Template questions, you can drag and drop the question labels in the Template outline.
 
-
+* Click-hold and then drag the desired question to the new location in the outline.
 
 
 ### Requirement box fields:
