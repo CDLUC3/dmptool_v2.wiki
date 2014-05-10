@@ -24,6 +24,7 @@ When you customize a template, bla bla bla.
 
 ### Advanced Topics
 * [Review functionality](Review-Functionality)
+* [Advanced DMP Templates](Advanced-DMP-Templates)
 
 
 ***
