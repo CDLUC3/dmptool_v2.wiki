@@ -14,7 +14,7 @@ The name should help you identify the data management template and will be liste
 
   **Institution:** If you administer more than one institution, or an institutional hierarchy, choose which institution this DMP template is for. Most administrators will only manage one institution.
 </dd>
-</dl>
+
 
 Optional Information:
 <dl><DT></dt>
@@ -31,7 +31,7 @@ Provide Links (URL and text for the link) to specific institutional instructions
   **Sample plans:**
 Provide Links (URL and text for the link) to sample DMPs, if desired.
 </dd>
-</dl>
+
 Once the above information is entered, click **Save and Next**.
 
 This moves you to the [Customize Template Details](DMP-Template-Details) screen.
