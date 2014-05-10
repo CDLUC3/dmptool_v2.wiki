@@ -3,6 +3,7 @@
 The DMPTool has the flexibility for institutions to create DMP Templates with "grouped" requirements. Similar requirements can be grouped together under a single requirement group. 
 
 Start from the [DMP Template Details](DMP-Template-Details) screen.
+
 1. Click **Add Group** 
 1. Give the Group a name (label)
 1. Click **Save**
