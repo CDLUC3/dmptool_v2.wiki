@@ -28,6 +28,7 @@ In order for DMP templates to appear on user's list of templates, the template m
 * Hover over the template name and click **Activate**.
 
 You can also activate a template from the [DMP Template Details](DMP-Template-Details) screen. Click the **Activate** button on the left, under the template outline.
+**Note**: Once a DMP Template has been activated, requirements cannot be changed.
 
 **Deactivating a Template**
 
