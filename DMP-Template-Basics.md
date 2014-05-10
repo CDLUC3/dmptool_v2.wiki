@@ -8,7 +8,7 @@ There are three steps to creating DMP Templates:
 1. [Customize resources](Customize-Resources-for-DMP-Templates) for the template (if needed)
 1. [Activate the template](DMP-Template-Basics#activating-a-template)
 
-Edit Existing DMP Templates:
+### Edit Existing DMP Templates:
 * Template basic information (Template visibility, Start/End Date, Set/unset Review Requirement, add links, add sample plan)
    * Click **DMP Templates** in the navigation bar.
    * Locate the template in the list.
