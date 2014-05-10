@@ -7,14 +7,14 @@ The review status indicates whether or not DMPs associated with a specific templ
 
 **DMP Templates**
 
-When creating an Institutional DMP Template, the review status is set on the "DMP Template Overview" screen.
+When creating an Institutional DMP Template, the review status can be set on the "DMP Template Overview" screen.
 
 **DMP Customization**
 
 Review status can be set on any public or institution template during the customization of DMP Templates. The review status is set on the "Customization Overview" screen.
 
 
-Review
+Review buttons for researcher
 
 States of Data Management Plans
 
@@ -22,3 +22,7 @@ States of Data Management Plans
 ### Reviewing DMPs
 
 Institutional Reviewers 
+   comments
+   e-mail notifications
+   reject/approved for formal
+
