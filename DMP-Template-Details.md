@@ -3,8 +3,10 @@ The specific questions (requirement) that the researcher is to answer are define
 Adding template questions:
 
 1. Click **Add Requirement**
-1. Complete the fields in the Requirements box (see below for explanations of the [Requirement box fields](DMP-Template-Details#requirement-box-fields).
+1. Complete the fields in the Requirements box (see below for explanations of the [Requirement box fields](DMP-Template-Details#requirement-box-fields)).
 1. Click **save**.
+
+As you work on a DMP Template, you can quit and go back and finish at any time. Go back to [Editing existing DMP Templates](DMP-Template-Basics#edit-existing-dmp-templates).
 
 Deleting template questions:
 
@@ -15,11 +17,11 @@ Deleting template questions:
 Editing template questions:
 
 1. Click the question in the Template Outline to display the question in the requirement box.
-1. Make the desired changes to the fields (see below for explanations of the [Requirement box fields](DMP-Template-Details#requirement-box-fields).
+1. Make the desired changes to the fields (see below for explanations of the [Requirement box fields](DMP-Template-Details#requirement-box-fields)).
 1. Click **Save**.
 
 
-As you work on a DMP Template, you can quit and go back and finish at any time. Go back to [Editing existing DMP Templates](DMP-Template-Basics#edit-existing-dmp-templates)
+
 
 
 
