@@ -30,6 +30,10 @@ Activating the DMP Template:
 
 There are several ways to activate a DMP Template, one way is to click the **Activate** button on the DMP Template Details screen. Make sure you have customized the template (if you wish) before activating.
 
+Creating group requirements:
+
+https://github.com/CDLUC3/dmptool/wiki/Advanced-DMP-Templates#creating-groups-for-dmp-templates
+
 ### Requirement box fields:
  
 <dl><DT></dt>
