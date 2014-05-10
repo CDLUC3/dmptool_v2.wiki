@@ -2,3 +2,20 @@ The specific questions (requirement) that the researcher is to answer are define
 
 For each question in the template, complete the following:
  
+<dl><DT></dt>
+<dd>  **Requirement Label (required field):**
+A short abbreviated version of the question. The requirement label displays on the left-side in the Template outline (on DMP Template Details screen as well as the DMP Details page (when creating a DMP).
+ 
+  **Detailed Question (required option):**
+The complete question that a researcher is required to answer.
+
+  **Obligation:** 
+Specifies whether an answer to a specific question is mandatory the DMP can be completed. _Optional_ is the default.
+
+  **Question Type:** 
+The format of the answer. Answers can be of type:
+*  _text (default)_: minimal structured text in a "text box"
+*  _numeric_: for integer or real number answers, with an optional unit of measure.
+*  _Datet_: YYYY, YYY-MM, or YYYY-MM-DD
+*  _Enum_: answers are an ordered list of values from which the researcher can select
+</dd>
