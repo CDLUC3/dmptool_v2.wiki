@@ -1,6 +1,15 @@
 The specific questions (requirement) that the researcher is to answer are define on the DMP Template Details screen. The left-side is the template outline (displaying the requirement label for each question). The right-side is the requirement box where the details of the question are specified.
 
-For each question in the template, complete the following:
+For each template question:
+1. Click **Add Requirement**
+2. Complete the fields in the Requirements box (see below for explanations of the Requirement box fields).
+1. Click **save**.
+
+As you work on a DMP Template, you can quit and go back and finish at any time. Go back to [Editing existing DMP Templates](https://github.com/CDLUC3/dmptool/wiki/DMP-Template-Basics#edit-existing-dmp-templates)
+
+
+
+### Requirement box fields:
  
 <dl><DT></dt>
 <dd>  **Requirement Label (required field):**
