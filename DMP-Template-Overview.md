@@ -8,8 +8,8 @@
 The name should help you identify the data management template and will be listed on the DMP Templates page for editors as well in the menu for researchers to select when creating a new DMP.
  
   **Visibility (required option):**
-<LI>Public - this template will show in the list of DMP Templates for all institutions.</LI>
-<LI>Institutional - only those researchers at your institution will see the template.</LI>
+* <LI>Public - this template will show in the list of DMP Templates for all institutions.</LI>
+* <LI>Institutional - only those researchers at your institution will see the template.</LI>
 
 
 **Institution:** If you administer more than one institution, or an institutional hierarchy, choose which institution this DMP template is for. Most administrators will only manage one institution.
