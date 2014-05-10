@@ -1,6 +1,6 @@
-Administrators have the option of setting a Review option for DMPs. A DMP review status is either "required", "informal", or "no review" (no review is the default).
+Administrators have the option of setting a Review option for DMPs. A DMP review status is either "formal" "required", "informal", or "no review" (no review is the default).
 
-The review status is set as part of customizing DMP templates or when creating an institutional DMP template. Users with the role of Institutional Reviewer are able to review DMPs.
+The review status indicates whether or not DMPs associated with a specific template are to be reviewed and is set as part of customizing DMP templates or when creating an institutional DMP template. Users with the role of Institutional Reviewer are able to review DMPs.
 
 
 ### Setting Review Requirement
@@ -11,7 +11,14 @@ When creating an Institutional DMP Template, the review status is set on the "DM
 
 **DMP Customization**
 
-Review status can be set on any public or institution template when customizing DMP Templates. The review status is set on 
+Review status can be set on any public or institution template during the customization of DMP Templates. The review status is set on the "Customization Overview" screen.
+
+
+Review
+
+States of Data Management Plans
 
 
 ### Reviewing DMPs
+
+Institutional Reviewers 
