@@ -26,6 +26,9 @@ If you decide that you need to re-arrange the display of the DMP Template questi
 
 * Click-hold and then drag the desired question to the new location in the outline.
 
+Activating the DMP Template:
+
+There are several ways to activate a DMP Template, one way is to click the **Activate** button on the DMP Template Details screen. Make sure you have customized the template (if you wish) before activating.
 
 ### Requirement box fields:
  
