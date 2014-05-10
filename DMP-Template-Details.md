@@ -32,7 +32,7 @@ There are several ways to activate a DMP Template, one way is to click the **Act
 
 Creating group requirements:
 
-https://github.com/CDLUC3/dmptool/wiki/Advanced-DMP-Templates#creating-groups-for-dmp-templates
+See [Creating Group Requirements](Advanced-DMP-Templates#creating-groups-for-dmp-templates) on the Advanced DMP Templates page.
 
 ### Requirement box fields:
  
