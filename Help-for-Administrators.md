@@ -9,7 +9,7 @@
 A template is bla bla bla.
 * [Basics: Creating DMP Templates](DMP-Template-Basics)
 * [Edit an existing template](DMP-Template-Basics#edit-existing-dmp-templates)
-* Advanced DMP Templates
+* [Advanced DMP Templates](Advanced-DMP-Templates)
 
 
 
