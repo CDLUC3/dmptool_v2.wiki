@@ -8,7 +8,7 @@
 ### Creating templates
 A template is bla bla bla.
 * [Basics: Creating DMP Templates](DMP-Template-Basics)
-* [Edit an existing template](Edit-Existing-DMP-Templates)
+* [Edit an existing template](DMP-Template-Basics#edit-existing-dmp-templates)
 * Advanced DMP Templates
 
 
