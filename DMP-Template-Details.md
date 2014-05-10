@@ -1,5 +1,7 @@
 The specific questions (requirement) that the researcher is to answer are define on the DMP Template Details screen. The left-side is the template outline (displaying the requirement label for each question). The right-side is the requirement box where the details of the question are specified.
 
+![DMP Template Details screen](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-TemplateDetails.png?raw=true)
+
 Adding template questions:
 
 1. Click **Add Requirement**
@@ -35,7 +37,9 @@ Creating group requirements:
 See [Creating Group Requirements](Advanced-DMP-Templates#creating-groups-for-dmp-templates) on the Advanced DMP Templates page.
 
 ### Requirement box fields:
- 
+
+![Template Requirements Box](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-TemplateRequirements.png?raw=true) 
+
 <dl><DT></dt>
 <dd>  **Requirement Label (required field):**
 A short abbreviated version of the question. The requirement label displays on the left-side in the Template outline (on DMP Template Details screen as well as the DMP Details page when creating a DMP).
