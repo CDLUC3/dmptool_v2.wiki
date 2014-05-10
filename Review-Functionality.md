@@ -1,3 +1,12 @@
-Setting Review Process
+Administrators have the option of setting a Review option for their researchers' DMPs.
 
-Review Data Management Plans
+
+
+
+### Setting Review Requirement
+
+**DMP Templates**
+
+
+
+**DMP Customization**
