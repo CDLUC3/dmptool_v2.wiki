@@ -2,6 +2,8 @@
 
 The left column displays the template outline, listing the DMP requirements. The right-side is a tabbed display of resources (Guidance, Links, Suggested Response and Example Response), referred to "resource box" in these instructions. 
 
+![Customization Details](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-CustomizeDetails.png?raw=true)
+
 The resource box below each tab displays existing customized resources. You may see none, or one or more of the following: the DMP Resources (global-level resources defined in the DMPTool, that every DMPTool user sees regardless of institution), Institutional resources (resources that are configured on the "Institutional Profile" page), template-level resources (configured on the "Customization Overview" page) and requirement-level resources for the specific requirement.
 
 
