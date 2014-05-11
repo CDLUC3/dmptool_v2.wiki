@@ -1,7 +1,7 @@
 **Quick Navigation:**
 
 |          Resources      | Resource Type | Customize On...|Displays On...|
-| -----URL or text--------- |-------------|-------------|-------------|
+| -----URL or text--------- |-------------|-------------|---    ----------|
 
 |   [Add Requirement-level Resources](Template-Customization-Detail#add-requirement-level-resources)                       |   [Unlink (Remove) Requirement specific resources](Template-Customization-Detail#unlink-remove-requirement-specific-resources)    |
 
