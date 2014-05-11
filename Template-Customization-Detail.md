@@ -25,7 +25,6 @@ The resource box below each tab displays existing customized resources. You may 
   1.   Click **Link Selected Resource**
 1. If the resource does not exist:
   1.   Select **Add a new resource**
-
 ![Add New Resource](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-AddNewResource.png?raw=true)
   1.   The Resource type should display the correct type, if not select the correct one from the dropdown menu.
   1.   Give the resource a short descriptive label.
