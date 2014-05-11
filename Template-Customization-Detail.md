@@ -1,3 +1,10 @@
+**Quick Navigation:**
+Add Requirement-level Resources
+Unlink (Remove) Requirement specific resources
+Editing the label, URL or text of the resource
+Deleting a resource
+
+
 ### Customization Details Screen
 
 The left column displays the template outline, listing the DMP requirements. The right-side is a tabbed display of resources (Guidance, Links, Suggested Response and Example Response), referred to "resource box" in these instructions. 
@@ -8,7 +15,7 @@ The resource box below each tab displays existing customized resources. You may 
 
 ![Customization Resource Box](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-ResourceBox.png?raw=true)
 
-**Add Requirement-level resources:**
+### Add Requirement-level resources:
 
 1. Click on a requirement on the left, in the Template Outline box. 
 1. Select the tab for the resource type you want to customize (Guidance, Links, Suggested Response, or Example Response). 
@@ -25,7 +32,7 @@ The resource box below each tab displays existing customized resources. You may 
 1. To add another resource for this requirement, go back to step 2 above.
 1. Repeat for each requirement, starting with step 1 above.
 
-**Unlink (Remove) Requirement specific resources:**
+### Unlink (Remove) Requirement specific resources:
 
 1.  Click on a requirement on the left. 
 1.  Select the tab for the resource type you want to remove (unlink) from the requirement.
@@ -33,7 +40,7 @@ The resource box below each tab displays existing customized resources. You may 
 1.  Click on the "broken link" icon for the DMP Template you are customizing. Unlinking only removes the resource from displaying on the current DMP template, it does not remove it from other DMP Templates. 
 
 
-**Editing the label, URL or text of the resource**
+### Editing the label, URL or text of the resource
 
 1. Click on a requirement on the left. 
 1. Select the tab for the resource type you want to edit.
@@ -45,7 +52,7 @@ You can also change the resource type by selecting a different type in the "Reso
 
 **NOTE:** The edits you make are to the resource and the change will be reflected in every template (or requirement) that resource is linked to.
 
-**Deleting a resource**
+### Deleting a resource
 
 _**You can delete a resource, but that resource will be removed from EVERY template and requirement it was linked to. **_
 * Delete resources from the "Edit Resources" pages. Click on the resource's "Edit Customization" (notepad) icon.
