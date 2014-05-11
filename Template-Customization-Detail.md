@@ -6,8 +6,7 @@ The left column displays the template outline, listing the DMP requirements. The
 
 The resource box below each tab displays existing customized resources. You may see none, or one or more of the following: the DMP Resources (global-level resources defined in the DMPTool, that every DMPTool user sees regardless of institution), Institutional resources (resources that are configured on the "Institutional Profile" page), template-level resources (configured on the "Customization Overview" page) and requirement-level resources for the specific requirement.
 
-![Cstomization Resource Box](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-ResourceBox.png?raw=true)
-
+![Customization Resource Box](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-ResourceBox.png?raw=true)
 
 **Add Requirement-level resources:**
 
