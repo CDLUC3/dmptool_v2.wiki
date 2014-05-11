@@ -14,18 +14,19 @@ From the “My Dashboard” ribbon, select **Institutional Profile**. The follow
 
 ![Institution Information](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-InstitutionProfile.png?raw=true)
 
-* Institution Full Name 
-* Institution short name 
-* Institution URL and the Link text (use a URL for a local web site with DMP help) 
+* **Institution Full Name** 
+* **Institution short name** 
+* **Institution URL** and the **Link text** (use a URL for a local web site with DMP help) 
     
     The institutional URL will appear in the right-side of the institutional branding ribbon (along with the logo and Institution name)
-* Administrator Contact (name and e-mail address, can be an e-mail address for a group for DMP help) 
+
+* **Administrator Contact** (name and e-mail address, can be an e-mail address for a group for DMP help) 
     
     The admin contact will appear in upper the right-side of the institutional branding ribbon (along with the logo and Institution name) AND will be the e-mail address that e-mail sent through the "Contact Us" top link (when users are logged in to your institutions) will be delivered.
  
-* Descriptive text
+* **Descriptive text**
 
-Administrators can also upload an institutional logo. Logos can be in .jpeg, .png, .jpg, or .gif format and should be approximately 170 by 60, but will be resized on upload.
+* **Logo**: Administrators can also upload an institutional logo. Logos can be in .jpeg, .png, .jpg, or .gif format and should be approximately 170 by 60, but will be resized on upload.
 * Select a file by clicking "Choose File".
 * Browse for the file on your local system.
 * Click **Upload**.
