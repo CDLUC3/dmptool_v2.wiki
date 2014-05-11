@@ -1,4 +1,4 @@
-**Quick Navigation:**
+**Quick Navigation for Customizations:**
 
 * [Add Requirement-level Resources](Template-Customization-Detail#add-requirement-level-resources)
 * [Unlink (Remove) Requirement specific resources](Template-Customization-Detail#unlink-remove-requirement-specific-resources)
