@@ -3,7 +3,7 @@
 * [Add Requirement-level Resources](Template-Customization-Detail#add-requirement-level-resources)
 * [Unlink (Remove) Requirement specific resources](Template-Customization-Detail#unlink-remove-requirement-specific-resources)
 * [Editing the label, URL or text of the resource](Template-Customization-Detail#editing-the-label-url-or-text-of-the-resource)
-* [Deleting a resource](Template-Customization-Detail#deleting-a-resource)       |
+* [Deleting a resource](Template-Customization-Detail#deleting-a-resource)
  
 
 
@@ -25,6 +25,7 @@ The resource box below each tab displays existing customized resources. You may 
 1. If the resource exists (has been used on another DMP template):
   1.   Search for it in the search box. Choose it by clicking the radio button in the Select column.
   1.   Click **Link Selected Resource**
+![Link Existing Resorce](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-ExistingResources.png?raw=true)
 1. If the resource does not exist:
   1.   Select **Add a new resource**
 ![Add New Resource](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-AddNewResource.png?raw=true)
