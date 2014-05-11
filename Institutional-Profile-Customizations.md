@@ -14,8 +14,8 @@ From the “My Dashboard” ribbon, select **Institutional Profile**. The follow
 
 ![Institution Information](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-InstitutionProfile.png?raw=true)
 
-* **Institution Full Name** 
-* **Institution short name** 
+* **Institution Full Name** The institutional name shows in the center of the institutional branding ribbon.
+* **Institution short name**  
 * **Institution URL** and the **Link text** (use a URL for a local web site with DMP help) 
     
     The institutional URL will appear in the right-side of the institutional branding ribbon (along with the logo and Institution name)
@@ -26,7 +26,7 @@ From the “My Dashboard” ribbon, select **Institutional Profile**. The follow
  
 * **Descriptive text**
 
-* **Logo**: Administrators can also upload an institutional logo. Logos can be in .jpeg, .png, .jpg, or .gif format and should be approximately 170 by 60, but will be resized on upload.
+* **Logo** Administrators can also upload an institutional logo. Logos can be in .jpeg, .png, .jpg, or .gif format and should be approximately 170 by 60, but will be resized on upload.
 * Select a file by clicking "Choose File".
 * Browse for the file on your local system.
 * Click **Upload**.
