@@ -1,11 +1,9 @@
 **Quick Navigation:**
 
-|          Resources      | Resource Type | Customize On...|Displays On...|
-| -----URL or text--------- |-------------|-------------|---    ----------|
-
-|   [Add Requirement-level Resources](Template-Customization-Detail#add-requirement-level-resources)                       |   [Unlink (Remove) Requirement specific resources](Template-Customization-Detail#unlink-remove-requirement-specific-resources)    |
-
-|   Editing the label, URL or text of the resource](Template-Customization-Detail#editing-the-label-url-or-text-of-the-resource)   |      [Deleting a resource](Template-Customization-Detail#deleting-a-resource)       |
+* [Add Requirement-level Resources](Template-Customization-Detail#add-requirement-level-resources)
+* [Unlink (Remove) Requirement specific resources](Template-Customization-Detail#unlink-remove-requirement-specific-resources)
+* Editing the label, URL or text of the resource](Template-Customization-Detail#editing-the-label-url-or-text-of-the-resource)
+* [Deleting a resource](Template-Customization-Detail#deleting-a-resource)       |
  
 
 
