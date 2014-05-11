@@ -47,8 +47,7 @@ The resource box below each tab displays existing customized resources. You may 
 1. Click on a requirement on the left. 
 1. Select the tab for the resource type you want to edit.
 1. Click the resource's "Edit Customization" (notepad) icon.
-![Edit Resource](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-EditInstResources.png?raw=true)
-1. Edit the text or URL as needed
+1. Edit the text or URL as needed (see the image above)
 1. Click **Save Changes**
 
 You can also change the resource type by selecting a different type in the "Resource Type" pull-down.
