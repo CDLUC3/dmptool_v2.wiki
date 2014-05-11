@@ -39,6 +39,7 @@ The resource box below each tab displays existing customized resources. You may 
 1.  Click the resource's "Edit Customization" (notepad) icon.
 1.  Click on the "broken link" icon for the DMP Template you are customizing. Unlinking only removes the resource from displaying on the current DMP template, it does not remove it from other DMP Templates. 
 
+![Unlinking Resources](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-EditResources.png?raw=true)
 
 ### Editing the label, URL or text of the resource
 
