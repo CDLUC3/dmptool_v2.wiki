@@ -13,7 +13,6 @@ A "template" is a set of questions (i.e., requirements) that form the basis of a
 * [Editing the template overview](DMP-Template-Overview)
 * [Adding template deatils](DMP-Template-details)
 * [Advanced template features](Advanced-DMP-Templates)
-* [Creating a new institutional template](New-DMP-Templates)
 
 ### Customizing Resources for Templates
 Customizing a template means you are adding institution-specific resources (e.g., suggested answers, guidance, or links to institutional resources) to the DMPTool to make it more useful for those creating a plan at your institution. 
