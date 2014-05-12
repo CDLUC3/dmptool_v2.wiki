@@ -1,4 +1,4 @@
-## Creating Groups for DMP Templates
+## Creating Groups for Templates
 
 You can group together similar requirements when creating a template.   Start from the [DMP Template Details](DMP-Template-Details) screen.
 * Click **Add Group** 
