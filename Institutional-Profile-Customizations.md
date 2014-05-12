@@ -1,12 +1,9 @@
-## Configuring/Editing Institutional Profile
-
 Users with an "Institutional Administrator" role can edit the institutional profile. Modifications can be made to the following:
 
 * [Institution Information](Institutional-Profile-Customizations#institution-information)
-* [Institutional Resources](Institutional-Profile-Customizations#Institutional-Resources)
-* [Institution Hierarchy](Institutional-Profile-Customizations#Institution-Hierarchy)
-* [Assign Roles](Institutional-Profile-Customizations#Add-or-Edit-User-Roles)
-
+* [Institutional Resources](Institutional-Profile-Customizations#institutional-resources)
+* [Institution Hierarchy](Institutional-Profile-Customizations#institution-hierarchy)
+* [Assign Roles](Institutional-Profile-Customizations#add-or-edit-user-roles)
 
 ### Institution Information
 
@@ -66,7 +63,7 @@ To add a sub-institution:
 
 If you need to use Institution Hierarchy and need further help, contact the DMPTool team at [mailto:UC3@ucop.edu](uc3@ucop.edu).
 
-## Add or Edit User Roles
+### Add or Edit User Roles
 
 Under **Institutional Profile** select the **Assign Roles** tab.
 
