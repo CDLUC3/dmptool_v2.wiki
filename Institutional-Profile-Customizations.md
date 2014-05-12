@@ -1,4 +1,4 @@
-### Configuring/Editing Institutional Profile
+## Configuring/Editing Institutional Profile
 
 Users with an "Institituional Administrator" role can edit the Institutional Profile. Modifications can be made to the following:
 
@@ -8,7 +8,7 @@ Users with an "Institituional Administrator" role can edit the Institutional Pro
 * [Assign Roles](Institutional-Profile-Customizations#Add-or-Edit-User-Roles)
 
 
-## Institution Information
+### Institution Information
 
 From the navigation bar, select **Institutional Profile**. The following fields can be modified on the "Institutional Information" tab. After you have made any changes, click **Save Changes** (button at the bottom of the screen).
 
@@ -26,7 +26,7 @@ From the navigation bar, select **Institutional Profile**. The following fields 
 
 The logo will appear to the left of the Institution's full name for all users logged in from your institution. 
 
-## Institution-Level Resources
+### Institution-Level Resources
 
 Institutional-Level resources are resources (i.e., links or guidance) that display on EVERY  template and on EVERY question for users logged in from your institution. Examples of resources you might want to make institution-level are institutional websites with help for creating DMPs.
 
@@ -54,7 +54,7 @@ Institutional-Level resources are resources (i.e., links or guidance) that displ
 
 See the [Resource Chart](Template-Resources-Customization-Chart) for more help on where different resources appear within the DMPTool.
 
-## Institution Heirarchy
+### Institution Hierarchy
 
 The DMPTool has the flexibility for institutions to define hierarchies within their "parent" institution. These "sub-institutions" may be any distinct group within the parent institution. Examples include disciplines, departments, lab groups, or schools. 
 
