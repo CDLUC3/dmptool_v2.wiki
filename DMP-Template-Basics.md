@@ -1,4 +1,4 @@
-Administrators can use the DMPTool to create their own DMP templates, with questions (i.e., requirements) that they generate. These templates can be either publicly available (anyone using the DMPTool can use the template to create a DMP) or they can be available only to institutional users. 
+Administrators can use templates to customize the DMPTool for their institution with specific questions and requirements.  The templates can either be made publicly available (any DMPTool user can use the template) or they can be available only to the administrator’s institution.  
 
 ### Creating a new template
 
