@@ -1,19 +1,19 @@
 ### Back Button
 
-While using the DMPTool, we recommend that if a page has a DMPTool "Back" button that you use that link to go back to previous pages. The DMPTool "Back" button can be found on the lower left of the DMPTool pages.
+We recommend that if a given page in the DMPTool has "Back" button, you use that link to go back to previous pages rather than your browser back button. The DMPTool "Back" button can be found in the lower left corner.
 
 ### Breadcrumbs
 
-The following tasks will have Breadcrumbs under neath the navigation bar to help you navigate the steps.
+The following tasks will have Breadcrumbs underneath the navigation bar to help you navigate the steps.
 
 **Creating/Editing DMPs**
-![Create-Edit DMPs BreadCrumbs](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-CreateDMP-BreadCrumbs.png?raw=true)
+![Create-edit DMPs Breadcrumbs](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-CreateDMP-BreadCrumbs.png?raw=true)
 
 **Creating/Editing DMP Templates**
 
-![Create Edit DMP Templates Bread Crumbs](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-TemplateBreadCrumbs.png?raw=true)
+![Create-edit DMP templates breadcrumbs](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-TemplateBreadCrumbs.png?raw=true)
 
 
 **Creating/Editing DMP Customizations**
 
-![Create Edit Customization breadcrumbs](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-CustBreadCrumbs.png?raw=true)
+![Create-edit customization breadcrumbs](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-CustBreadCrumbs.png?raw=true)

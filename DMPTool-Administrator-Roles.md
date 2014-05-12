@@ -1,15 +1,15 @@
 Institutional administrators can add users to the following administrative roles:
 
 * **Template editor**
-   *      create/edit local, institutional, DMP templates
+   *      Can create and edit institutional DMP templates
 
 * **Resources editor**
-   * add/modify DMP template customizations, which include links to resources, local help text, suggested text or example response
+   * Can add or modify DMP template customizations, which include links to resources, local help text, suggested responses, or example responses
 
 * **Institutional reviewer**
-   * review, informally or formerly, data management plans
+   * Able to review, informally or formally, data management plans
 
 * **Institutional administrator**
-   * assign additional DMPTool institutional administrators
-   * create/edit local, institutional, DMP templates
-   * add/modify DMP template customizations, which include links to resources, local help text, suggested text or example response
+   * Assign additional DMPTool institutional administrators
+   * Create and edit local, institutional, DMP templates
+   * Add or modify DMP template customizations, which include links to resources, local help text, suggested responses, or example responses

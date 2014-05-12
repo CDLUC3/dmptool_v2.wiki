@@ -1,5 +1,4 @@
-**Quick Navigation for Customizations:**
-
+## Sections:
 * [Add Requirement-level Resources](Template-Customization-Detail#add-requirement-level-resources)
 * [Unlink (Remove) Requirement specific resources](Template-Customization-Detail#unlink-remove-requirement-specific-resources)
 * [Editing the label, URL or text of the resource](Template-Customization-Detail#editing-the-label-url-or-text-of-the-resource)
@@ -17,7 +16,7 @@ The resource box below each tab displays existing customized resources. You may 
 
 ![Customization Resource Box](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-ResourceBox.png?raw=true)
 
-### Add Requirement-level resources:
+### Add Requirement-level (question-level) resources:
 
 1. Click on a requirement on the left, in the Template Outline box. 
 1. Select the tab for the resource type you want to customize (Guidance, Links, Suggested Response, or Example Response). 
