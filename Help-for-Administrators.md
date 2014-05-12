@@ -11,7 +11,7 @@ A "template" is a set of questions (i.e., requirements) that form the basis of a
 * [Edit an existing template](DMP-Template-Basics#Editing-an-existing-template)
 * [Activating or deactivating a template](Activating-and-deactivating-a-template)
 * [Editing the template overview](DMP-Template-Overview)
-* [Adding template deatils](DMP-Template-details)
+* [Adding template details](DMP-Template-details)
 * [Advanced template features](Advanced-DMP-Templates)
 
 ### Customizing Resources for Templates
