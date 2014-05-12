@@ -3,7 +3,7 @@
 Users with an "Institutional Administrator" role can edit the institutional profile. Modifications can be made to the following:
 
 * [Institution Information](Institutional-Profile-Customizations#institution-information)
-* [Institutional Resources](Institutional-Profile-Customizations#Institution-Level-Resources)
+* [Institutional Resources](Institutional-Profile-Customizations#Institutional-Resources)
 * [Institution Hierarchy](Institutional-Profile-Customizations#Institution-Hierarchy)
 * [Assign Roles](Institutional-Profile-Customizations#Add-or-Edit-User-Roles)
 
@@ -26,7 +26,7 @@ From the navigation bar, select **Institutional Profile**. The following fields 
 
 The logo will appear to the left of the Institution's full name for all users logged in from your institution. 
 
-### Institution-Level Resources
+### Institutional Resources
 
 Institutional-Level resources are resources (i.e., links or guidance) that display on EVERY  template and on EVERY question for users logged in from your institution. Examples of resources you might want to make institution-level are institutional websites with help for creating DMPs.
 
