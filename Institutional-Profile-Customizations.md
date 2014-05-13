@@ -61,8 +61,6 @@ To add a sub-institution:
 * Click **Add New Institution**
 * Fill out the (sub)Institution Profile as described in the section [Institution-Information page] (Institutional-Profile-Customizations#institution-information)
 
-If you need to use Institution Hierarchy and need further help, contact the DMPTool team at [mailto:UC3@ucop.edu](uc3@ucop.edu).
-
 ### Add or Edit User Roles
 
 Under **Institutional Profile** select the **Assign Roles** tab.
