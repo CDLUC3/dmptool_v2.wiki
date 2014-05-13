@@ -1,4 +1,4 @@
-Specific questions (requirements) that researchers are to answer are defined on the Template Details screen. The left-side is the template outline (displaying the requirement label for each question). The right-side is the requirement box where the details of the question are specified.
+Specific questions (requirements) for researchers to answer are defined on the Template Details screen. The left-side is the template outline (displaying the requirement label for each question). The right-side is the requirement box where the details of the question are specified.
 
 ![Template Details screen](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-TemplateDetails.png?raw=true)
 
