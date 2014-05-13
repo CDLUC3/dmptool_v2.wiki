@@ -6,7 +6,7 @@ Users assigned administrative roles will see the following links in their Naviga
 * **DMP Templates** (Institutional Administrators, Template Editors and Resources Editors)
 * **Institutional Profile** (Institutional Administrators).
 
-To learn more about the specific roles see [DMPTool administrator roles](DMPTool-administrator-roles).
+To learn more about the specific roles see [Administrator Roles](administrator-roles).
 
 My Dashboard has a list of DMPs and DMP Templates available to the administrator. From _My Dashboard_, new DMPs can be created (for administrators and template editors) and DMP templates can be created. The status of DMPs for review are also displayed here (for Institutional Reviewers). The _My Dashboard_ page shows:
 
