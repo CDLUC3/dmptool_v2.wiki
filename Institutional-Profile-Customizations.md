@@ -83,6 +83,6 @@ _Note_: Before assigning roles, the user must have a DMPTool account and you mus
 3. Click **Save Changes**.
 
 
-To learn more on the specific roles see the page [DMPTool administrator roles](DMPTool-Administrator-Roles).
+To learn more on the specific roles see [DMPTool Administrator Roles](Administrator-Roles).
 
 
