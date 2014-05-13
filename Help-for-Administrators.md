@@ -8,8 +8,8 @@
 ### Creating Templates
 A "template" is a set of questions (i.e., requirements) that form the basis of a data management plan. Templates can also be created for institutions by institutional administrators.
 * [Basics: creating templates](Template-Basics)
-* [Edit an existing template](Template-Basics#Editing-an-existing-template)
-* [Activating or deactivating a template](Activating-and-deactivating-a-template)
+* [Edit an existing template](Template-Basics#editing-an-existing-template)
+* [Activating or deactivating a template](Template-Basics#activating-and-deactivating-a-template)
 * [Editing the template overview](Template-Overview)
 * [Adding template details](Template-details)
 
