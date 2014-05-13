@@ -7,7 +7,7 @@ Administrators can use templates to customize the DMPTool for their institution 
 3. Fill out the template's basic information (see [Template Overview](Template-Overview)).
 4. Add questions (requirements) to the template (see [Template Details](Template-Details)).
 5. [Customize resources](Customize-Resources-for-Templates) for the template (if needed)
-6. [Activate the template](Customize-Resources-fr-Templates#Activating-and-deactivating-a-template). 
+6. [Activate the template](Customize-Resources-for-Templates#activating-and-deactivating-a-template). 
 
 
 ### Editing an existing template
