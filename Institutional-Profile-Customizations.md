@@ -70,7 +70,7 @@ Under **Institutional Profile** select the **Assign Roles** tab.
 ### Add new users
 _Note_: Before assigning roles, the user must have a DMPTool account and you must have either their user name or their email address.
 
-1. In the "Name:" box, Type the user's name or e-mail.
+1. In the "Name:" box, Type the user's name or email.
 2. Choose the desired user from the drop-down list.
 3. Check the box next to the role(s) you would like to assign the user. Note: Checking "Institutional Administrator" will automatically check "Institutional Reviewer". If you do not require DMPs to be reviewed or do not wish this Institutional Admin to review DMPs, you may un-check "Institutional Reviewer".
 4. Click **Grant Role**.
