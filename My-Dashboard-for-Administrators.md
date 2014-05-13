@@ -8,7 +8,7 @@ Users assigned administrative roles will see the following links in their Naviga
 
 To learn more about the specific roles see [DMPTool administrator roles](DMPTool-administrator-roles).
 
-My Dashboard has a list of DMPs and DMP Templates available to the administrator. From "My Dashboard", new DMPs can be created (for administrators and template editors) and DMP templates can be created. The status of DMPs for review are also displayed here (for Institutional Reviewers). The "My Dashboard" page shows:
+My Dashboard has a list of DMPs and DMP Templates available to the administrator. From _My Dashboard_, new DMPs can be created (for administrators and template editors) and DMP templates can be created. The status of DMPs for review are also displayed here (for Institutional Reviewers). The _My Dashboard_ page shows:
 
 * **Overview:** Displays list of DMPs owned and co-owned. Seen by all users.
 * **DMPs for My Review:** Review status of DMPs. Displays list of DMPs that need reviewing (seen by Institutional Reviewers) or those that have been reviewed. 

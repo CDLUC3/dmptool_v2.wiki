@@ -1,4 +1,4 @@
-* Select "DMP Templates" in the Navigation bar.
+* Select _DMP Templates_ in the Navigation bar.
 * Locate the template you plan to customize. 
 * Hover your cursor over the template name and click **Customize**.
 
@@ -20,7 +20,7 @@ Once the basic information for Template Customization has been saved, the follow
 
 To add question-specific resources, continue by clicking **Customization Details**.
 
-Continue to the [Template Customization Details](Template-Customization-Detail).
+Continue to [Template Customization Details](Template-Customization-Detail).
 
 
 ## Modifying an existing customization

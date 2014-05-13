@@ -1,4 +1,4 @@
-Customizations for Public DMP Templates and Private (institutional) DMP Templates
+## Customizations for Public Templates and Private (institutional) Templates
 
 |                                 | Resource Type | Customize On...|Displays On...|
 | ------------------------------- |-------------|-------------|-------------|

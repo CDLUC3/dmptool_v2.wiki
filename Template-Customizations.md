@@ -17,7 +17,7 @@ In addition to institutional resources that adminstrators can provide, all templ
 
 See the [Template Resources Customization Chart](Template-Resources-Customization-Chart) for an overview of the different types of customizations.
 
-**Start [Customizing resources for a template](Customize-Resources-for-DMP-Templates)**
+**Start [Customizing resources for a template](Customize-Resources-for-Templates)**
 
 
 

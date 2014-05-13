@@ -9,9 +9,9 @@ The following tasks will have Breadcrumbs underneath the navigation bar to help 
 **Creating/Editing DMPs**
 ![Create-edit DMPs Breadcrumbs](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-CreateDMP-BreadCrumbs.png?raw=true)
 
-**Creating/Editing DMP Templates**
+**Creating/Editing Templates**
 
-![Create-edit DMP templates breadcrumbs](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-TemplateBreadCrumbs.png?raw=true)
+![Create-edit templates breadcrumbs](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-TemplateBreadCrumbs.png?raw=true)
 
 
 **Creating/Editing DMP Customizations**

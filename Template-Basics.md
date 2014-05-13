@@ -4,10 +4,10 @@ Administrators can use templates to customize the DMPTool for their institution 
 
 1. Click **DMP Templates** in the navigation bar.
 2. Click **Create New Template** at the bottom of the page.
-3. Fill out the template's basic information (see [DMP Template Overview](DMP-Template-Overview)).
-4. Add questions (requirements) to the template (see [DMP Template Details](DMP-Template-Details)).
-5. [Customize resources](Customize-Resources-for-DMP-Templates) for the template (if needed)
-6. [Activate the template](Customize-Resources-fr-DMP-Templates#Activating-and-deactivating-a-template). 
+3. Fill out the template's basic information (see [Template Overview](Template-Overview)).
+4. Add questions (requirements) to the template (see [Template Details](Template-Details)).
+5. [Customize resources](Customize-Resources-for-Templates) for the template (if needed)
+6. [Activate the template](Customize-Resources-fr-Templates#Activating-and-deactivating-a-template). 
 
 
 ### Editing an existing template
@@ -15,28 +15,28 @@ Administrators can use templates to customize the DMPTool for their institution 
    * Click **DMP Templates** in the navigation bar.
    * Locate the template in the list.
    * Hover over the template name and click **Overview**.
-   * See [DMP Template Overview](DMP-Template-Overview) for more help.
+   * See [Template Overview](Template-Overview) for more help.
 
 * Editing the template questions
    * Click **DMP Templates** in the navigation bar.
    * Locate the template in the list.
    * Hover over the template name and click **Details**.
-   * Edit the questions (requirements). See [DMP Template Details](DMP-Template-Details) for more information.
+   * Edit the questions (requirements). See [Template Details](Template-Details) for more information.
 
 ## Activating and deactivating a template
 
 * Activating
-In order for a DMP template to be optional for a user to fill out, the template must be active. There are two ways to activate a template:
-  1. From the DMP Templates list:
+In order for a template to be optional for a user to fill out, the template must be active. There are two ways to activate a template:
+  1. From the _DMP Templates_ list:
     * Click **DMP Templates** in the navigation bar. 
     * Locate the template in the list. Hover over the template name and click **Activate**. 
-  2. From the [DMP Template Details](DMP-Template-Details) screen
+  2. From the [Template Details](Template-Details) screen
     * Click the **Activate** button on the left, under the template outline. 
 
-_Note:_ Once a DMP Template has been activated, requirements cannot be changed. The template must first be deactivated.
+_Note:_ Once a template has been activated, requirements cannot be changed. The template must first be deactivated.
 
 * Deactivating
-Once a DMP Template is created, it cannot be deleted from DMPTool. This is to prevent loss of information that may have been used to create a DMP by a user. You can, however, remove a template from institutional or public view by deactivating it. 
+Once a template is created, it cannot be deleted from DMPTool. This is to prevent loss of information that may have been used to create a DMP by a user. You can, however, remove a template from institutional or public view by deactivating it. 
   * Click **DMP Templates** in the navigation bar.
   * Locate the template in the list.
   * Hover over the template name and click **Deactivate**.

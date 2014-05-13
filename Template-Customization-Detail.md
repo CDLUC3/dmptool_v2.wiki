@@ -21,7 +21,7 @@ The resource box below each tab displays existing customized resources. You may 
 1. Click on a requirement on the left, in the Template Outline box. 
 1. Select the tab for the resource type you want to customize (Guidance, Links, Suggested Response, or Example Response). 
 1. Click on the **Add** button at the bottom of the resource box.
-1. If the resource exists (has been used on another DMP template):
+1. If the resource exists (has been used on another template):
   1.   Search for it in the search box. Choose it by clicking the radio button in the Select column.
   1.   Click **Link Selected Resource**
 ![Link Existing Resorce](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-ExistingResources.png?raw=true)
@@ -40,7 +40,7 @@ The resource box below each tab displays existing customized resources. You may 
 1.  Click on a requirement on the left. 
 1.  Select the tab for the resource type you want to remove (unlink) from the requirement.
 1.  Click the resource's "Edit Customization" (notepad) icon.
-1.  Click on the "broken link" icon for the DMP Template you are customizing. Unlinking only removes the resource from displaying on the current DMP template, it does not remove it from other DMP Templates. 
+1.  Click on the "broken link" icon for the template you are customizing. Unlinking only removes the resource from displaying on the current template, it does not remove it from other templates. 
 
 ![Unlinking Resources](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-EditResources.png?raw=true)
 

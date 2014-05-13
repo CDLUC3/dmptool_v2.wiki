@@ -1,14 +1,14 @@
 The specific questions (requirements) that the researcher is to answer are defined on the DMP Template Details screen. The left-side is the template outline (displaying the requirement label for each question). The right-side is the requirement box where the details of the question are specified.
 
-![DMP Template Details screen](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-TemplateDetails.png?raw=true)
+![Template Details screen](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-TemplateDetails.png?raw=true)
 
 ### Adding template questions:
 
 1. Click **Add Requirement**
-1. Complete the fields in the Requirements box (see below for explanations of the [Requirement box fields](DMP-Template-Details#requirement-box-fields)).
+1. Complete the fields in the Requirements box (see below for explanations of the [Requirement box fields](Template-Details#requirement-box-fields)).
 1. Click **save**.
 
-As you work on a DMP Template, you can quit and go back and finish at any time **as long as the template has not been activated**. Go back to [Editing existing DMP Templates](DMP-Template-Basics#edit-existing-dmp-templates).
+As you work on a template, you can quit and go back and finish at any time **as long as the template has not been activated**. Go back to [Editing existing templates](Template-Basics#edit-existing-dmp-templates).
 
 ### Deleting template questions:
 
@@ -18,23 +18,23 @@ As you work on a DMP Template, you can quit and go back and finish at any time *
 
 ### Editing template questions:
 
-1. Click the question in the Template Outline to display the question in the requirement box.
-1. Make the desired changes to the fields (see below for explanations of the [Requirement box fields](DMP-Template-Details#requirement-box-fields)).
+1. Click the question in the template outline to display the question in the requirement box.
+1. Make the desired changes to the fields (see below for explanations of the [Requirement box fields](Template-Details#requirement-box-fields)).
 1. Click **Save**.
 
 ### Rearranging the order of questions:
 
-If you decide that you need to re-arrange the display of the DMP Template questions, you can drag and drop the question labels in the Template outline.
+If you decide that you need to re-arrange the display of the template questions, you can drag and drop the question labels in the template outline.
 
 * Click-hold and then drag the desired question to the new location in the outline.
 
 ### Activating the template:
 
-There are several ways to activate a DMP Template, one way is to click the **Activate** button on the DMP Template Details screen. Make sure you have customized the template (if you wish) before activating.
+There are several ways to activate a template, one way is to click the **Activate** button on the _Template Details_ screen. Make sure you have customized the template (if you wish) before activating.
 
 ### Creating group requirements:
 
-See [Creating group requirements](Advanced-DMP-Templates#creating-groups-for-dmp-templates) on the Advanced DMP Templates page.
+See [Creating group requirements](Advanced-Templates#creating-groups-for-templates) on the _Advanced Templates_ page.
 
 ### Requirement box fields:
 
@@ -42,7 +42,7 @@ See [Creating group requirements](Advanced-DMP-Templates#creating-groups-for-dmp
 
 <dl><DT></dt>
 <dd>  **Requirement Label (required field):**
-A short abbreviated version of the question. The requirement label displays on the left-side in the Template outline (on DMP Template Details screen as well as the DMP Details page when creating a DMP).
+A short abbreviated version of the question. The requirement label displays on the left-side in the Template outline (on _Template Details_ screen as well as the _DMP Details_ page when creating a DMP).
  
   **Detailed Question (required option):**
 The complete question that a researcher is required to answer.
