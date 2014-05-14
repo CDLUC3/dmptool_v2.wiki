@@ -1,8 +1,8 @@
 ![My Dashboad in DMPTool](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-MyDashboard.png?raw=true)
 
 
-Users assigned administrative roles will see the following links in their Navigation bar depending on their roles: 
-* **Review DMPs**: visible to institutional reviewers. See [Review Functionality](review-functionality)
+Users assigned administrative roles will see the following links in their navigation bar depending on their roles: 
+* **Review DMPs**: visible to institutional reviewers. See [Review Functionality](review-functionality).
 * **DMP Templates**: visible to institutional administrators, template editors and resources editors). See [Creating Templates](Help-for-Administrators#creating-templates).
 * **Institution Profile**: visible to institutional administrators. See [Institution Profile Customizations](institutional-profile-customizations).
 
