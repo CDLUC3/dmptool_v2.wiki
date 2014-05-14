@@ -1,5 +1,6 @@
 ![My Dashboad in DMPTool](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-MyDashboard.png?raw=true)
 
+## Administrator Links in the Navigation Bar 
 
 Users assigned administrative roles will see the following links in their navigation bar depending on their roles: 
 * **Review DMPs**: visible to institutional reviewers. See [Review Functionality](review-functionality).
@@ -7,6 +8,7 @@ Users assigned administrative roles will see the following links in their naviga
 * **Institution Profile**: visible to institutional administrators. See [Institution Profile Customizations](institutional-profile-customizations).
 
 To learn more about the specific roles see [Administrator Roles](administrator-roles).
+
 
 _My Dashboard_ has a list of DMPs and templates available to the administrator. From _My Dashboard_, new DMPs can be created (for administrators and template editors) and templates can be created. The status of [DMPs for review](review-functionality) are also displayed here for institutional reviewers. 
 
