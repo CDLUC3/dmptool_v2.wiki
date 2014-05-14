@@ -1,6 +1,6 @@
 ### Setting Up the DMPTool
 * [Moving through the pages](Moving-Through-the-DMPTool-Pages)
-* [_My Dashboard_ for administrators: an overview](My-Dashboard-for-Administrators)
+* [Navigation for administrators: an overview](navigation-for-administrators)
 * [About administrator roles](Administrator-Roles)
 * [Add or edit user roles](Institutional-Profile-Customizations#Add-or-Edit-User-Roles)
 * [Customizing your institutional profile](Institutional-Profile-Customizations)
