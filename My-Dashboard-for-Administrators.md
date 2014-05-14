@@ -2,15 +2,16 @@
 
 
 Users assigned administrative roles will see the following links in their Navigation bar depending on their roles: 
-* **Review DMPs** (Institutional Reviewers). See 
-* **DMP Templates** (Institutional Administrators, Template Editors and Resources Editors). See [Creating Templates](Help-for-Administrators#creating-templates).
-* **Institution Profile** (Institutional Administrators). See [Institution Profile Customizations](institutional-profile-customizations).
+* **Review DMPs**: visible to institutional reviewers. See [Review Functionality](review-functionality)
+* **DMP Templates**: visible to institutional administrators, template editors and resources editors). See [Creating Templates](Help-for-Administrators#creating-templates).
+* **Institution Profile**: visible to institutional administrators. See [Institution Profile Customizations](institutional-profile-customizations).
 
 To learn more about the specific roles see [Administrator Roles](administrator-roles).
 
-My Dashboard has a list of DMPs and DMP Templates available to the administrator. From _My Dashboard_, new DMPs can be created (for administrators and template editors) and templates can be created. The status of DMPs for review are also displayed here (for Institutional Reviewers). The _My Dashboard_ page shows:
+_My Dashboard_ has a list of DMPs and templates available to the administrator. From _My Dashboard_, new DMPs can be created (for administrators and template editors) and templates can be created. The status of [DMPs for review](review-functionality) are also displayed here for institutional reviewers. 
 
+## _My Dashboard_ Components:
 * **Overview:** Displays list of DMPs owned and co-owned. Seen by all users.
-* **DMPs for My Review:** Review status of DMPs. Displays list of DMPs that need reviewing (seen by Institutional Reviewers) or those that have been reviewed. 
-* **DMP Templates:** Lists institutional DMP Templates. Seen by Institutional Administrators, Resources Editors and Template Editors.
+* **DMPs for My Review:** Review status of DMPs. Displays list of DMPs that need reviewing (seen by institutional reviewers) or those that have been reviewed. 
+* **DMP Templates:** Lists institutional templates. Seen by institutional administrators, resource editors, and template editors.
 
