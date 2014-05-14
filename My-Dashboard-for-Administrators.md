@@ -4,11 +4,11 @@
 Users assigned administrative roles will see the following links in their Navigation bar depending on their roles: 
 * **Review DMPs** (Institutional Reviewers) 
 * **DMP Templates** (Institutional Administrators, Template Editors and Resources Editors)
-* **Institutional Profile** (Institutional Administrators).
+* **Institution Profile** (Institutional Administrators). See [Customizing Institution Profile](customize-institution-profile)
 
 To learn more about the specific roles see [Administrator Roles](administrator-roles).
 
-My Dashboard has a list of DMPs and DMP Templates available to the administrator. From _My Dashboard_, new DMPs can be created (for administrators and template editors) and DMP templates can be created. The status of DMPs for review are also displayed here (for Institutional Reviewers). The _My Dashboard_ page shows:
+My Dashboard has a list of DMPs and DMP Templates available to the administrator. From _My Dashboard_, new DMPs can be created (for administrators and template editors) and templates can be created. The status of DMPs for review are also displayed here (for Institutional Reviewers). The _My Dashboard_ page shows:
 
 * **Overview:** Displays list of DMPs owned and co-owned. Seen by all users.
 * **DMPs for My Review:** Review status of DMPs. Displays list of DMPs that need reviewing (seen by Institutional Reviewers) or those that have been reviewed. 
