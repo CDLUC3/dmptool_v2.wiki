@@ -4,7 +4,7 @@
 Users assigned administrative roles will see the following links in their Navigation bar depending on their roles: 
 * **Review DMPs** (Institutional Reviewers) 
 * **DMP Templates** (Institutional Administrators, Template Editors and Resources Editors)
-* **Institution Profile** (Institutional Administrators). See [Customizing Institution Profile](customize-institution-profile)
+* **Institution Profile** (Institutional Administrators). See [Institution Profile Customizations.](institutional-profile-customizations)
 
 To learn more about the specific roles see [Administrator Roles](administrator-roles).
 
