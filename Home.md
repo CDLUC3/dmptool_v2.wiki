@@ -2,5 +2,7 @@
 
 ## [Help for administrators](Help-for-Administrators) ##
 
+## [Go to the DMPTool](http://dmptool.org) 
+
 
 
