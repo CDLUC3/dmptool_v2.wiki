@@ -6,7 +6,7 @@
 * [Customizing your institutional profile](Institutional-Profile-Customizations)
 
 ### Quick Overview
-A "template" is a set of questions (i.e., requirements) that form the basis of a data management plan. Templates can also be created for institutions by institutional administrators. Customizing a template means you are adding institution-specific resources (e.g., suggested answers, guidance, or links to institutional resources) to the DMPTool to make it more useful for those creating a plan at your institution. 
+A "template" is a set of questions (i.e., requirements) that form the basis of a data management plan. Templates can also be created for institutions by institutional administrators. Customizing a template means you are adding institution-specific resources (e.g., suggested answers, guidance, or links to institutional resources) to the DMPTool to make it more useful for those creating a plan at your institution. See the [Glossary](Glossary) for more descriptions of terms used in this wiki.
 
 ### Adding Resources & Customizing Templates
 * [Basics: template customizations](Template-Customizations)
