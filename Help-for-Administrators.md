@@ -11,7 +11,7 @@ A "template" is a set of questions (i.e., requirements) that form the basis of a
 ### Adding Resources to Funder Templates
 * [Basics: template customizations](Template-Customizations)
 * [Template-level resources](Template-Level-Resources)
-* [Adding or editing resources to templates](Customize-Resources-for-Templates)
+* [Adding or editing resources](Customize-Resources-for-Templates)
 * [Template customization details](Template-Customization-Detail)
 * [Chart of resource types](Template-Resources-Customization-Chart)
 
