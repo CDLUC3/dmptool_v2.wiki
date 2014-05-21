@@ -39,7 +39,7 @@ You can group together similar requirements when creating a template.  Start fro
 
 ### Activate the template
 
-There are several ways to activate a template, one way is to click the **Activate** button on the _Template Details_ screen. Make sure you have customized the template (if you wish) before activating. See [Activating and deactivating a template](Template-creation#Activating-and-deactivating-a-template) for more information.
+There are several ways to activate a template, one way is to click the **Activate** button on the _Template Details_ screen. Make sure you have customized the template (if you wish) before activating. See [Activating and deactivating a template](Template-creation#activating-and-deactivating-a-template) for more information.
 
 ### Requirement box fields
 
