@@ -7,7 +7,7 @@ Specific questions (requirements) for researchers to answer are defined on the T
 * Click **Add Requirement** in the template outline box on the left.
 * Complete the fields in the Requirements box (see below for explanations of the [Requirement box fields](Template-Details#requirement-box-fields)).
 * Click **save**.
-* You can quit and return to finish a template at any time as long as the template has not been activated. Go back to [Editing existing templates](Template-creation#editing-existing-dmp-templates).
+* You can quit and return to finish a template at any time as long as the template has not been activated. Go back to [Editing existing templates](Template-creation#Start-with-an-existing-template).
 
 ### Delete a template question
 
