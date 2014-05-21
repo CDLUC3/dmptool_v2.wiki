@@ -1,9 +1,9 @@
 Users with an "Institutional Administrator" role can edit the institutional profile. Modifications can be made to the following:
 
-* [Institution Information](Institutional-Profile-Customizations#institution-information)
-* [Institutional Resources](Institutional-Profile-Customizations#institutional-resources)
-* [Institution Hierarchy](Institutional-Profile-Customizations#institution-hierarchy)
-* [Assign Roles](Institutional-Profile-Customizations#add-or-edit-user-roles)
+* [Institution Information](Institution-Profile-Customization#institution-information)
+* [Institutional Resources](Institution-Profile-Customization#institutional-resources)
+* [Institution Hierarchy](Institution-Profile-Customization#institution-hierarchy)
+* [Assign Roles](Institution-Profile-Customization#add-or-edit-user-roles)
 
 ### Institution Information
 
@@ -49,7 +49,7 @@ Institutional-Level resources are resources (i.e., links or guidance) that displ
   *  In the "Action" column of the list of Resources, click the broken chain icon.
 
 
-See the [Resource Chart](Template-Resources-Customization-Chart) for more help on where different resources appear within the DMPTool.
+See the [Resources Chart](Resources-Chart) for more help on where different resources appear within the DMPTool.
 
 ### Institution Hierarchy
 
