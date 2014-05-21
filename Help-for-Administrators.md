@@ -1,31 +1,29 @@
 ### Setting Up the DMPTool
-* [Moving through the pages](Moving-Through-the-DMPTool-Pages)
-* [Navigation for administrators: an overview](navigation-bar-for-administrators)
+* [Navigating the DMPTool](Navigating-the-DMPTool)
+* [The administrator navigation bar](Navigating-the-DMPTool#administrator-links-in-the-navigation-bar)
+* [Customizing your institutional profile](Institution-Profile-Customization)
 * [About administrator roles](Administrator-Roles)
-* [Add or edit user roles](Institutional-Profile-Customizations#Add-or-Edit-User-Roles)
-* [Customizing your institutional profile](Institutional-Profile-Customizations)
+* [Add or edit user roles](Institution-Profile-Customization#Add-or-Edit-User-Roles)
 
 ### Quick Overview
-A "template" is a set of questions (i.e., requirements) that form the basis of a data management plan. Templates can also be created for institutions by institutional administrators. Customizing a template means you are adding institution-specific resources (e.g., suggested answers, guidance, or links to institutional resources) to the DMPTool to make it more useful for those creating a plan at your institution. See the [Glossary](Glossary) for more descriptions of terms used in this wiki.
+A "template" is a set of questions (i.e., requirements) that form the basis of a data management plan. Customizing a funder template means you are adding institution-specific resources (e.g., suggested answers, guidance, or links to institutional resources) that will appear in the DMPTool wizard for your institution's users. New templates can also be created for institutions by institutional administrators.  See the [Glossary](Glossary) for more descriptions of terms used in this wiki.
 
 ### Adding Resources to Funder Templates
-* [Basics: template customizations](Template-Customizations)
-* [Template-level resources](Template-Level-Resources)
-* [Adding or editing resources](Customize-Resources-for-Templates)
-* [Template customization details](Template-Customization-Detail)
-* [Chart of resource types](Template-Resources-Customization-Chart)
+* [Basics: customizing a template](template-customization#basics)
+* [Adding/editing template-level resources](template-customization#template-level-resources)
+* [Adding/editing question-level resources](template-customization#question-level-resources)
+* [Deleting a resource](template-customization#delete-a-resource)
+* [Chart of resource types](Resources-Chart)
 
 ### Creating Templates
-* [Basics: creating templates](Template-Basics)
-* [Edit an existing template](Template-Basics#editing-an-existing-template)
-* [Activating or deactivating a template](Template-Basics#activating-and-deactivating-a-template)
+* [Template creation from scratch](template-creation#Create-a-new-template-from-scratch)
+* [Start with an existing template](template-creation#start-with-an-existing-template)
+* [Activating or deactivating a template](Template-creation#activating-and-deactivating-a-template)
 * [Editing the template overview](Template-Overview)
 * [Adding template details](Template-details)
 
 ### Advanced Topics
 * [Review functionality](Review-Functionality)
-* [Advanced templates](Advanced-Templates)
-
 
 ***
 

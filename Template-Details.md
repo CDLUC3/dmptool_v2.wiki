@@ -1,59 +1,55 @@
-Specific questions (requirements) for researchers to answer are defined on the Template Details screen. The left-side is the template outline (displaying the requirement label for each question). The right-side is the requirement box where the details of the question are specified.
+Specific questions (requirements) for researchers to answer are defined on the Template Details screen. The left side displays the template outline, with the requirement label for each question. The right side is the requirement box where the details of the question are specified.
 
 ![Template Details screen](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-TemplateDetails.png?raw=true)
 
-### Adding template questions:
+### Add a template question
 
-1. Click **Add Requirement**
-1. Complete the fields in the Requirements box (see below for explanations of the [Requirement box fields](Template-Details#requirement-box-fields)).
-1. Click **save**.
+* Click **Add Requirement** in the template outline box on the left.
+* Complete the fields in the Requirements box (see below for explanations of the [Requirement box fields](Template-Details#requirement-box-fields)).
+* Click **save**.
+* You can quit and return to finish a template at any time as long as the template has not been activated. Go back to [Editing existing templates](Template-creation#editing-existing-dmp-templates).
 
-As you work on a template, you can quit and go back and finish at any time **as long as the template has not been activated**. Go back to [Editing existing templates](Template-Basics#edit-existing-dmp-templates).
+### Delete a template question
 
-### Deleting template questions:
+* Click the requirement in the template outline on the left. Verify that you wish to delete this question.
+* Click the red X next to the question in the template outline.
+* Confirm the deletion.
 
-1. Click the question in the Template Outline to display the question in the requirement box (to make sure this is the question you want to delete).
-1. Click the red X next to the question in the Template Outline.
-1. Confirm the deletion.
+### Edit a template question
 
-### Editing template questions:
-
-1. Click the question in the template outline to display the question in the requirement box.
-1. Make the desired changes to the fields (see below for explanations of the [Requirement box fields](Template-Details#requirement-box-fields)).
+* Click the requirement in the template outline on the left. 
+* Make the desired changes to the fields in the requirement box on the right. See below for explanations of the [Requirement box fields](Template-Details#requirement-box-fields)).
 1. Click **Save**.
 
-### Rearranging the order of questions:
+### Rearrange the order of questions
 
-If you decide that you need to re-arrange the display of the template questions, you can drag and drop the question labels in the template outline.
+If you decide that you need to re-arrange the display of the template questions, you can drag and drop the question labels in the template outline. Click-hold and then drag the desired question to the new location in the outline.
 
-* Click-hold and then drag the desired question to the new location in the outline.
+### Group together requirements
 
-### Activating the template:
+You can group together similar requirements when creating a template.  Start from the **Template Details** page.
+* Click **Add Group** in the template outline box on the left.
+* Give the Group a name (label).
+* Click **Save**.
 
-There are several ways to activate a template, one way is to click the **Activate** button on the _Template Details_ screen. Make sure you have customized the template (if you wish) before activating.
+![Template Group Requirements](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-RequirementGroups.png?raw=true)
 
-### Creating group requirements:
+* To add new requirements to the group, click the green plus sign to the right of the group folder. Then add requirements as described in [Template Details](Template-Details).
+* To add existing requirements to the group, drag and drop the requirement in the template outline into the group folder.
 
-See [Creating group requirements](Advanced-Templates#creating-groups-for-templates) on the _Advanced Templates_ page.
+### Activate the template
 
-### Requirement box fields:
+There are several ways to activate a template, one way is to click the **Activate** button on the _Template Details_ screen. Make sure you have customized the template (if you wish) before activating. See [Activating and deactivating a template](Template-creation#Activating-and-deactivating-a-template) for more information.
+
+### Requirement box fields
 
 ![Template Requirements Box](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-TemplateRequirements.png?raw=true) 
 
-<dl><DT></dt>
-<dd>  **Requirement Label (required field):**
-A short abbreviated version of the question. The requirement label displays on the left-side in the Template outline (on _Template Details_ screen as well as the _DMP Details_ page when creating a DMP).
- 
-  **Detailed Question (required option):**
-The complete question that a researcher is required to answer.
-
-  **Obligation:** 
-Specifies whether an answer to a specific question is mandatory the DMP can be completed. _Optional_ is the default.
-
-  **Question Type:** 
-The format of the answer. Answers can be of type:
-*  _text (default)_: minimal structured text in a "text box"
-*  _numeric_: for integer or real number answers, with an optional unit of measure.
-*  _Datet_: YYYY, YYY-MM, or YYYY-MM-DD
-*  _Enum_: answers are an ordered list of values from which the researcher can select
-</dd>
+* **Requirement Label**: A short abbreviated version of the question. The requirement label displays on the left-side in the Template outline (on _Template Details_ screen as well as the _DMP Details_ page when creating a DMP).
+* **Detailed Question:**: The complete question that a researcher is required to answer.
+* **Obligation:** Specify whether an answer to a specific question is mandatory the DMP can be completed. _Optional_ is the default.
+* **Question Type:** The format of the answer. Answers can be of type:
+  *  text (default): minimal structured text in a text box.
+  *  numeric: for integer or real number answers, with an optional unit of measure.
+  *  Date: YYYY, YYY-MM, or YYYY-MM-DD.
+  *  Enum: answers are an ordered list of values from which the researcher can select.

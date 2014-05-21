@@ -1,16 +1,16 @@
-Administrators can use templates to customize the DMPTool for their institution with specific questions and requirements.  The templates can either be made publicly available (any DMPTool user can use the template) or they can be available only to the administrator’s institution.  
+Administrators can create new templates with questions and requirements they choose.  The templates can either be made publicly available (any DMPTool user can use the template) or they can be available only to individuals from the administrator’s institution.  
 
-### Creating a new template
+## Create a new template from scratch
 
 1. Click **DMP Templates** in the navigation bar.
 2. Click **Create New Template** at the bottom of the page.
 3. Fill out the template's basic information (see [Template Overview](Template-Overview)).
 4. Add questions (requirements) to the template (see [Template Details](Template-Details)).
-5. [Customize resources](Customize-Resources-for-Templates) for the template (if needed)
-6. [Activate the template](Customize-Resources-for-Templates#activating-and-deactivating-a-template). 
+5. [Customize resources](Template-customization) for the template.
+6. [Activate the template](Template-creation#activating-and-deactivating-a-template). 
 
 
-### Editing an existing template
+## Start with an existing template
 * Editing the basic information (template visibility, start/end date, set/unset review requirement, add links, add sample plan) 
    * Click **DMP Templates** in the navigation bar.
    * Locate the template in the list.
