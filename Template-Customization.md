@@ -76,7 +76,7 @@ The left column displays the template outline, listing the DMP requirements (que
 
 The resource box below each tab displays existing customized resources. You may see none, or one or more of the following: 
 * DMP resources: global resources defined in the DMPTool that every user sees regardless of institution. 
-* Institutional resources: institution-level resources configured on the **Institution Profile** page. See [Institution Profile](Institution-profile-customization).
+* Institutional resources: institution-level resources configured on the **Institution Profile** page. See [Institution Profile](Institution-Profile-Customization#institutional-resources).
 * Template-level resources: configured on the **Customization Overview** page. See [Template-level resources](Template-Customization-Details#Template-level-resources) 
 * Question-level resources: resources for a specific requirement. See below.
 
