@@ -14,4 +14,4 @@ Institutional administrators can add users to the following administrative roles
    * Create and edit local, institutional, templates
    * Add or modify template customizations, which include links to resources, local help text, suggested responses, or example responses
 
-For more on adding or editing administrator roles, see [Institution Profile Customization](Institution-Profile-Customization#add-or-edit-user-roles).
+For more on adding or editing administrator roles, see [Institution Profile Customization](https://github.com/CDLUC3/dmptool/wiki/Institution-Profile-Customization#add-or-edit-user-roles).
