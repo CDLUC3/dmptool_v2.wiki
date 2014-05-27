@@ -11,6 +11,8 @@ Administrators can create new templates with questions and requirements they cho
 
 
 ## Start with an existing template
+_Note: Only institutional templates are available for editing._
+
 * Editing the basic information (template visibility, start/end date, set/unset review requirement, add links, add sample plan) 
    * Click **DMP Templates** in the navigation bar.
    * Locate the template in the list.
