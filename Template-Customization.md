@@ -52,6 +52,7 @@ Navigate to the **Template Customization Overview** page.
 ![Customization Overview Screen](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-CustomizationOverview.png?raw=true)
 
 At the bottom, you will see space for resources specific to this template. 
+
 ![New Customization template-level resources](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-NewTemplateResources.png?raw=true)
 
 * Click **Add a resource**. You will be taken to a list of existing resources.
