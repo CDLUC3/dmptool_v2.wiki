@@ -2,6 +2,7 @@ Administrators can add institutional resources to help plan creators complete th
 
 Contents:
 * [Basics](template-customization#basics)
+* [Start customizing a template](template-customization#customizing-a-template)
 * [Adding/editing template-level resources](template-customization#template-level-resources)
 * [Adding/editing question-level resources](template-customization#question-level-resources)
 * [Deleting a resource](template-customization#delete-a-resource)
@@ -22,7 +23,7 @@ There are three levels at which administrators can customize the DMPTool:
 * **Template-level**: Resources will be displayed for every question for the specific template. Resources here can be links or guidance. See more [below](Template-Customization#template-level-resources).
 * **Requirement-level**: Resources will be displayed for a specific requirement (question) for the current  template. Resources here can be links, guidance, suggested answers, or example answers.
 
-In addition to institutional resources that adminstrators can provide, all templates have DMPTool resources (guidance and links) provided by the DMPTool team. All users, regardless of institution will see these DMPTool resources.
+In addition to institutional resources that administrators can provide, all templates have DMPTool resources (guidance and links) provided by the DMPTool team. All users, regardless of institution will see these DMPTool resources.
 
 See the [Resources Chart](Resources-Chart) for an overview of the different types of customizations.
 
@@ -35,6 +36,8 @@ See the [Resources Chart](Resources-Chart) for an overview of the different type
   * Change the review settings if needed
   * Click Save
 * Add template- and requirement-level resources using the instructions below.
+
+![Customization Overview](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Custom_Overview.png?raw=true)
 
 ## Template-level resources 
 
