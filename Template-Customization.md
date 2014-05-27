@@ -26,6 +26,16 @@ In addition to institutional resources that adminstrators can provide, all templ
 
 See the [Resources Chart](Resources-Chart) for an overview of the different types of customizations.
 
+## Customizing a template
+"Customizing a template" refers to adding resources specific to your institution. Start customizing an existing template:
+* Navigate to **DMP Templates** from the administrator toolbar. 
+* Hover over the template you would like to customize, and click **Customize**. 
+* Edit information for the customized template. 
+  * The template name will default to “[Template name] for [your institution]”
+  * Change the review settings if needed
+  * Click Save
+* Add template- and requirement-level resources using the instructions below.
+
 ## Template-level resources 
 
 A template-level resource is a resource link or text-based guidance, added on the Customization Overview, that will display on every question for this specific template. To add or edit template-level resources, go to the bottom of the Template Customization Overview page of the template you would like to customize (see image below). 
