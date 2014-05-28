@@ -23,7 +23,7 @@ A "template" is a set of questions (i.e., requirements) that form the basis of a
 * [Adding template details](Template-details)
 
 ### Advanced Topics
-* [Review functionality](Review-Functionality)
+* [Review functionality](Review-Functionality) (under construction)
 * [Institution hierarchy](Institution-Hierarchy-Information) (currently disabled)
 
 ***
