@@ -1,4 +1,4 @@
-### We have decided to disable the institution hierarchy functionality temporarily. See [below](Institutional-hierarchy-information#More-on-why-we-disabled-institution-hierarchy) for more information.
+### We have decided to disable the institution hierarchy functionality temporarily. See [below](Institution-hierarchy-information#More-on-why-we-disabled-institution-hierarchy) for more information.
 
 There are still some issues we need to work out, especially related to typical use cases surrounding institution hierarchies. We recognize that you will still want to create granular customizations and provide different resources to different groups within your institution. We have created instructions below for two examples:
 
