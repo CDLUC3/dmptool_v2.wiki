@@ -51,15 +51,16 @@ Institutional-Level resources are resources (i.e., links or guidance) that displ
 
 See the [Resources Chart](Resources-Chart) for more help on where different resources appear within the DMPTool.
 
-### Institution Hierarchy
+### Institution Hierarchy (disabled)
+**This functionality has been temporarily disabled. [Read more](Institutional-hierarchy-information).**
 
-The DMPTool has the flexibility for institutions to define hierarchies within their "parent" institution. These "sub-institutions" may be any distinct group within the parent institution. Examples include disciplines, departments, lab groups, or schools. 
+>The DMPTool has the flexibility for institutions to define hierarchies within their "parent" institution. These "sub-institutions" may be any distinct group within the parent institution. Examples include disciplines, departments, lab groups, or schools. 
 
-To add a sub-institution:
+>To add a sub-institution:
 
-* Select the Institution Hierarchy tab on the "Institution Profile" page
-* Click **Add New Institution**
-* Fill out the (sub)Institution Profile as described in the section [Institution-Information page] (Institutional-Profile-Customizations#institution-information)
+>* Select the Institution Hierarchy tab on the "Institution Profile" page
+>* Click **Add New Institution**
+>* Fill out the (sub)Institution Profile as described in the section [Institution-Information page] (Institutional-Profile-Customizations#institution-information)
 
 ### Add or Edit User Roles
 
