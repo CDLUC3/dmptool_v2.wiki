@@ -2,7 +2,7 @@ Users with an "Institutional Administrator" role can edit the institutional prof
 
 * [Institution Information](Institution-Profile-Customization#institution-information)
 * [Institutional Resources](Institution-Profile-Customization#institutional-resources)
-* [Institution Hierarchy](Institution-Profile-Customization#institution-hierarchy-disabled)
+* [Institution Hierarchy (disabled)](Institution-Profile-Customization#institution-hierarchy-disabled)
 * [Assign Roles](Institution-Profile-Customization#add-or-edit-user-roles)
 
 ### Institution Information
