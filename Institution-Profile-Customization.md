@@ -52,7 +52,7 @@ Institutional-Level resources are resources (i.e., links or guidance) that displ
 See the [Resources Chart](Resources-Chart) for more help on where different resources appear within the DMPTool.
 
 ### Institution Hierarchy (disabled)
-**This functionality has been temporarily disabled. [Read more](Institutional-hierarchy-information).**
+**This functionality has been temporarily disabled. [Read more](Institution-hierarchy-information).**
 
 >The DMPTool has the flexibility for institutions to define hierarchies within their "parent" institution. These "sub-institutions" may be any distinct group within the parent institution. Examples include disciplines, departments, lab groups, or schools. 
 
