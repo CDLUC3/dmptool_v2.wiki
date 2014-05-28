@@ -17,7 +17,7 @@ A "template" is a set of questions (i.e., requirements) that form the basis of a
 
 ### Creating Templates
 * [Template creation from scratch](template-creation#create-a-new-template-from-scratch)
-* [Start with an existing template](template-creation#start-with-an-existing-template)
+* [Edit an existing template](template-creation#start-with-an-existing-template)
 * [Activating or deactivating a template](Template-creation#activating-and-deactivating-a-template)
 * [Editing the template overview](Template-Overview)
 * [Adding template details](Template-details)
