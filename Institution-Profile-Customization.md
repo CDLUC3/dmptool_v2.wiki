@@ -60,7 +60,7 @@ See the [Resources Chart](Resources-Chart) for more help on where different reso
 
 >* Select the Institution Hierarchy tab on the "Institution Profile" page
 >* Click **Add New Institution**
->* Fill out the (sub)Institution Profile as described in the section [Institution-Information page] (Institutional-Profile-Customizations#institution-information)
+>* Fill out the (sub)Institution Profile as described in the section [Institution Information page] (Institutional-Profile-Customization#institution-information)
 
 ### Add or Edit User Roles
 
