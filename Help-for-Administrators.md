@@ -24,6 +24,7 @@ A "template" is a set of questions (i.e., requirements) that form the basis of a
 
 ### Advanced Topics
 * [Review functionality](Review-Functionality)
+* [Institution hierarchy](Institution-Hierarchy-Information) (currently disabled)
 
 ***
 
