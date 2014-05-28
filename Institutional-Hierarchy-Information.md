@@ -17,7 +17,7 @@ Relevant help text: [Customizing a template](template-customization#customizing-
 
 ### Example 2: The biology subject librarian wants to edit/add resources to the template customized above.
 
-Relevant help text: [Add or edit administrator roles](institution-profile#add-or-edit-administrator-roles)
+Relevant help text: [Add or edit administrator roles](Institution-Profile-Customization#add-or-edit-user-roles)
 
 Administrators cannot be given roles at the template level. All permission is granted at the **institution** level. Your biology subject librarian can be assigned the role of “resource editor”, but s/he will be able to edit resources for all templates across the institution.
 
