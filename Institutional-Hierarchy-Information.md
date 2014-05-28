@@ -1,10 +1,10 @@
-**We have decided to disable the institution hierarchy functionality temporarily.**
+### We have decided to disable the institution hierarchy functionality temporarily. See [below](Institutional-hierarchy-information#More-on-why-we-disabled-institution-hierarchy) for more information.
 
 There are still some issues we need to work out, especially related to typical use cases surrounding institution hierarchies. We recognize that you will still want to create granular customizations and provide different resources to different groups within your institution. We have created instructions below for two examples:
 
 ### Example 1: Adding discipline-specific help to an NSF BIO template
 
-**Relevant help text: [Customizing a template](template-customization#customizing-a-template)**
+Relevant help text: [Customizing a template](template-customization#customizing-a-template)
 
 * Select DMP Templates in the navigation bar
 * Locate the NSF-BIO template in the list
@@ -12,12 +12,12 @@ There are still some issues we need to work out, especially related to typical u
   * The template name will default to “NSF-BIO: Biological Sciences (2013- ) for [your institution]”
   * Change the review settings if needed
   * Click Save
-* Add template-level resources as needed [Relevant help text](template-customization#template-level-resources)
-* Add requirement-level resources as needed [Relevant help text](template-customization#question-level-resources)
+* Add template-level resources as needed [(help text)](template-customization#template-level-resources)
+* Add requirement-level resources as needed [(help text)](template-customization#question-level-resources)
 
 ### Example 2: The biology subject librarian wants to edit/add resources to the template customized above.
 
-**Relevant help text: Add or edit administrator roles**
+Relevant help text: Add or edit administrator roles
 
 Administrators cannot be given roles at the template level. All permission is granted at the **institution** level. Your biology subject librarian can be assigned the role of “resource editor”, but s/he will be able to edit resources for all templates across the institution.
 
