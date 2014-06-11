@@ -1,4 +1,4 @@
-## Creating public templates and resources for general use
+**Creating public templates and resources for general use**
 
 Several groups have inquired about using the DMPTool to create templates (or customize existing templates) for use by individuals with different institutional affiliations. Examples include:
 
