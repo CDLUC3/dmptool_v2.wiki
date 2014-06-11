@@ -12,7 +12,7 @@ Below are instructions on how to go about creating a publicly available template
 
 Your institutional affiliation in DMPTool does not necessarily need to reflect the group for which you are creating a template. For example, an open call for proposals put out by a group at UCLA - but open to researchers out side of UCLA - can be created by a UCLA administrator. 
 
-If your home institution is not already a DMPTool partner, you should contact us. Find out if your institution is a partner by consulting our [list of partners](http://dmptool.org/partners-list).
+If your home institution is not already a DMPTool partner, you should contact us. Find out if your institution is a partner by consulting our [list of partners](http://dmptool.org/partners_list).
 
 * Institutions or organizations that use Shibboleth can set up login for all users from their institutions.
 * Institutions or organizations that **do not** use Shibboleth can contact us at [uc3@ucop.edu](mailto:uc3@ucop.edu). We will set up your organization with an LDAP account. 
