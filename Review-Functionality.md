@@ -11,7 +11,7 @@ When creating an institutional template, the review status can be set on the [Te
 
 **DMP Customization**
 
-Review status can be set on any public or institution template during the customization of templates. The review status is set on the _Customization Overview_ screen.
+Review status can be set on any public or institution template during the customization of templates. The review status is set on the [Customization Overview screen](Template-Customization#customizing-a-template).
 
 ### [Informal Review](Informal-Review)
 ### [Formal Review](Formal-Review)
