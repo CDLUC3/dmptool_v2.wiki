@@ -14,4 +14,4 @@ When creating an institutional template, the review status can be set on the _Te
 Review status can be set on any public or institution template during the customization of templates. The review status is set on the _Customization Overview_ screen.
 
 ### [Informal Review](Informal-Review)
-
+### [Formal Review](Formal-Review)
