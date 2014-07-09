@@ -23,6 +23,7 @@ A "template" is a set of questions (i.e., requirements) that form the basis of a
 * [Adding template details](Template-details)
 
 ### Advanced Topics
+* [Creating public templates for multi-institution use](Creating-Templates-for-Multi-Institution-Use)
 * [Review functionality](Review-Functionality)
 * [Institution hierarchy](Institution-Hierarchy-Information) (currently disabled)
 
