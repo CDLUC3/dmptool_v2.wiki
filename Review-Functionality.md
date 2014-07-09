@@ -7,7 +7,7 @@ The review status indicates whether or not DMPs associated with a specific templ
 * [Informal review](#informal-review)
 * [Formal review](#formal-review)
 
-## Setting the review requirement
+## Setting the Review Requirement
 
 Two options:
 * When creating an institutional template, the review status can be set on the [Template Overview screen](template-Overview#the-template-overview-page).
