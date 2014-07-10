@@ -78,7 +78,7 @@ Click on the notepad icon under "Review DMP" column. The DMP will be displayed.
 
 ![DMP Overview for Researcher](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-DMP-Overview-Reviewer.png?raw=true)
 
-*If a plan is **approved**, the plan creator can choose to either:
+  * If a plan is **approved**, the plan creator can choose to either:
   * Go directly to the DMP Preview page and select "Done" to complete the DMP.
   * Make changes to the DMP. Any changes to the DMP will put the DMP into a "revised" state, at which point the only option is to submit the plan, again, for review. The review process then starts again.
 If a plan is **rejected**, the plan creator must revise the plan and re-submit for review.
