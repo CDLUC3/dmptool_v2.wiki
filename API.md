@@ -2,13 +2,13 @@
 
 The DMPTool Restful API allows client software to retrieve a subset of DMPTool data by making HTTP requests to transfer JSON-encapsulated response data.
 
-Note: The DMPTool team is currently gathering use cases and requirements to offer a more robust API to meet our users need.  Please feel free to submit your API needs to the [DMPTool Github Issue Tracker](https://github.com/CDLUC3/dmptool/issues?labels=API+use+cases&page=1&state=open) or comment on the existing use cases.
+Note: The DMPTool team is currently gathering use cases and requirements to offer a more robust API to meet our users needs.  Please feel free to submit your API needs to the [DMPTool Github Issue Tracker](https://github.com/CDLUC3/dmptool/issues?labels=API+use+cases&page=1&state=open) or comment on the existing use cases.
 
 ## Invoking the API
 
-DMPTool2 API is accessible by any tool that is capable of making HTTP requests and receiving HTTP responses.  As such, the API can be invoked from either the command line or from the browser as well as client software.
+DMPTool2 API is accessible by any tool that is capable of making HTTP requests and receiving HTTP responses.  As such, the API can be invoked from either the command line or from the browser, as well as client software applications.
 
-For command line requests, you can use the curl command.  [cURL](http://curl.haxx.se/) is a tool for transfering data with URL syntax using, in our case, the HTTP protocol.  We use cURL calls in this guide so that you can try them yourself. You can [download cURL software](http://curl.haxx.se/download.html) if needed.
+For command line requests, you can use the curl command.  [cURL](http://curl.haxx.se/) is a tool for transferring data with URL syntax using, in our case, the HTTP protocol.  We use cURL calls in this guide so that you can try them yourself. You can [download cURL software](http://curl.haxx.se/download.html) if needed.
 
 For the browser, simply type the URL in the address bar to submit the request.
 
@@ -71,7 +71,7 @@ $ curl https://dmptool.org/api/v1/institutions/:id
 ```
 replace ":id" with the id of the institution  _(default :id = 0)_
 
-Successful responses to this request return an specific instance of an institution resource
+Successful responses to this request return a specific instance of an institution resource
 
 **Request example**
 
@@ -101,7 +101,7 @@ $ curl https://dmptool.org/api/v1/institutions_plans_count/:id
 ```
 replace ":id" with the id of the institution  _(default :id = 0)_
 
-Successful responses to this request return an specific instance of an institution resource along with a count of the DMPs that this specific institution has created
+Successful responses to this request return a specific instance of an institution resource along with a count of the DMPs that this specific institution has created
 
 **Request example**
 
@@ -175,7 +175,7 @@ $ curl https://dmptool.org/api/v1/institutions_admins_count/:id
 ```
 replace ":id" with the id of the institution  _(default :id = 0)_
 
-Successful responses to this request return an specific instance of an institution resource along with a count of the users which have institutional administrator roles assigned to them.
+Successful responses to this request return a specific instance of an institution resource along with a count of the users which have institutional administrator roles assigned to them.
 
 **Request example**:
 $ curl https://dmptool.org/api/v1/institutions_admins_count/2 
