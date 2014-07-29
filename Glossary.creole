@@ -16,7 +16,8 @@
 |	institutional reviewer	|	Institutional role that has permission to review, informally or formally, data management plans.	|
 |	instruction	|	Text taken directly from guidance provided by the funder.	|
 |	links	|	URLs to resources or materials that may help answer a question. Links are provided as institutional customizations by an administrator.	|
-|	Orcid ID	|	Personal digital identifier that helps researchers distinguish and identify themselves. Available from http://orcid.org/	|
+|	ORCID	|	Personal digital identifier that helps researchers distinguish and identify themselves. Available from http://orcid.org/	|
+|	owner	|	The plan creator who originally initiated the data management plan.	|
 |	public DMP	|	a plan created using the DMPTool that has been made publicly visible by its owner. Note that public DMPs are not checked for quality or content.	|
 |	rejected	|	Possible status for a DMP. It means that a DMP has been rejected by the institutional administrator (only applies if institution has enabled the “Review” functionality.)	|
 |	requirement	|	A brief label and the question directly from the funder guidance. Appears as an "Instruction" in the DMP Details pages	|
