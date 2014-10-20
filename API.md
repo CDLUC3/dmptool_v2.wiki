@@ -13,7 +13,7 @@ For command line requests, you can use the curl command.  [cURL](http://curl.hax
 For the browser, simply type the URL in the address bar to submit the request.
 
 ## Authentication
-Currently none of the API calls require authentication.  All responses contain public data in the DMPTool system.  As we expand upon the API, authentication will be required to obtain secure data.
+Some of the API calls require authentication via token. The token can be set in the "My Profile" page.
 
 ## API Requests & Responses
 Here is the current list of commands with responses (some responses are abbreviated for this guide):
