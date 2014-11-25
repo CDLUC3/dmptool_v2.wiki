@@ -238,7 +238,7 @@ admins: 3
 [.... output shortened for brevity … ]
 ]
 ```
-
+***
 ### For a list of plans (This api request requires authentication.)
 ```
 $ curl -H  "Authorization: Token token=token_number" dmptool.org/api/v1/plans
