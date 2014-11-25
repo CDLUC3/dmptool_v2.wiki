@@ -238,3 +238,20 @@ admins: 3
 [.... output shortened for brevity … ]
 ]
 ```
+
+### For a list of plans (This api request requires authentication.)
+```
+$ curl -H  "Authorization: Token token=token_number" dmptool.org/api/v1/plans
+```
+replace "token_number" with the token set in the "My Profile" page.
+
+***
+
+### For a specific plan (This api request requires authentication.)
+```
+$ curl -H  "Authorization: Token token=token_number" dmptool.org/api/v1/plans/:id
+```
+replace ":id" with the id of the plan  
+replace "token_number" with the token set in the "My Profile" page.
+
+***
