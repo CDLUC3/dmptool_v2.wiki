@@ -8,12 +8,12 @@ Note: The DMPTool team is currently gathering use cases and requirements to offe
 
 DMPTool2 API is accessible by any tool that is capable of making HTTP requests and receiving HTTP responses.  As such, the API can be invoked from either the command line or from the browser, as well as client software applications.
 
-For command line requests, you can use the curl command.  [cURL](http://curl.haxx.se/) is a tool for transferring data with URL syntax using, in our case, the HTTP protocol.  We use cURL calls in this guide so that you can try them yourself. You can [download cURL software](http://curl.haxx.se/download.html) if needed.
+For command line requests, you can use cURL. cURL is a tool for transferring data with URL syntax using the HTTP protocol. We provide cURL commands in this guide as examples. You can download cURL software if needed. The URLs in the examples can also be used in a browser.
 
 For the browser, simply type the URL in the address bar to submit the request.
 
 ## Authentication
-Some of the API requests have to be authenticated with credentials for a specific user. Credentials are currently a single per-user token. Users can obtain their token from the "My Profile" page. 
+Some API requests require authentication by a user. In order to provide this functionality for all users, including those using Shibboleth for authentication, we provide a method to generate a "token" to include in the URL. Users will find a button labeled "Generate New Token" at the bottom of the "My Profile" page. Copy the token for use in the API calls requiring authentication by substituting the token for the string "token_number" in the appropriate examples.
 
 ## API Requests & Responses
 Here is the current list of commands with responses (some responses are abbreviated for this guide):
