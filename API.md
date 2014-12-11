@@ -255,3 +255,20 @@ replace ":id" with the id of the plan
 replace "token_number" with the token set in the "My Profile" page.
 
 ***
+
+### For a list of users (This api request requires authentication by an Institutional Administrator or by a DMP Administrator.)
+```
+$ curl -H  "Authorization: Token token=token_number" dmptool.org/api/v1/users
+```
+replace "token_number" with the token set in the "My Profile" page.
+
+***
+
+### For a specific plan (This api request requires authentication by an Institutional Administrator or by a DMP Administrator.)
+```
+$ curl -H  "Authorization: Token token=token_number" dmptool.org/api/v1/users/:id
+```
+replace ":id" with the id of the user  
+replace "token_number" with the token set in the "My Profile" page.
+
+***
