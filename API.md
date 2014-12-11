@@ -13,7 +13,7 @@ For command line requests, you can use the curl command.  [cURL](http://curl.hax
 For the browser, simply type the URL in the address bar to submit the request.
 
 ## Authentication
-Some of the API requests have to be authenticated with credentials for a specific user.  Users can obtain their token from the "My Profile" page. 
+Some of the API requests have to be authenticated with credentials for a specific user. Credentials are currently a single per-user token. Users can obtain their token from the "My Profile" page. 
 
 ## API Requests & Responses
 Here is the current list of commands with responses (some responses are abbreviated for this guide):
