@@ -264,7 +264,7 @@ replace "token_number" with the token set in the "My Profile" page.
 
 ***
 
-### For a specific plan (This api request requires authentication by an Institutional Administrator or by a DMP Administrator.)
+### For a specific user (This api request requires authentication by an Institutional Administrator or by a DMP Administrator.)
 ```
 $ curl -H  "Authorization: Token token=token_number" dmptool.org/api/v1/users/:id
 ```
