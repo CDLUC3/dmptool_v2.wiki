@@ -256,6 +256,23 @@ replace "token_number" with the token set in the "My Profile" page.
 
 ***
 
+### For a list of plans with all related attributes (This api request requires authentication.)
+```
+$ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/plans_full
+```
+replace "token_number" with the token set in the "My Profile" page.
+
+***
+
+### For a specific plan with all related attributes (This api request requires authentication.)
+```
+$ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/plans_full/:id
+```
+replace ":id" with the id of the plan  
+replace "token_number" with the token set in the "My Profile" page.
+
+***
+
 ### For a list of users (This api request requires authentication by an Institutional Administrator or by a DMP Administrator.)
 ```
 $ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/users
