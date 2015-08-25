@@ -8,7 +8,7 @@ Note: The DMPTool team is currently gathering use cases and requirements to offe
 
 DMPTool2 API is accessible by any tool that is capable of making HTTP requests and receiving HTTP responses.  As such, the API can be invoked from either the command line or from the browser, as well as client software applications.
 
-For command line requests, you can use cURL. cURL is a tool for transferring data with URL syntax using the HTTP protocol. We provide [cURL commands] (https://github.com/CDLUC3/dmptool/wiki/API#api-requests--responses-command-line) in this guide as examples. You can download cURL software if needed. The URLs in the examples can also be used in a browser.
+For command line requests, you can use cURL. cURL is a tool for transferring data with URL syntax using the HTTP protocol. We provide [cURL commands] (https://github.com/CDLUC3/dmptool/wiki/API#api-requests-command-line) in this guide as examples. You can download cURL software if needed. The URLs in the examples can also be used in a browser.
 
 [For the browser] (https://github.com/CDLUC3/dmptool/wiki/API#api-requests-from-the-browser), simply type the URL in the address bar to submit the request. We offer the following instructions as a guide:
 
