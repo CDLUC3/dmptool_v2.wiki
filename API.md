@@ -10,7 +10,7 @@ DMPTool2 API is accessible by any tool that is capable of making HTTP requests a
 
 For command line requests, you can use cURL. cURL is a tool for transferring data with URL syntax using the HTTP protocol. We provide [cURL commands] (https://github.com/CDLUC3/dmptool/wiki/API#api-requests--responses-command-line) in this guide as examples. You can download cURL software if needed. The URLs in the examples can also be used in a browser.
 
-[For the browser] (https://github.com/CDLUC3/dmptool/wiki/API#api-requests--responses-from-the-browser), simply type the URL in the address bar to submit the request. We offer the following instructions as a guide:
+[For the browser] (https://github.com/CDLUC3/dmptool/wiki/API#api-requests-from-the-browser), simply type the URL in the address bar to submit the request. We offer the following instructions as a guide:
 
 1. Log in to the DMPTool
 2. Paste the URL into the browser
@@ -20,7 +20,7 @@ For command line requests, you can use cURL. cURL is a tool for transferring dat
 ## Authentication
 Some API requests require authentication by a user. In order to provide this functionality for all users, including those using Shibboleth for authentication, we provide a method to generate a "token." Users will find a button labeled "Generate New Token" at the bottom of the "My Profile" page. For API requests using the browser no further action is needed once a user has generated a token. For API requests using the command line method, copy the token for API calls requiring authentication by substituting the token for the string "token_number" in the appropriate examples.
 
-## API Requests & Responses (from the browser)
+## API Requests (from the browser)
 Here is the current list of commands:
 
 ### For a list of institutions and contact email
