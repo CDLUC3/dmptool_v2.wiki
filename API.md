@@ -10,15 +10,127 @@ DMPTool2 API is accessible by any tool that is capable of making HTTP requests a
 
 For command line requests, you can use cURL. cURL is a tool for transferring data with URL syntax using the HTTP protocol. We provide cURL commands in this guide as examples. You can download cURL software if needed. The URLs in the examples can also be used in a browser.
 
-For the browser, simply type the URL in the address bar to submit the request.
+For the browser, simply type the URL in the address bar to submit the request. We offer the following instructions as a guide:
+
+1. Log in to the DMPTool
+2. Paste the URL into the browser
+3. Copy the resulting JSON into the box at this site: https://json-csv.com/
+4. Download the file as CSV
 
 ## Authentication
-Some API requests require authentication by a user. In order to provide this functionality for all users, including those using Shibboleth for authentication, we provide a method to generate a "token" to include in the URL. Users will find a button labeled "Generate New Token" at the bottom of the "My Profile" page. Copy the token for use in the API calls requiring authentication by substituting the token for the string "token_number" in the appropriate examples.
+Some API requests require authentication by a user. In order to provide this functionality for all users, including those using Shibboleth for authentication, we provide a method to generate a "token." Users will find a button labeled "Generate New Token" at the bottom of the "My Profile" page. For API requests using the browser no further action is needed once a user has generated a token. For API requests using the command line method, copy the token for API calls requiring authentication by substituting the token for the string "token_number" in the appropriate examples.
 
-## API Requests & Responses
+## API Requests & Responses (from the browser)
+Here is the current list of commands:
+
+### For a list of institutions and contact email
+```
+https://dmptool.org/api/v1/institutions
+```
+Successful responses to this request return an array containing zero or more instances of the institution resource
+
+***
+
+### For a specific institution and contact email 
+```
+https://dmptool.org/api/v1/institutions/:id
+```
+replace ":id" with the id of the institution  _(default :id = 0)_
+
+Successful responses to this request return a specific instance of an institution resource
+
+**Request example**
+
+https://dmptool.org/api/v1/institutions/2
+
+***
+
+### For a specific institution and plans count
+```
+https://dmptool.org/api/v1/institutions_plans_count/:id 
+```
+replace ":id" with the id of the institution  _(default :id = 0)_
+
+Successful responses to this request return a specific instance of an institution resource along with a count of the DMPs that this specific institution has created
+
+***
+
+### For a list of institutions and plans count
+
+```
+https://dmptool.org/api/v1/institutions_plans_count
+```
+Successful responses to this request return an array containing zero or more instances of the institution resource along with a count of the DMPs that each institution has created
+
+***
+
+### For a specific institution and institutional administrators count
+```
+https://dmptool.org/api/v1/institutions_admins_count/:id 
+```
+replace ":id" with the id of the institution  _(default :id = 0)_
+
+Successful responses to this request return a specific instance of an institution resource along with a count of the users which have institutional administrator roles assigned to them
+
+***
+
+### For a list of institutions and institutional administrators count
+```
+https://dmptool.org/api/v1/institutions_admins_count
+```
+Successful responses to this request return an array containing zero or more instances of the institution resource, along with a count of the users which have institutional administrator roles assigned to them
+
+***
+
+### For a list of plans (This API request requires authentication)
+```
+https://dmptool.org/api/v1/plans
+```
+
+***
+
+### For a specific plan (This API request requires authentication)
+```
+https://dmptool.org/api/v1/plans/:id
+```
+replace ":id" with the id of the plan  
+
+***
+
+### For a list of plans with all related attributes (This API request requires authentication)
+```
+https://dmptool.org/api/v1/plans_full
+```
+
+***
+
+### For a specific plan with all related attributes (This API request requires authentication)
+```
+https://dmptool.org/api/v1/plans_full/:id
+```
+replace ":id" with the id of the plan  
+
+***
+
+### For a list of users (This API request requires authentication by an Institutional Administrator or by a DMP Administrator)
+```
+https://dmptool.org/api/v1/users
+```
+
+***
+
+### For a specific user (This API request requires authentication by an Institutional Administrator or by a DMP Administrator)
+```
+https://dmptool.org/api/v1/users/:id
+```
+replace ":id" with the id of the user  
+
+***
+
+## API Requests & Responses (command line)
 Here is the current list of commands with responses (some responses are abbreviated for this guide):
 
-### For a list of Institutions and Contact Email
+### For a list of institutions and contact email
 ```
 $ curl https://dmptool.org/api/v1/institutions
 ```
@@ -175,7 +287,7 @@ $ curl https://dmptool.org/api/v1/institutions_admins_count/:id
 ```
 replace ":id" with the id of the institution  _(default :id = 0)_
 
-Successful responses to this request return a specific instance of an institution resource along with a count of the users which have institutional administrator roles assigned to them.
+Successful responses to this request return a specific instance of an institution resource along with a count of the users which have institutional administrator roles assigned to them
 
 **Request example**:
 $ curl https://dmptool.org/api/v1/institutions_admins_count/2 
@@ -204,7 +316,7 @@ admins: 1
 ```
 $ curl https://dmptool.org/api/v1/institutions_admins_count
 ```
-Successful responses to this request return an array containing zero or more instances of the institution resource, along with a count of the users which have institutional administrator roles assigned to them.
+Successful responses to this request return an array containing zero or more instances of the institution resource, along with a count of the users which have institutional administrator roles assigned to them
 
 **Response**
 Status: 200 OK
@@ -239,49 +351,49 @@ admins: 3
 ]
 ```
 ***
-### For a list of plans (This api request requires authentication.)
+### For a list of plans (This API request requires authentication)
 ```
 $ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/plans
 ```
-replace "token_number" with the token set in the "My Profile" page.
+replace "token_number" with the token set in the "My Profile" page
 
 ***
 
-### For a specific plan (This api request requires authentication.)
+### For a specific plan (This API request requires authentication)
 ```
 $ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/plans/:id
 ```
 replace ":id" with the id of the plan  
-replace "token_number" with the token set in the "My Profile" page.
+replace "token_number" with the token set in the "My Profile" page
 
 ***
 
-### For a list of plans with all related attributes (This api request requires authentication.)
+### For a list of plans with all related attributes (This API request requires authentication)
 ```
 $ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/plans_full
 ```
-replace "token_number" with the token set in the "My Profile" page.
+replace "token_number" with the token set in the "My Profile" page
 
 ***
 
-### For a specific plan with all related attributes (This api request requires authentication.)
+### For a specific plan with all related attributes (This API request requires authentication)
 ```
 $ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/plans_full/:id
 ```
 replace ":id" with the id of the plan  
-replace "token_number" with the token set in the "My Profile" page.
+replace "token_number" with the token set in the "My Profile" page
 
 ***
 
-### For a list of users (This api request requires authentication by an Institutional Administrator or by a DMP Administrator.)
+### For a list of users (This API request requires authentication by an Institutional Administrator or by a DMP Administrator)
 ```
 $ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/users
 ```
-replace "token_number" with the token set in the "My Profile" page.
+replace "token_number" with the token set in the "My Profile" page
 
 ***
 
-### For a specific user (This api request requires authentication by an Institutional Administrator or by a DMP Administrator.)
+### For a specific user (This API request requires authentication by an Institutional Administrator or by a DMP Administrator)
 ```
 $ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/users/:id
 ```
