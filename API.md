@@ -23,28 +23,6 @@ Some API requests require authentication by a user. In order to provide this fun
 ## API Requests (from the browser)
 Here is the current list of commands:
 
-### For a list of institutions and contact email
-```
-https://dmptool.org/api/v1/institutions
-```
-Successful responses to this request return an array containing zero or more instances of the institution resource
-
-***
-
-### For a specific institution and contact email 
-```
-https://dmptool.org/api/v1/institutions/:id
-```
-replace ":id" with the id of the institution  _(default :id = 0)_
-
-Successful responses to this request return a specific instance of an institution resource
-
-**Request example**
-
-https://dmptool.org/api/v1/institutions/2
-
-***
-
 ### For a specific institution and plans count
 ```
 https://dmptool.org/api/v1/institutions_plans_count/:id 
@@ -52,6 +30,10 @@ https://dmptool.org/api/v1/institutions_plans_count/:id
 replace ":id" with the id of the institution  _(default :id = 0)_
 
 Successful responses to this request return a specific instance of an institution resource along with a count of the DMPs that this specific institution has created
+
+**Request example**
+
+https://dmptool.org/api/v1/institutions_plans_count/2
 
 ***
 
@@ -79,6 +61,24 @@ Successful responses to this request return a specific instance of an institutio
 https://dmptool.org/api/v1/institutions_admins_count
 ```
 Successful responses to this request return an array containing zero or more instances of the institution resource, along with a count of the users which have institutional administrator roles assigned to them
+
+***
+
+### For a list of institutions and contact email
+```
+https://dmptool.org/api/v1/institutions
+```
+Successful responses to this request return an array containing zero or more instances of the institution resource
+
+***
+
+### For a specific institution and contact email 
+```
+https://dmptool.org/api/v1/institutions/:id
+```
+replace ":id" with the id of the institution  _(default :id = 0)_
+
+Successful responses to this request return a specific instance of an institution resource
 
 ***
 
@@ -127,85 +127,8 @@ replace ":id" with the id of the user
 
 ***
 
-## API Requests & Responses (command line)
-Here is the current list of commands with responses (some responses are abbreviated for this guide):
-
-### For a list of institutions and contact email
-```
-$ curl https://dmptool.org/api/v1/institutions
-```
-Successful responses to this request return an array containing zero or more instances of the institution resource
-
-**Response**
-Status: 200 OK
-
-**Headers**
-Content-Type: application/json; charset=utf-8
-
-**Response Body**
-
-```json
-[
-{
-id: 0,
-full_name: "Non partner institution",
-contact_email: "uc3@ucop.edu"
-},
-{
-id: 2,
-full_name: "University of Virginia",
-contact_email: "dmconsult@virginia.edu"
-},
-{
-id: 3,
-full_name: "University of California, San Diego",
-contact_email: "Research-Data-Curation@ucsd.edu"
-},
-{
-id: 4,
-full_name: "Smithsonian Institution",
-contact_email: "OCIO-DMP@si.edu"
-},
-{
-id: 5,
-full_name: "University of Illinois at Urbana-Champaign",
-contact_email: "researchdata@library.illinois.edu"
-},
-{ ... shortened for brevity ... }
-]
-```
-
-***
-
-### For a specific institution and contact email 
-```
-$ curl https://dmptool.org/api/v1/institutions/:id
-```
-replace ":id" with the id of the institution  _(default :id = 0)_
-
-Successful responses to this request return a specific instance of an institution resource
-
-**Request example**
-
-$ curl https://dmptool.org/api/v1/institutions/2
-
-**Response**
-Status: 200 OK
-
-**Headers**
-Content-Type: application/json; charset=utf-8
-
-**Response Body**
-
-```json
-{
-id: 2,
-full_name: "University of Virginia",
-contact_email: "dmconsult@virginia.edu"
-}
-```
-
-***
+## API Requests (command line)
+Here are some examples of commands with responses. All of the URLs listed in the browser requests above can be implemented using cURL commands:
 
 ### For a specific institution and plans count
 ```
@@ -237,120 +160,6 @@ plans_count: 289
 
 ***
 
-### For a list of institutions and plans count
-
-**Request**
-```
-$ curl https://dmptool.org/api/v1/institutions_plans_count
-```
-Successful responses to this request return an array containing zero or more instances of the institution resource along with a count of the DMPs that each institution has created
-
-**Response**
-Status: 200 OK
-
-**Headers**
-Content-Type: application/json; charset=utf-8
-
-**Response Body**
-
-```json
-[
-{
-id: 0,
-full_name: "Non partner institution",
-plans_count: 2458
-},
-{
-id: 2,
-full_name: "University of Virginia",
-plans_count: 289
-},
-{
-id: 3,
-full_name: "University of California, San Diego",
-plans_count: 130
-},
-{
-id: 4,
-full_name: "Smithsonian Institution",
-plans_count: 54
-},
-{.... output shortened for brevity … }
-]
-```
-
-***
-
-### For a specific institution and institutional administrators count
-```
-$ curl https://dmptool.org/api/v1/institutions_admins_count/:id 
-```
-replace ":id" with the id of the institution  _(default :id = 0)_
-
-Successful responses to this request return a specific instance of an institution resource along with a count of the users which have institutional administrator roles assigned to them
-
-**Request example**:
-$ curl https://dmptool.org/api/v1/institutions_admins_count/2 
-
-**Response**
-Status: 200 OK
-
-**Headers**
-Content-Type: application/json; charset=utf-8
-
-**Response Body**
-
-```json
-{
-id: 2,
-full_name: "University of Virginia",
-admins: 1
-}
-```
-
-***
-
-### For a list of institutions and institutional administrators count
-
-**Request**
-```
-$ curl https://dmptool.org/api/v1/institutions_admins_count
-```
-Successful responses to this request return an array containing zero or more instances of the institution resource, along with a count of the users which have institutional administrator roles assigned to them
-
-**Response**
-Status: 200 OK
-
-**Headers**
-Content-Type: application/json; charset=utf-8
-
-**Response Body**
-```json
-[
-{
-id: 0,
-full_name: "Non partner institution",
-admins: 5
-},
-{
-id: 2,
-full_name: "University of Virginia",
-admins: 1
-},
-{
-id: 3,
-full_name: "University of California, San Diego",
-admins: 2
-},
-{
-id: 4,
-full_name: "Smithsonian Institution",
-admins: 3
-}, 
-[.... output shortened for brevity … ]
-]
-```
-***
 ### For a list of plans (This API request requires authentication)
 ```
 $ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/plans
@@ -365,39 +174,5 @@ $ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/
 ```
 replace ":id" with the id of the plan  
 replace "token_number" with the token set in the "My Profile" page
-
-***
-
-### For a list of plans with all related attributes (This API request requires authentication)
-```
-$ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/plans_full
-```
-replace "token_number" with the token set in the "My Profile" page
-
-***
-
-### For a specific plan with all related attributes (This API request requires authentication)
-```
-$ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/plans_full/:id
-```
-replace ":id" with the id of the plan  
-replace "token_number" with the token set in the "My Profile" page
-
-***
-
-### For a list of users (This API request requires authentication by an Institutional Administrator or by a DMP Administrator)
-```
-$ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/users
-```
-replace "token_number" with the token set in the "My Profile" page
-
-***
-
-### For a specific user (This API request requires authentication by an Institutional Administrator or by a DMP Administrator)
-```
-$ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/users/:id
-```
-replace ":id" with the id of the user  
-replace "token_number" with the token set in the "My Profile" page.
 
 ***
