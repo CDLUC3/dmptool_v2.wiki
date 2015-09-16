@@ -23,6 +23,15 @@ Some API requests require authentication by a user. In order to provide this fun
 ## API Requests (from the browser)
 Here is the current list of commands:
 
+### For a list of institutions and plans count
+
+```
+https://dmptool.org/api/v1/institutions_plans_count
+```
+Successful responses to this request return an array containing zero or more instances of the institution resource along with a count of the DMPs that each institution has created
+
+***
+
 ### For a specific institution and plans count
 ```
 https://dmptool.org/api/v1/institutions_plans_count/:id 
@@ -37,12 +46,11 @@ https://dmptool.org/api/v1/institutions_plans_count/2
 
 ***
 
-### For a list of institutions and plans count
-
+### For a list of institutions and institutional administrators count
 ```
-https://dmptool.org/api/v1/institutions_plans_count
+https://dmptool.org/api/v1/institutions_admins_count
 ```
-Successful responses to this request return an array containing zero or more instances of the institution resource along with a count of the DMPs that each institution has created
+Successful responses to this request return an array containing zero or more instances of the institution resource, along with a count of the users which have institutional administrator roles assigned to them
 
 ***
 
@@ -53,14 +61,6 @@ https://dmptool.org/api/v1/institutions_admins_count/:id
 replace ":id" with the id of the institution  _(default :id = 0)_
 
 Successful responses to this request return a specific instance of an institution resource along with a count of the users which have institutional administrator roles assigned to them
-
-***
-
-### For a list of institutions and institutional administrators count
-```
-https://dmptool.org/api/v1/institutions_admins_count
-```
-Successful responses to this request return an array containing zero or more instances of the institution resource, along with a count of the users which have institutional administrator roles assigned to them
 
 ***
 
