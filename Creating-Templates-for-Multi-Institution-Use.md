@@ -10,7 +10,7 @@ Below are instructions on how to go about creating a publicly available template
 
 ### Step 1. Become an institutional or organizational partner
 
-Your institutional affiliation in DMPTool does not necessarily need to reflect the group for which you are creating a template. For example, an open call for proposals put out by a group at UCLA - but open to researchers out side of UCLA - can be created by a UCLA administrator. 
+Your institutional affiliation in DMPTool does not necessarily need to reflect the group for which you are creating a template. For example, an open call for proposals put out by a group at UCLA - but open to researchers outside of UCLA - can be created by a UCLA administrator. 
 
 If your home institution is not already a DMPTool partner, you should contact us. Find out if your institution is a partner by consulting our [list of partners](http://dmptool.org/partners_list).
 
