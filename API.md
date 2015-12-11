@@ -82,7 +82,7 @@ Successful responses to this request return a specific instance of an institutio
 
 ***
 
-### For a list of plans (This API request requires authentication)
+### For a list of plans (This API request requires authentication). Note: information is only available for plans that are set to "Public" or "Institutional" visibility. "Private" plans will not be displayed. 
 ```
 https://dmptool.org/api/v1/plans
 ```
@@ -97,7 +97,7 @@ replace ":id" with the id of the plan
 
 ***
 
-### For a list of plans with all related attributes (This API request requires authentication)
+### For a list of plans with all related attributes (This API request requires authentication). Note: information is only available for plans that are set to "Public" or "Institutional" visibility. "Private" plans will not be displayed. 
 ```
 https://dmptool.org/api/v1/plans_full
 ```
