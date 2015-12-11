@@ -160,7 +160,7 @@ plans_count: 289
 
 ***
 
-### For a list of plans (This API request requires authentication)
+### For a list of plans (This API request requires authentication). Note: information is only available for plans that are set to "Public" or "Institutional" visibility. "Private" plans will not be displayed. 
 ```
 $ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/plans
 ```
