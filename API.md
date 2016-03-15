@@ -82,14 +82,16 @@ Successful responses to this request return a specific instance of an institutio
 
 ***
 
-### For a list of plans (This API request requires authentication). Note: information is only available for plans that are set to "Public" or "Institutional" visibility. "Private" plans will only be displayed if you are the plan owner. 
+### For a list of plans 
+**This API request requires authentication. Note: information is only available for plans that are set to "Public" or "Institutional" visibility. "Private" plans will only be displayed if you are the plan owner.**
 ```
 https://dmptool.org/api/v1/plans
 ```
 
 ***
 
-### For a specific plan (This API request requires authentication)
+### For a specific plan 
+**This API request requires authentication.**
 ```
 https://dmptool.org/api/v1/plans/:id
 ```
@@ -97,14 +99,16 @@ replace ":id" with the id of the plan
 
 ***
 
-### For a list of plans with all related attributes (This API request requires authentication). Note: information is only available for plans that are set to "Public" or "Institutional" visibility. "Private" plans will only be displayed if you are the plan owner. 
+### For a list of plans with all related attributes 
+**This API request requires authentication. Note: information is only available for plans that are set to "Public" or "Institutional" visibility. "Private" plans will only be displayed if you are the plan owner.** 
 ```
 https://dmptool.org/api/v1/plans_full
 ```
 
 ***
 
-### For a specific plan with all related attributes (This API request requires authentication)
+### For a specific plan with all related attributes 
+**This API request requires authentication.**
 ```
 https://dmptool.org/api/v1/plans_full/:id
 ```
@@ -112,14 +116,16 @@ replace ":id" with the id of the plan
 
 ***
 
-### For a list of users (This API request requires authentication by an Institutional Administrator or by a DMP Administrator)
+### For a list of users 
+**This API request requires authentication by an Institutional Administrator or by a DMP Administrator.**
 ```
 https://dmptool.org/api/v1/users
 ```
 
 ***
 
-### For a specific user (This API request requires authentication by an Institutional Administrator or by a DMP Administrator)
+### For a specific user 
+**This API request requires authentication by an Institutional Administrator or by a DMP Administrator.**
 ```
 https://dmptool.org/api/v1/users/:id
 ```
@@ -160,7 +166,8 @@ plans_count: 289
 
 ***
 
-### For a list of plans (This API request requires authentication). Note: information is only available for plans that are set to "Public" or "Institutional" visibility. "Private" plans will not be displayed. 
+### For a list of plans 
+**This API request requires authentication. Note: information is only available for plans that are set to "Public" or "Institutional" visibility. "Private" plans will not be displayed.**
 ```
 $ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/plans
 ```
@@ -168,7 +175,8 @@ replace "token_number" with the token set in the "My Profile" page
 
 ***
 
-### For a specific plan (This API request requires authentication)
+### For a specific plan 
+**This API request requires authentication.**
 ```
 $ curl -H  "Authorization: Token token=token_number" https://dmptool.org/api/v1/plans/:id
 ```
