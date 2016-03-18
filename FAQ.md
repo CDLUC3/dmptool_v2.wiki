@@ -1,7 +1,7 @@
 **About the DMPTool**  
 [What is a data management plan (DMP)?](#q-what-is-a-data-management-plan-dmp)  
 [What can I do with the DMPTool?](#q-what-can-i-do-with-the-dmptool)  
-How much does it cost to use the DMPTool?  
+[How much does it cost to use the DMPTool?](#q-how-much-does-it-cost-to-use-the-DMPTool)  
 Who can use the DMPTool?  
 How can my institution become a DMPTool partner?  
 What are the benefits of becoming a DMPTool partner?  
@@ -45,7 +45,7 @@ A: The DMPTool helps researchers create data management plans (DMPs). It provide
 Use our [Quick Start Guide](https://dmptool.org/quickstartguide/) to begin creating a plan.
 ***
 
-Q: How much does it cost to use the DMPTool?  
+##### Q: How much does it cost to use the DMPTool?  
 A: The DMPTool is FREE. Anyone can create data management plans using the DMPTool. 
 
 
