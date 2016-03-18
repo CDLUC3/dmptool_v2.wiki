@@ -10,9 +10,9 @@
 [Why am I getting email notifications from the DMPTool?](#q-why-am-i-getting-email-notifications-from-the-dmptool)  
 
 **For Researchers**  
-[I'm in a hurry! Is there a quick start guide for creating a DMP?](#q-i'm-in-a-hurry-is-there-a-quick-start-guide-for-creating-a-dmp)  
+[I'm in a hurry! Is there a quick start guide for creating a DMP?](#q-im-in-a-hurry-is-there-a-quick-start-guide-for-creating-a-dmp)  
 [Are there examples of data management plans?](#q-are-there-examples-of-data-management-plans)   
-[What's the difference between “sample” and “public” DMPs?](#q-what's-the-difference-between-sample-and-public-dmps)   
+[What's the difference between “sample” and “public” DMPs?](#q-whats-the-difference-between-sample-and-public-dmps)   
 [What are the visibility options for my DMP?](#q-what-are-the-visibility-options-for-my-dmp)   
 [I created a test plan. How can I delete it (or hide it)?](#q-i-created-a-test-plan-how-can-i-delete-it-or-hide-it)     
 [How long will you save my plans?](#q-how-long-will-you-save-my-plans)  
@@ -115,17 +115,17 @@ A: The sample plans on the [DMP Requirements page](https://dmptool.org/guidance)
 
 ##### Q: What are the visibility options for my DMP?   
 A: There are three visibility options for each plan you create: 
-1. Private. This is the default setting. Your plan will only be visible to you and your plan co-owners.
-2. Institutional. If your institution is a DMPTool partner, this setting allows administrators and users from your institution to see your plan.
-3. Public. It will be available on the [Public DMPs](https://dmptool.org/public_dmps) section of the DMPTool website. Choose this option to allow others to see your plan without restrictions (under a CC-Zero license). 
+1. Private. This is the default setting. Your plan will only be visible to you and your plan co-owners.  
+2. Institutional. If your institution is a DMPTool partner, this setting allows administrators and users from your institution to see your plan.  
+3. Public. It will be available on the [Public DMPs](https://dmptool.org/public_dmps) section of the DMPTool website. Choose this option to allow others to see your plan without restrictions (under a CC-Zero license).   
 ***
 
 ##### Q: I created a test plan. How can I delete it (or hide it)?   
-A: 1. Log into the DMPTool.
-2. Select "My DMPs" from the navigation bar.
-3. Hover over the name of the test DMP you created.
-4. To delete the plan: click Delete. You will be asked to confirm this action. 
-5. To change the plan's visibility so it is no longer public: click Share and select the "Private" radio button.
+A: 1. Log into the DMPTool.  
+2. Select "My DMPs" from the navigation bar.  
+3. Hover over the name of the test DMP you created.  
+4. To delete the plan: click Delete. You will be asked to confirm this action.   
+5. To change the plan's visibility so it is no longer public: click Share and select the "Private" radio button.  
 ***
 
 ##### Q: How long will you save my plans?  
