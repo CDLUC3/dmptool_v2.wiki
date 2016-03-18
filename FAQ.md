@@ -11,15 +11,15 @@
 
 **For Researchers**  
 [I'm in a hurry! Is there a quick start guide for creating a DMP?](#q-im-in-a-hurry-is-there-a-quick-start-guide-for-creating-a-dmp)  
-[Are there examples of data management plans?](#q-are-there-examples-of-data-management-plans)   
-[What's the difference between “sample” and “public” DMPs?](#q-whats-the-difference-between-sample-and-public-dmps)   
+[Are there examples of data management plans?](#q-are-there-examples-of-data-management-plans)     
+[What's the difference between “sample” and “public” DMPs?](#q-whats-the-difference-between-sample-and-public-dmps)     
 [What are the visibility options for my DMP?](#q-what-are-the-visibility-options-for-my-dmp)   
-[I created a test plan. How can I delete it (or hide it)?](#q-i-created-a-test-plan-how-can-i-delete-it-or-hide-it)     
-[How long will you save my plans?](#q-how-long-will-you-save-my-plans)  
-[What if I move to a new institution?](#q-what-if-i-move-to-a-new-institution) 
-[Who can help me at my institution?](#q-who-can-help-me-at-my-institution)  
-[I have a collaborator. How can we work on the same plan?](#q-i-have-a-collaborator-how-can-we-work-on-the-same-plan)  
-[What does it mean to have a plan “reviewed”?](#q-what-does-it-mean-to-have-a-plan-reviewed)  
+[I created a test plan. How can I delete it (or hide it)?](#q-i-created-a-test-plan-how-can-i-delete-it-or-hide-it)      
+[How long will you save my plans?](#q-how-long-will-you-save-my-plans)   
+[What if I move to a new institution?](#q-what-if-i-move-to-a-new-institution)   
+[Who can help me at my institution?](#q-who-can-help-me-at-my-institution)   
+[I have a collaborator. How can we work on the same plan?](#q-i-have-a-collaborator-how-can-we-work-on-the-same-plan)    
+[What does it mean to have a plan “reviewed”?](#q-what-does-it-mean-to-have-a-plan-reviewed)   
 [Where can I read more about funder requirements for DMPs?](#q-where-can-i-read-more-about-funder-requirements-for-dmps)  
 
 **For Administrators**  
