@@ -1,5 +1,5 @@
 **About the DMPTool**  
-What is a data management plan (DMP)?  
+[What is a data management plan (DMP)?](#What-is-a-data-management-plan-(DMP)?)  
 What can I do with the DMPTool?  
 How much does it cost to use the DMPTool?  
 Who can use the DMPTool?  
@@ -31,7 +31,7 @@ How do I format guidance?
 ***
 ### About the DMPTool
 
-Q: What is a data management plan (DMP)?  
+##### Q: What is a data management plan (DMP)?  
 A: A data management plan is a formal document that outlines what you will do with your data during and after a research project. Most researchers collect data with some form of plan in mind, but it's often inadequately documented and incompletely thought out. Many data management issues can be handled easily or avoided entirely by planning ahead. With the right process and framework it doesn't take too long and can pay off enormously in the long run.
 
 
