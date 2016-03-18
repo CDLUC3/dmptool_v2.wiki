@@ -2,6 +2,8 @@
 
 ## [Help for administrators](Help-for-Administrators) ##
 
+## [FAQ](FAQ) ##
+
 ## [API information](API) ##
 
 ## [Go to the DMPTool](http://dmptool.org) 
