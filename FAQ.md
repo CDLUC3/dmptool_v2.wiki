@@ -1,5 +1,5 @@
 **About the DMPTool**  
-[What is a data management plan (DMP)?](#What-is-a-data-management-plan-(DMP)?)  
+[What is a data management plan (DMP)?](What-is-a-data-management-plan-(DMP)?)  
 What can I do with the DMPTool?  
 How much does it cost to use the DMPTool?  
 Who can use the DMPTool?  
