@@ -1,6 +1,6 @@
 **About the DMPTool**  
 [What is a data management plan (DMP)?](#q-what-is-a-data-management-plan-dmp)  
-What can I do with the DMPTool?  
+[What can I do with the DMPTool?](#q-what-can-i-do-with-the-dmptool)  
 How much does it cost to use the DMPTool?  
 Who can use the DMPTool?  
 How can my institution become a DMPTool partner?  
@@ -38,7 +38,7 @@ A: A data management plan is a formal document that outlines what you will do wi
 Read our [Data Management General Guidelines](https://dmptool.org/dm_guidance) for more information about DMPs.
 ***
 
-Q: What can I do with the DMPTool?  
+##### Q: What can I do with the DMPTool?  
 A: The DMPTool helps researchers create data management plans (DMPs). It provides guidance from specific funders who require DMPs, but the tool can be used by anyone interested in developing generic DMPs to help facilitate their research. The tool also offers resources and services available at [partner institutions](https://dmptool.org/partners_list) to help fulfill your data management requirements. 
 
 
