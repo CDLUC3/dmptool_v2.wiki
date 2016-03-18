@@ -1,32 +1,32 @@
 **About the DMPTool**  
 [What is a data management plan (DMP)?](#q-what-is-a-data-management-plan-dmp)  
 [What can I do with the DMPTool?](#q-what-can-i-do-with-the-dmptool)  
-[How much does it cost to use the DMPTool?](#q-how-much-does-it-cost-to-use-the-DMPTool)  
-Who can use the DMPTool?  
-How can my institution become a DMPTool partner?  
-What are the benefits of becoming a DMPTool partner?  
-Have funders endorsed the DMPTool?  
-Who owns the data management plans created with the DMPTool?  
-Why am I getting email notifications from the DMPTool?  
+[How much does it cost to use the DMPTool?](#q-how-much-does-it-cost-to-use-the-dmptool)  
+[Who can use the DMPTool?](#q-who-can-use-the-dmptool)  
+[How can my institution become a DMPTool partner?](#q-how-can-my-institution-become-a-dmptool-partner)  
+[What are the benefits of becoming a DMPTool partner?](#q-what-are-the-benefits-of-becoming-a-dmptool-partner)  
+[Have funders endorsed the DMPTool?](#q-have-funders-endorsed-the-dmptool)  
+[Who owns the data management plans created with the DMPTool?](#q-who-owns-the-data-management-plans-created-with-the-dmptool)  
+[Why am I getting email notifications from the DMPTool?](#q-why-am-i-getting-email-notifications-from-the-dmptool)  
 
 **For Researchers**  
-I'm in a hurry! Is there a quick start guide for creating a DMP?  
-Are there examples of data management plans?   
-What's the difference between “sample” and “public” DMPs?   
-What are the visibility options for my DMP?   
-I created a test plan. How can I delete it (or hide it)?     
-How long will you save my plans?  
-What if I move to a new institution?  
-Who can help me at my institution?  
-I have a collaborator. How can we work on the same plan?   
-What does it mean to have a plan “reviewed”?   
-Where can I read more about funder requirements for DMPs?  
+[I'm in a hurry! Is there a quick start guide for creating a DMP?](#q-i'm-in-a-hurry-is-there-a-quick-start-guide-for-creating-a-dmp)  
+[Are there examples of data management plans?](#q-are-there-examples-of-data-management-plans)   
+[What's the difference between “sample” and “public” DMPs?](#q-what's-the-difference-between-sample-and-public-dmps)   
+[What are the visibility options for my DMP?](#q-what-are-the-visibility-options-for-my-dmp)   
+[I created a test plan. How can I delete it (or hide it)?](#q-i-created-a-test-plan-how-can-i-delete-it-or-hide-it)     
+[How long will you save my plans?](#q-how-long-will-you-save-my-plans)  
+[What if I move to a new institution?](#q-what-if-i-move-to-a-new-institution) 
+[Who can help me at my institution?](#q-who-can-help-me-at-my-institution)  
+[I have a collaborator. How can we work on the same plan?](#q-i-have-a-collaborator-how-can-we-work-on-the-same-plan)  
+[What does it mean to have a plan “reviewed”?](#q-what-does-it-mean-to-have-a-plan-reviewed)  
+[Where can I read more about funder requirements for DMPs?](#q-where-can-i-read-more-about-funder-requirements-for-dmps)  
 
 **For Administrators**  
-Where can I find help customizing the DMPTool for my institution?   
-How do I create a DMP template for my multi-institution group or project?  
-I created a test template. How can I delete it?   
-How do I format guidance?  
+[Where can I find help customizing the DMPTool for my institution?](#q-where-can-i-find-help-customizing-the-dmptool-for-my-institution)   
+[How do I create a DMP template for my multi-institution group or project?](#q-how-do-i-create-a-dmp-template-for-my-multi-institution-group-or-project)  
+[I created a test template. How can I delete it?](#q-i-created-a-test-template-how-can-i-delete-it)   
+[How do I format guidance?](#q-how-do-i-format-guidance)  
 
 ***
 ### About the DMPTool
