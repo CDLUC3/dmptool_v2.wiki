@@ -115,9 +115,9 @@ A: The sample plans on the [DMP Requirements page](https://dmptool.org/guidance)
 
 ##### Q: What are the visibility options for my DMP?   
 A: There are three visibility options for each plan you create:   
-  1. Private. This is the default setting. Your plan will only be visible to you and your plan co-owners.  
-  2. Institutional. If your institution is a DMPTool partner, this setting allows administrators and users from your institution to see your plan.  
-  3. Public. It will be available on the [Public DMPs](https://dmptool.org/public_dmps) section of the DMPTool website. Choose this option to allow others to see your plan without restrictions (under a CC-Zero license).   
+1. Private. This is the default setting. Your plan will only be visible to you and your plan co-owners.  
+2. Institutional. If your institution is a DMPTool partner, this setting allows administrators and users from your institution to see your plan.  
+3. Public. It will be available on the [Public DMPs](https://dmptool.org/public_dmps) section of the DMPTool website. Choose this option to allow others to see your plan without restrictions (under a CC-Zero license).   
 ***
 
 ##### Q: I created a test plan. How can I delete it (or hide it)?   
