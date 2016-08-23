@@ -14,7 +14,7 @@ From the navigation bar, select **Institutional Profile**. The following fields 
 * **Institution full name**: This text will appear in the center of the institutional branding ribbon at the top of the DMPTool.
 * **Institution short name**: This may be an abbreviation for your institution or organization.
 * **Institution URL** and the **Link text**: Enter a URL for an institution-specific website with DMP help). The institutional URL will appear to the right of the institution name. 
-* **Administrator contact**: name and email address for a contact person or group. This contact information will appear in upper the right-side of the institutional branding ribbon, to the right of the Institution full name. It will also be the e-mail address that correspondence from the "Contact Us" link will be sent when users are logged in to your institutions.
+* **Administrator contact**: name and email address for a contact person or group. This contact information will appear in upper the right-side of the institutional branding ribbon, to the right of the Institution full name. Please note that correspondence from the "Contact Us" link will be sent to uc3@ucop.edu - we will forward requests to institutional admins when appropriate.
  * **Descriptive text**: This will not appear anywhere in the DMPTool. It can be used for internal notes and information.
 * **Logo** Upload an institutional logo. Logos can be in .jpeg, .png, .jpg, or .gif format and should be approximately 170 by 60, but will be resized on upload.
   * Select a file by clicking "Choose File".
