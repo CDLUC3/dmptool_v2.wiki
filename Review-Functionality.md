@@ -15,7 +15,7 @@ Two options:
 
 ## Informal Review
 
-When a researcher has submitted a DMP for review, the institutional reviewer gets an e-mail notification of a pending review. (Notifications are set in "My Profile", under the "Notification Preferences" tab).
+When a researcher has submitted a DMP for review (by selecting the green "Request Feedback" button on the DMP Preview page), the researcher and institutional reviewer each get an e-mail notification of a pending review. (Notifications are set in "My Profile", under the "Notification Preferences" tab).
 
 To see the list of DMPs for review, click on "Reivew DMPs" on the Dashboard ribbon.  
 
@@ -52,9 +52,9 @@ Click on the notepad icon under "Review DMP" column. The DMP will be displayed.
 
 ## Formal Review
 
-When a researcher has submitted a DMP for review, the institutional reviewer will receive an e-mail notification of a pending review. (Notifications are set in "My Profile", under the "Notification Preferences" tab).
+When a researcher has submitted a DMP for review, the researcher and institutional reviewer each receive an e-mail notification of a pending review. (Notifications are set in "My Profile", under the "Notification Preferences" tab).
 
-To see the list of DMPs for review, click on "Reivew DMPs" on the Dashboard ribbon.  
+To see the list of DMPs for review, click on "Review DMPs" on the Dashboard ribbon.  
 
 ![review DMP List](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-List-Review-DMP.png?raw=true)
 
