@@ -20,6 +20,7 @@ From the navigation bar, select **Institutional Profile**. The following fields 
   * Select a file by clicking "Choose File".
   * Browse for the file on your local system.
   * Click **Upload**.
+* **Request for Feedback - Automated Email: The email message that users receive when they submit a plan for feedback (if an admin chooses to enable formal or informal [Review](https://github.com/CDLUC3/dmptool/wiki/Review-Functionality) for a template). The subject and message can be customized. If nothing is input into these fields, users will receive the default email message displayed in gray text.
 
 The logo will appear to the left of the Institution's full name for all users logged in from your institution. 
 
