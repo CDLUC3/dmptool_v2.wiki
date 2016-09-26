@@ -100,7 +100,7 @@ replace ":id" with the id of the plan
 ***
 
 ### For a list of plans with all related attributes 
-**This API request requires authentication. Note: This API request requires authentication. Note: this call will return information for all plans created by users at your institution. "Private" plans will only be displayed if created after 09-26-2016 or if you are the plan owner. Without authentication, this call returns all public plans for all institutions.**
+**This API request requires authentication. Note: this call will return information for all plans created by users at your institution. "Private" plans will only be displayed if created after 09-26-2016 or if you are the plan owner. Without authentication, this call returns all public plans for all institutions.**
 ```
 https://dmptool.org/api/v1/plans_full
 ```
