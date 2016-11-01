@@ -23,7 +23,7 @@ Specific questions (requirements) for researchers to answer are defined on the T
 
 ### Rearrange the order of questions
 
-If you decide that you need to re-arrange the display of the template questions, you can drag and drop the question labels in the template outline. Click-hold and then drag the desired question to the new location in the outline.
+If you decide that you need to rearrange the display of the template questions, you can drag and drop the question labels in the template outline. Click-hold and then drag the desired question to the new location in the outline.
 
 ### Group together requirements
 
@@ -47,7 +47,7 @@ There are several ways to activate a template, one way is to click the **Activat
 
 * **Requirement Label**: A short abbreviated version of the question. The requirement label displays on the left-side in the Template outline (on _Template Details_ screen as well as the _DMP Details_ page when creating a DMP).
 * **Detailed Question:**: The complete question that a researcher is required to answer.
-* **Obligation:** Specify whether an answer to a specific question is mandatory the DMP can be completed. _Optional_ is the default.
+* **Obligation:** Specify whether an answer to a specific question is mandatory; this requires users to answer the question in order to complete the DMP. _Optional_ is the default. We recommend selecting Optional unless strict control over DMP content is desired.
 * **Question Type:** The format of the answer. Answers can be of type:
   *  text (default): minimal structured text in a text box.
   *  numeric: for integer or real number answers, with an optional unit of measure.
