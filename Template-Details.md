@@ -1,4 +1,6 @@
-Specific questions (requirements) for researchers to answer are defined on the Template Details screen. The left side displays the template outline, with the requirement label for each question. The right side is the requirement box where the details of the question are specified.
+Specific questions (requirements) for researchers to answer are defined on the Template Details screen. The left side displays the template outline, with the requirement label for each question. The right side is the requirement box where the details of the question are specified. 
+
+_Note: Once a template has been activated and used to create a plan, requirements cannot be changed. This is to prevent loss of information. See [Template Revision](Template-Revision) to create a new version of a template._
 
 ![Template Details screen](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-TemplateDetails.png?raw=true)
 
