@@ -71,7 +71,7 @@ Under **Institutional Profile** select the **Assign Roles** tab.
 ![Add-Edit User Roles](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-AssignRoles.png?raw=true)
 
 ### Add new users
-_Note_: Before assigning roles, the user must have a DMPTool account and you must have either their user name or their email address.
+_Note_: Before assigning roles, the user must have a DMPTool account. All active users affiliated with your institution will appear in the list.
 
 ### Edit existing user roles
 
