@@ -78,8 +78,8 @@ _Note_: Before assigning roles, the user must have a DMPTool account. All active
 1. In the search box, type the user's first and/or last name.
 2. For the desired user, click the notepad icon under "Edit User Role".
 3. Check boxes to grant a role, or uncheck boxes to remove a role. Unchecking all boxes removes all administrator privileges for the user, but they are still able to use the DMPTool as a plan creator.
+4. Click **Save Changes**.
 ![EditUserRoles](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-EditUserRoles.png?raw=true)
-3. Click **Save Changes**.
 
 To learn more on the specific roles see [DMPTool Administrator Roles](Administrator-Roles).
 
