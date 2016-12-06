@@ -73,18 +73,13 @@ Under **Institutional Profile** select the **Assign Roles** tab.
 ### Add new users
 _Note_: Before assigning roles, the user must have a DMPTool account and you must have either their user name or their email address.
 
-1. In the "Name:" box, Type the user's name or email.
-2. Choose the desired user from the drop-down list.
-3. Check the box next to the role(s) you would like to assign the user. Note: Checking "Institutional Administrator" will automatically check "Institutional Reviewer". If you do not require DMPs to be reviewed or do not wish this Institutional Admin to review DMPs, you may un-check "Institutional Reviewer".
-4. Click **Grant Role**.
-
 ### Edit existing user roles
 
-1. For the desired user, click the notepad icon under "Edit User Role".
-2. Check boxes to grant a role, or click uncheck boxes remove a role. Unchecking all boxes removes all administrator privilages for the user, however they are still able to use the DMPTool as a plan creator.
+1. In the search box, type the user's first and/or last name.
+2. For the desired user, click the notepad icon under "Edit User Role".
+3. Check boxes to grant a role, or uncheck boxes to remove a role. Unchecking all boxes removes all administrator privileges for the user, but they are still able to use the DMPTool as a plan creator.
 ![EditUserRoles](https://github.com/CDLUC3/dmpdocs/blob/master/screenshots/Admin-EditUserRoles.png?raw=true)
 3. Click **Save Changes**.
-
 
 To learn more on the specific roles see [DMPTool Administrator Roles](Administrator-Roles).
 
