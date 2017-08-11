@@ -28,7 +28,7 @@
 [I created a test template. How can I delete it?](#q-i-created-a-test-template-how-can-i-delete-it)   
 [How do I format guidance?](#q-how-do-i-format-guidance)  
 
-Can't find what you’re looking for? Use the [contact form](https://dmptool.org/contact)
+Can't find what you’re looking for? Use the [contact form](http://www.cdlib.org/uc3/contact.html)
 
 ***
 ### About the DMPTool
