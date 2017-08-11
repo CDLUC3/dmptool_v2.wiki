@@ -182,7 +182,7 @@ Note that when you delete a template, other resources attached to that template 
 A: You can add formatting to the customization view for DMP templates by including HTML tags. 
 ***
 
-### Can't find the answer you’re looking for? Use the [contact form](https://dmptool.org/contact)
+### Can't find the answer you’re looking for? Use the [contact form](http://www.cdlib.org/uc3/contact.html)
 
 
 
